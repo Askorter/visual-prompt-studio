@@ -1,0 +1,1609 @@
+{
+  "$schema": "./lexicon-module.schema.json",
+  "module": "l6_composites",
+  "version": "2.0.0",
+  "dimensions": [
+    {
+      "id": "material_shortcut",
+      "name": {
+        "zh": "材质快捷复合词",
+        "en": "Material Shortcuts"
+      },
+      "layer": "visual_expression",
+      "categoryId": "l4-material-shortcuts",
+      "type": "C",
+      "defaultScope": "subject",
+      "description": "高频复合材质预设：由基础基材、加工/涂层工艺与视觉光学属性组合而成，支持一键展开",
+      "entries": [
+        {
+          "id": "comp-brushed-metal",
+          "zh": "拉丝金属",
+          "en": "Brushed metal",
+          "concept": "由钢/铝等金属基材经定向拉丝加工形成细密丝状纹路与各向异性高光。",
+          "visualEffect": "表面呈现细腻的平行拉丝纹理和沿纹理垂直方向拉长的柔和金属光泽。",
+          "aliases": [
+            "金属拉丝"
+          ],
+          "composedOf": [
+            "mat-steel",
+            "proc-brushing",
+            "stex-brushed-grain"
+          ],
+          "typicalAssociations": [
+            "gloss-semi",
+            "phen-anisotropic"
+          ],
+          "occupiesDimensions": [
+            "base_material",
+            "surface_processing"
+          ]
+        },
+        {
+          "id": "comp-polished-steel",
+          "zh": "抛光钢",
+          "en": "Polished steel",
+          "concept": "以高强度钢材为基底经精细抛光打磨，去除粗糙肌理并获得冷冽锐利的高光泽金属表面。",
+          "visualEffect": "器物表面光滑冷硬，浮现锋利紧凑的白色高光与清晰偏冷的环境倒影。",
+          "composedOf": [
+            "mat-steel",
+            "proc-polishing",
+            "gloss-high"
+          ],
+          "typicalAssociations": [
+            "rough-ultra-smooth",
+            "refl-sharp"
+          ],
+          "occupiesDimensions": [
+            "base_material",
+            "surface_processing",
+            "surface_gloss"
+          ]
+        },
+        {
+          "id": "comp-mirror-metal",
+          "zh": "镜面金属",
+          "en": "Mirror-finish metal",
+          "concept": "以镀铬等亮面金属配合超精镜面抛光，几乎消除漫反射，使金属如镜面般完整映照周围景物。",
+          "visualEffect": "表面宛如液态银镜，近乎无失真地反射四周光影与色彩，明暗反差极强。",
+          "composedOf": [
+            "mat-chromium",
+            "proc-polishing",
+            "refl-mirror",
+            "gloss-high"
+          ],
+          "typicalAssociations": [
+            "rough-ultra-smooth"
+          ],
+          "occupiesDimensions": [
+            "base_material",
+            "reflection_clarity",
+            "surface_gloss"
+          ]
+        },
+        {
+          "id": "comp-frosted-glass",
+          "zh": "磨砂玻璃",
+          "en": "Frosted glass",
+          "concept": "在透明玻璃表面进行喷砂或酸蚀雾化处理，用微细漫散射打破直透清晰度，形成朦胧半透质感。",
+          "visualEffect": "透光却不见清晰轮廓，背后景物化作柔焦色晕，表面泛着细腻哑光白雾。",
+          "composedOf": [
+            "mat-glass",
+            "proc-frosting",
+            "trans-translucent"
+          ],
+          "typicalAssociations": [
+            "rough-slightly",
+            "gloss-matte"
+          ],
+          "occupiesDimensions": [
+            "base_material",
+            "surface_processing",
+            "optical_translucency"
+          ]
+        },
+        {
+          "id": "comp-clear-glass",
+          "zh": "透明玻璃",
+          "en": "Clear glass",
+          "concept": "将纯净高透玻璃基底与极光滑高光泽表面结合，主要依靠边缘折射、菲涅尔反射与高光界定形体。",
+          "visualEffect": "通体晶莹澄澈，背景穿过物体发生轻微折射畸变，轮廓处闪现利落高光。",
+          "composedOf": [
+            "mat-glass",
+            "trans-transparent",
+            "gloss-high"
+          ],
+          "typicalAssociations": [
+            "phen-refraction",
+            "rough-ultra-smooth"
+          ],
+          "occupiesDimensions": [
+            "base_material",
+            "optical_translucency",
+            "surface_gloss"
+          ]
+        },
+        {
+          "id": "comp-glazed-ceramic",
+          "zh": "釉面陶瓷",
+          "en": "Glazed ceramic",
+          "concept": "在陶土或炻器素坯表面施加玻璃质釉料烧制而成，兼具温润质地与清脆镜面高光。",
+          "visualEffect": "主体或绑定区域呈现致密釉层、清脆的高光反射与细腻的陶瓷质感。",
+          "aliases": [
+            "亮釉陶瓷",
+            "陶瓷釉面"
+          ],
+          "composedOf": [
+            "mat-earthenware",
+            "coat-glazing",
+            "gloss-high"
+          ],
+          "typicalAssociations": [
+            "rough-smooth",
+            "refl-sharp",
+            "phen-clearcoat"
+          ],
+          "occupiesDimensions": [
+            "base_material",
+            "surface_coating",
+            "surface_gloss"
+          ]
+        },
+        {
+          "id": "comp-glazed-porcelain",
+          "zh": "釉面瓷",
+          "en": "Glazed porcelain",
+          "concept": "致密洁白的高温瓷胎覆以光润玻璃釉，比普通陶釉更细密透亮，并带有微弱的玉质次表面透光感。",
+          "visualEffect": "瓷面莹白如玉，受光边缘透出柔和暖晕，高光圆润清亮且几乎不见颗粒。",
+          "composedOf": [
+            "mat-porcelain",
+            "coat-glazing",
+            "gloss-high"
+          ],
+          "typicalAssociations": [
+            "rough-ultra-smooth",
+            "phen-sss"
+          ],
+          "occupiesDimensions": [
+            "base_material",
+            "surface_coating",
+            "surface_gloss"
+          ]
+        },
+        {
+          "id": "comp-unglazed-terracotta",
+          "zh": "无釉赤陶",
+          "en": "Unglazed terracotta",
+          "concept": "保留赤陶素坯裸露烧制的原生状态，不施釉层，凸显多孔吸水的粗粝颗粒与暖橘红土色。",
+          "visualEffect": "表面干爽哑光且布满微孔与砂粒感，光线漫射柔和，毫无刺眼高光。",
+          "composedOf": [
+            "mat-terracotta",
+            "cov-exposed",
+            "gloss-matte"
+          ],
+          "typicalAssociations": [
+            "rough-rough",
+            "mstruct-porous"
+          ],
+          "occupiesDimensions": [
+            "base_material",
+            "coating_coverage",
+            "surface_gloss"
+          ]
+        },
+        {
+          "id": "comp-faceted-crystal",
+          "zh": "切面水晶",
+          "en": "Faceted crystal",
+          "concept": "将高透明石英水晶切割为多组锐利几何棱面，借由内部全反射与色散放大光线的璀璨闪烁。",
+          "visualEffect": "每个棱面折射出明暗跳动的光斑与细微彩虹火彩，转角锋利通透耀眼。",
+          "composedOf": [
+            "mat-quartz",
+            "plane-faceted",
+            "trans-transparent"
+          ],
+          "typicalAssociations": [
+            "phen-refraction",
+            "phen-dispersion",
+            "gloss-high"
+          ],
+          "occupiesDimensions": [
+            "base_material",
+            "optical_translucency"
+          ]
+        },
+        {
+          "id": "comp-veined-marble",
+          "zh": "带纹理大理石",
+          "en": "Veined marble",
+          "concept": "天然大理石基底穿插流动的矿物脉络，经抛光后兼具厚重石感、温润反光与浅层透玉质感。",
+          "visualEffect": "洁净石面游走着深浅不一的天然石纹，光面映出柔和倒影，边角微透光。",
+          "composedOf": [
+            "mat-marble",
+            "stex-mineral-veining"
+          ],
+          "typicalAssociations": [
+            "proc-polishing",
+            "gloss-glossy",
+            "phen-sss"
+          ],
+          "occupiesDimensions": [
+            "base_material"
+          ]
+        },
+        {
+          "id": "comp-cast-concrete",
+          "zh": "浇筑混凝土",
+          "en": "Cast concrete",
+          "concept": "以模板浇筑成型后直接裸露的清水混凝土，融合冷灰哑光基调、模板拼缝与细小气孔肌理。",
+          "visualEffect": "呈现沉稳冷灰的粗犷哑光石面，隐约可见脱模接缝、微凹气孔与自然色差。",
+          "aliases": [
+            "清水混凝土"
+          ],
+          "composedOf": [
+            "mat-concrete",
+            "formproc-casting",
+            "cov-exposed"
+          ],
+          "typicalAssociations": [
+            "gloss-matte",
+            "stex-pitted"
+          ],
+          "occupiesDimensions": [
+            "base_material",
+            "coating_coverage"
+          ]
+        },
+        {
+          "id": "comp-translucent-resin",
+          "zh": "半透明树脂",
+          "en": "Translucent resin",
+          "concept": "合成树脂本体搭配半透明光学属性，光线可深入内部发生次表面散射，常呈现果冻或琥珀般质感。",
+          "visualEffect": "表层光洁亮泽而内部朦胧透色，薄边处透亮发光，厚处色调更深沉饱满。",
+          "composedOf": [
+            "mat-resin",
+            "trans-translucent"
+          ],
+          "typicalAssociations": [
+            "phen-sss",
+            "gloss-glossy"
+          ],
+          "occupiesDimensions": [
+            "base_material",
+            "optical_translucency"
+          ]
+        },
+        {
+          "id": "comp-translucent-wax",
+          "zh": "半透明蜡质",
+          "en": "Translucent wax",
+          "concept": "柔和温润的蜡质基材配合半透明次表面散射，光泽内敛半哑，能敏锐呈现由薄到厚的透光渐变。",
+          "visualEffect": "受光面泛起奶油般柔润微光，薄缘透出温暖晕光，质感细腻柔软带微粘感。",
+          "composedOf": [
+            "mat-wax",
+            "trans-translucent"
+          ],
+          "typicalAssociations": [
+            "phen-sss",
+            "gloss-semi"
+          ],
+          "occupiesDimensions": [
+            "base_material",
+            "optical_translucency"
+          ]
+        },
+        {
+          "id": "comp-glossy-latex",
+          "zh": "高光乳胶",
+          "en": "Glossy latex",
+          "concept": "高弹性紧贴乳胶材质结合超高光泽表面，随形体拉伸绷紧产生极富张力的塑胶感高光带。",
+          "visualEffect": "紧绷光滑的表面滑过锐利明亮的湿感长条高光，褶皱转折处反光强烈。",
+          "composedOf": [
+            "mat-latex",
+            "gloss-high"
+          ],
+          "typicalAssociations": [
+            "rough-ultra-smooth",
+            "elas-high"
+          ],
+          "occupiesDimensions": [
+            "base_material",
+            "surface_gloss"
+          ]
+        },
+        {
+          "id": "comp-clear-acrylic",
+          "zh": "透明亚克力",
+          "en": "Clear acrylic",
+          "concept": "硬质透明有机玻璃与高光洁表面组合，比普通玻璃更轻盈清透，切边常形成高亮导光棱线。",
+          "visualEffect": "通透如水且质地轻脆，板材边缘聚集清晰亮边与干净利落的现代感折射。",
+          "composedOf": [
+            "mat-acrylic",
+            "trans-transparent",
+            "gloss-high"
+          ],
+          "typicalAssociations": [
+            "phen-refraction",
+            "flex-rigid"
+          ],
+          "occupiesDimensions": [
+            "base_material",
+            "optical_translucency",
+            "surface_gloss"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "garment_shortcut",
+      "name": {
+        "zh": "服装快捷复合词",
+        "en": "Garment Shortcuts"
+      },
+      "layer": "content",
+      "categoryId": "l1-garment-shortcuts",
+      "type": "C",
+      "applicableScopes": [
+        "outfit",
+        "character",
+        "subject"
+      ],
+      "defaultScope": "outfit",
+      "description": "常见成熟服饰款式快捷入口，展开后可独立微调衣长、腰线、廓形与工艺",
+      "entries": [
+        {
+          "id": "comp-mini-skirt",
+          "zh": "迷你裙",
+          "en": "Mini skirt",
+          "concept": "裙摆截短至大腿中上部的短款半身裙，通过大幅拉高下装比例塑造轻快利落的年轻廓形。",
+          "visualEffect": "人物双腿线条得到充分展露，整体造型显得轻盈活泼、比例修长干练。",
+          "hierarchyGroup": {
+            "zh": "裙装",
+            "en": "Skirts"
+          },
+          "composedOf": [
+            "garm-skirt",
+            "hem-thigh"
+          ],
+          "occupiesDimensions": [
+            "garment_hem_length"
+          ]
+        },
+        {
+          "id": "comp-knee-skirt",
+          "zh": "及膝裙",
+          "en": "Knee-length skirt",
+          "concept": "裙长精准落于膝盖上下的经典半身裙，在端庄克制与日常灵动之间取得均衡比例。",
+          "visualEffect": "下装轮廓整洁得体，裙摆随步伐在膝际轻摆，呈现优雅稳重的气质。",
+          "hierarchyGroup": {
+            "zh": "裙装",
+            "en": "Skirts"
+          },
+          "composedOf": [
+            "garm-skirt",
+            "hem-knee"
+          ],
+          "occupiesDimensions": [
+            "garment_hem_length"
+          ]
+        },
+        {
+          "id": "comp-maxi-skirt",
+          "zh": "长裙",
+          "en": "Maxi skirt",
+          "concept": "裙摆垂落至脚踝附近的及踝半身长裙，依靠纵向垂坠面积营造舒展飘逸的视觉纵深。",
+          "visualEffect": "修长裙身流畅包裹下肢，行走间带出大片柔和褶皱与从容浪漫的垂坠感。",
+          "hierarchyGroup": {
+            "zh": "裙装",
+            "en": "Skirts"
+          },
+          "composedOf": [
+            "garm-skirt",
+            "hem-ankle"
+          ],
+          "occupiesDimensions": [
+            "garment_hem_length"
+          ]
+        },
+        {
+          "id": "comp-pleated-skirt",
+          "zh": "百褶裙",
+          "en": "Pleated skirt",
+          "concept": "在半身裙腰臀以下压制连续规整的细密折裥，借助几何褶线赋予裙摆节奏感与动态张力。",
+          "visualEffect": "裙面排布清晰有序的纵向褶皱明暗，转动或微风拂过时如扇面般轻盈散开。",
+          "hierarchyGroup": {
+            "zh": "裙装",
+            "en": "Skirts"
+          },
+          "composedOf": [
+            "garm-skirt",
+            "const-pleats"
+          ],
+          "occupiesDimensions": [
+            "garment_construction"
+          ]
+        },
+        {
+          "id": "comp-a-line-skirt",
+          "zh": "A字裙",
+          "en": "A-line skirt",
+          "concept": "腰部收合而下摆自然斜向展开成字母A廓形的半身裙，兼具利落线条与修饰臀胯的视觉平衡。",
+          "visualEffect": "裙身由纤细腰线流畅张开成简洁斜角裙摆，轮廓挺括轻快且显腿细。",
+          "hierarchyGroup": {
+            "zh": "裙装",
+            "en": "Skirts"
+          },
+          "composedOf": [
+            "garm-skirt",
+            "sil-a-line"
+          ],
+          "occupiesDimensions": [
+            "garment_silhouette"
+          ]
+        },
+        {
+          "id": "comp-wrap-skirt",
+          "zh": "裹裙",
+          "en": "Wrap skirt",
+          "concept": "以两片裙幅交叠环绕腰际并系结固定的裹身裙结构，自带斜向交襟线与不对称下摆层次。",
+          "visualEffect": "腰侧垂落系带，裙身呈现利落斜向交叠折线，步履间微露腿部动态。",
+          "hierarchyGroup": {
+            "zh": "裙装",
+            "en": "Skirts"
+          },
+          "composedOf": [
+            "garm-skirt",
+            "close-wrap"
+          ],
+          "occupiesDimensions": [
+            "garment_closure"
+          ]
+        },
+        {
+          "id": "comp-long-slit-skirt",
+          "zh": "开衩长裙",
+          "en": "Long slit skirt",
+          "concept": "在及踝长裙一侧或前幅切出修长开衩，将长裙的垂坠庄重与若隐若现的腿部留白巧妙结合。",
+          "visualEffect": "垂顺长裙随迈步自然分开一道利落衩口，走动时优雅显露修长腿部线条。",
+          "hierarchyGroup": {
+            "zh": "裙装",
+            "en": "Skirts"
+          },
+          "composedOf": [
+            "garm-skirt",
+            "hem-ankle",
+            "const-slits"
+          ],
+          "occupiesDimensions": [
+            "garment_hem_length"
+          ]
+        },
+        {
+          "id": "comp-pencil-skirt",
+          "zh": "铅笔裙",
+          "en": "Pencil skirt",
+          "concept": "紧贴腰臀并笔直向下微收至膝部的直筒修身裙，以克制干练的窄长廓形勾勒成熟体态曲线。",
+          "visualEffect": "裙身紧致贴合臀胯并笔直收于膝际，线条利落挺括，散发职场干练韵味。",
+          "aliases": [
+            "包臀裙",
+            "直筒修身裙"
+          ],
+          "hierarchyGroup": {
+            "zh": "裙装",
+            "en": "Skirts"
+          },
+          "composedOf": [
+            "garm-skirt",
+            "sil-straight",
+            "fit-close",
+            "hem-knee"
+          ],
+          "occupiesDimensions": [
+            "garment_silhouette",
+            "garment_fit",
+            "garment_hem_length"
+          ]
+        },
+        {
+          "id": "comp-mermaid-skirt",
+          "zh": "鱼尾裙",
+          "en": "Mermaid skirt",
+          "concept": "腰臀至膝部紧身收束、膝下骤然呈波浪状散开的及踝鱼尾廓形，突出强烈起伏的S形曲线。",
+          "visualEffect": "上半段紧密勾勒曲线，底部裙摆如鱼尾般华丽绽开，静止与行进都极富戏剧感。",
+          "hierarchyGroup": {
+            "zh": "裙装",
+            "en": "Skirts"
+          },
+          "composedOf": [
+            "garm-skirt",
+            "sil-mermaid",
+            "hem-ankle"
+          ],
+          "occupiesDimensions": [
+            "garment_silhouette",
+            "garment_hem_length"
+          ]
+        },
+        {
+          "id": "comp-ruffled-skirt",
+          "zh": "荷叶边蓬裙",
+          "en": "Ruffled full skirt",
+          "concept": "钟形蓬松裙廓叠加多层波浪荷叶边装饰，利用丰盈的褶边体积打造甜美复古的浪漫量感。",
+          "visualEffect": "裙摆层叠蓬起如花瓣波浪，边缘布满细碎灵动的曲线光影与轻盈少女感。",
+          "aliases": [
+            "蛋糕裙"
+          ],
+          "hierarchyGroup": {
+            "zh": "裙装",
+            "en": "Skirts"
+          },
+          "composedOf": [
+            "garm-skirt",
+            "sil-bell",
+            "emb-ruffles"
+          ],
+          "occupiesDimensions": [
+            "garment_silhouette"
+          ]
+        },
+        {
+          "id": "comp-high-waisted-trousers",
+          "zh": "高腰裤",
+          "en": "High-waisted trousers",
+          "concept": "将裤腰上提至自然细腰线及以上的经典裤装剪裁，通过重塑上下身分割点显著拉长腿部视觉。",
+          "visualEffect": "人物腰线上移收紧，腿长比例明显延伸，整体姿态显得挺拔利落有气场。",
+          "hierarchyGroup": {
+            "zh": "裤装",
+            "en": "Trousers"
+          },
+          "composedOf": [
+            "garm-trousers",
+            "waist-high"
+          ],
+          "occupiesDimensions": [
+            "waistline_height"
+          ]
+        },
+        {
+          "id": "comp-wide-leg-trousers",
+          "zh": "阔腿裤",
+          "en": "Wide-leg trousers",
+          "concept": "自臀胯向下全程保持宽大直垂裤管的宽松长裤，以大气松弛的布料垂坠弱化腿型束缚。",
+          "visualEffect": "裤管宽阔垂顺并形成修长纵向布褶，行进间飘逸洒脱，自带随性摩登气场。",
+          "hierarchyGroup": {
+            "zh": "裤装",
+            "en": "Trousers"
+          },
+          "composedOf": [
+            "garm-trousers",
+            "leg-wide"
+          ],
+          "occupiesDimensions": [
+            "trouser_leg_shape"
+          ]
+        },
+        {
+          "id": "comp-skinny-trousers",
+          "zh": "修身窄脚裤",
+          "en": "Skinny trousers",
+          "concept": "从大腿一路收窄至脚踝的紧身贴合裤型，紧随人体腿部解剖轮廓勾勒精干利落的窄长线条。",
+          "visualEffect": "裤身紧密包裹双腿，膝弯与脚踝处出现细密贴身褶皱，下装轮廓干练修长。",
+          "aliases": [
+            "紧身裤",
+            "铅笔裤"
+          ],
+          "hierarchyGroup": {
+            "zh": "裤装",
+            "en": "Trousers"
+          },
+          "composedOf": [
+            "garm-trousers",
+            "leg-skinny",
+            "fit-close"
+          ],
+          "occupiesDimensions": [
+            "trouser_leg_shape",
+            "garment_fit"
+          ]
+        },
+        {
+          "id": "comp-flared-trousers",
+          "zh": "喇叭裤",
+          "en": "Flared trousers",
+          "concept": "膝盖以上贴合修身、膝下向外逐渐宽展成钟形裤脚的复古裤装，兼具曲线感与摇曳律动。",
+          "visualEffect": "裤腿自膝际优雅张开覆盖鞋面，走动时下摆摆动生风，流露鲜明复古时髦感。",
+          "hierarchyGroup": {
+            "zh": "裤装",
+            "en": "Trousers"
+          },
+          "composedOf": [
+            "garm-trousers",
+            "leg-flared"
+          ],
+          "occupiesDimensions": [
+            "trouser_leg_shape"
+          ]
+        },
+        {
+          "id": "comp-cargo-trousers",
+          "zh": "多袋工装裤",
+          "en": "Cargo trousers",
+          "concept": "宽松耐磨长裤融合腿侧大型立体翻盖贴袋与工装缝线，突出硬朗实用主义与街头机能轮廓。",
+          "visualEffect": "裤管松垮有型，大腿外侧凸起醒目的立体口袋与车线，硬朗帅气且层次丰富。",
+          "aliases": [
+            "工装裤",
+            "机能裤"
+          ],
+          "hierarchyGroup": {
+            "zh": "裤装",
+            "en": "Trousers"
+          },
+          "composedOf": [
+            "garm-trousers",
+            "fit-loose",
+            "pocket-flap"
+          ],
+          "typicalAssociations": [
+            "wear-workwear",
+            "mat-cotton"
+          ],
+          "occupiesDimensions": [
+            "garment_fit"
+          ]
+        },
+        {
+          "id": "comp-denim-jeans",
+          "zh": "斜纹牛仔裤",
+          "en": "Denim jeans",
+          "concept": "以高密棉质斜纹丹宁布裁制的经典长裤，通常搭配撞色明线、金属铆钉与自然水洗猫须肌理。",
+          "visualEffect": "裤面清晰呈现斜纹丹宁织理与明线金属细节，质感挺括耐穿，随性街头感十足。",
+          "aliases": [
+            "牛仔裤",
+            "jeans"
+          ],
+          "hierarchyGroup": {
+            "zh": "裤装",
+            "en": "Trousers"
+          },
+          "composedOf": [
+            "garm-trousers",
+            "mat-cotton",
+            "weave-twill"
+          ],
+          "typicalAssociations": [
+            "leg-straight",
+            "emb-metal-hardware"
+          ],
+          "occupiesDimensions": [
+            "base_material",
+            "woven_structure"
+          ]
+        },
+        {
+          "id": "comp-hot-pants",
+          "zh": "高腰热裤",
+          "en": "High-waisted mini shorts",
+          "concept": "结合高腰提拉与超短至大腿根部的紧致短裤版型，以极简布料覆盖凸显清爽热辣的夏日比例。",
+          "visualEffect": "腰线高挑紧贴，裤腿极短利落，最大限度展露腿部线条与活力动感。",
+          "aliases": [
+            "热裤",
+            "超短裤"
+          ],
+          "hierarchyGroup": {
+            "zh": "裤装",
+            "en": "Trousers"
+          },
+          "composedOf": [
+            "garm-shorts",
+            "waist-high",
+            "hem-thigh"
+          ],
+          "occupiesDimensions": [
+            "waistline_height",
+            "garment_hem_length"
+          ]
+        },
+        {
+          "id": "comp-crop-top",
+          "zh": "露脐短上衣",
+          "en": "Crop top",
+          "concept": "衣长截短至腰线以上的修身短款上衣，借由露出腰腹留白打破常规比例并强调轻快街头感。",
+          "visualEffect": "上衣紧贴身形止于肋下或腰际，自然显露纤细腰线，整体比例更显高挑利落。",
+          "aliases": [
+            "短款上衣",
+            "露腰上衣"
+          ],
+          "hierarchyGroup": {
+            "zh": "上装与外套",
+            "en": "Tops & Outerwear"
+          },
+          "composedOf": [
+            "garm-tshirt",
+            "hem-waist",
+            "fit-close"
+          ],
+          "occupiesDimensions": [
+            "garment_hem_length",
+            "garment_fit"
+          ]
+        },
+        {
+          "id": "comp-oversized-hoodie",
+          "zh": "宽松连帽卫衣",
+          "en": "Oversized hoodie",
+          "concept": "落肩宽大版型搭配立体连帽与松弛衣身，用富有空气感的厚实棉质廓形营造慵懒街头氛围。",
+          "visualEffect": "肩线自然下垂，袖身与衣摆堆叠出饱满松软褶皱，整体休闲随性且包裹感强。",
+          "aliases": [
+            "落肩卫衣"
+          ],
+          "hierarchyGroup": {
+            "zh": "上装与外套",
+            "en": "Tops & Outerwear"
+          },
+          "composedOf": [
+            "garm-hoodie",
+            "fit-oversized"
+          ],
+          "occupiesDimensions": [
+            "garment_fit"
+          ]
+        },
+        {
+          "id": "comp-turtleneck-sweater",
+          "zh": "高领针织毛衣",
+          "en": "Turtleneck sweater",
+          "concept": "柔软针织毛衣结合高耸包裹颈部的翻折或堆叠高领，凸显温暖厚实的秋冬织物肌理与知性气质。",
+          "visualEffect": "厚实针织纹路清晰可辨，高领紧柔环绕脖颈，勾勒出温润沉静的文艺氛围。",
+          "aliases": [
+            "高领毛衣"
+          ],
+          "hierarchyGroup": {
+            "zh": "上装与外套",
+            "en": "Tops & Outerwear"
+          },
+          "composedOf": [
+            "garm-sweater",
+            "collar-turtleneck"
+          ],
+          "typicalAssociations": [
+            "mat-wool"
+          ],
+          "occupiesDimensions": [
+            "collar_structure"
+          ]
+        },
+        {
+          "id": "comp-puff-sleeve-blouse",
+          "zh": "泡泡袖衬衫",
+          "en": "Puff-sleeve blouse",
+          "concept": "衬衫版型结合肩袖处抽褶鼓起的泡泡袖与利落方领，在古典宫廷浪漫与清爽现代剪裁间取得平衡。",
+          "visualEffect": "双肩呈圆润饱满的蓬起弧度，锁骨处由方领敞开，造型复古甜美又显肩颈精致。",
+          "hierarchyGroup": {
+            "zh": "上装与外套",
+            "en": "Tops & Outerwear"
+          },
+          "composedOf": [
+            "garm-shirt",
+            "sleeve-puff",
+            "neck-square"
+          ],
+          "occupiesDimensions": [
+            "sleeve_shape",
+            "neckline_shape"
+          ]
+        },
+        {
+          "id": "comp-cropped-leather-jacket",
+          "zh": "短款皮夹克",
+          "en": "Cropped leather jacket",
+          "concept": "以硬挺皮革、齐腰短裁与金属拉链组合的机车风夹克，凝聚锐利廓形、光泽皮纹与不羁反叛气息。",
+          "visualEffect": "肩袖挺括有棱角，皮面泛着半哑油润光泽，金属拉链与扣件点缀出飒爽酷感。",
+          "aliases": [
+            "机车皮衣",
+            "皮夹克"
+          ],
+          "hierarchyGroup": {
+            "zh": "上装与外套",
+            "en": "Tops & Outerwear"
+          },
+          "composedOf": [
+            "garm-jacket",
+            "mat-leather",
+            "hem-waist",
+            "close-zipper"
+          ],
+          "typicalAssociations": [
+            "emb-metal-hardware"
+          ],
+          "occupiesDimensions": [
+            "base_material",
+            "garment_hem_length"
+          ]
+        },
+        {
+          "id": "comp-belted-trench-coat",
+          "zh": "束腰长风衣",
+          "en": "Belted trench coat",
+          "concept": "及小腿的经典双排扣长风衣配以腰带收束，既保留防风挡片等硬朗细节，又收出优雅沙漏腰身。",
+          "visualEffect": "腰带系紧勒出清晰褶皱，下摆随风扬起利落衣角，呈现出英伦电影般的飒爽气场。",
+          "aliases": [
+            "长风衣"
+          ],
+          "hierarchyGroup": {
+            "zh": "上装与外套",
+            "en": "Tops & Outerwear"
+          },
+          "composedOf": [
+            "garm-trench-coat",
+            "hem-calf",
+            "acc-belt"
+          ],
+          "occupiesDimensions": [
+            "garment_hem_length"
+          ]
+        },
+        {
+          "id": "comp-long-wool-coat",
+          "zh": "长款羊毛大衣",
+          "en": "Long wool overcoat",
+          "concept": "选用厚实垂顺的毛呢面料裁制至小腿长度的长大衣，常配经典平驳领，主打冬日高级质感与垂坠气场。",
+          "visualEffect": "大衣线条笔直厚重，毛呢表面呈现细腻绒感，宽大翻领与长摆衬托出沉稳高级感。",
+          "aliases": [
+            "呢子大衣",
+            "长款大衣"
+          ],
+          "hierarchyGroup": {
+            "zh": "上装与外套",
+            "en": "Tops & Outerwear"
+          },
+          "composedOf": [
+            "garm-coat",
+            "mat-wool",
+            "hem-calf"
+          ],
+          "typicalAssociations": [
+            "collar-notched-lapel"
+          ],
+          "occupiesDimensions": [
+            "base_material",
+            "garment_hem_length"
+          ]
+        },
+        {
+          "id": "comp-hooded-cloak",
+          "zh": "连帽长斗篷",
+          "en": "Hooded long cloak",
+          "concept": "无袖宽大剪裁连缀深邃兜帽并垂落至脚踝的长斗篷，自带神秘戏剧张力与古典奇幻叙事色彩。",
+          "visualEffect": "宽阔布料从肩头倾泻而下笼罩全身，深帽檐投下阴影，行进时衣袂翻飞极具神秘感。",
+          "aliases": [
+            "兜帽斗篷"
+          ],
+          "hierarchyGroup": {
+            "zh": "上装与外套",
+            "en": "Tops & Outerwear"
+          },
+          "composedOf": [
+            "garm-cloak",
+            "hem-ankle",
+            "fit-loose"
+          ],
+          "occupiesDimensions": [
+            "garment_hem_length",
+            "garment_fit"
+          ]
+        },
+        {
+          "id": "comp-fitted-suit",
+          "zh": "修身西装",
+          "en": "Fitted suit",
+          "concept": "结构挺括的收腰西装外套搭配修身西裤，通过精准肩线、驳领与合体剪裁呈现精致干练的正式着装。",
+          "visualEffect": "肩部平直利落，腰腹自然内收，衣裤线条笔挺干净，散发专业克制的精英气场。",
+          "hierarchyGroup": {
+            "zh": "连衣裙与套装",
+            "en": "Dresses & Suits"
+          },
+          "composedOf": [
+            "garm-suit-jacket",
+            "garm-trousers",
+            "fit-fitted"
+          ],
+          "typicalAssociations": [
+            "collar-notched-lapel",
+            "wear-formal"
+          ],
+          "occupiesDimensions": [
+            "garment_fit"
+          ]
+        },
+        {
+          "id": "comp-bodycon-dress",
+          "zh": "紧身连衣裙",
+          "en": "Bodycon dress",
+          "concept": "采用高弹贴合剪裁紧裹全身曲线的一体式连衣裙，摒弃多余装饰，直接以人体轮廓构成核心美感。",
+          "visualEffect": "裙身如第二层皮肤般紧密勾勒腰臀与肩背弧线，布面绷紧平整，摩登性感夺目。",
+          "hierarchyGroup": {
+            "zh": "连衣裙与套装",
+            "en": "Dresses & Suits"
+          },
+          "composedOf": [
+            "garm-dress",
+            "fit-skin-tight"
+          ],
+          "occupiesDimensions": [
+            "garment_fit"
+          ]
+        },
+        {
+          "id": "comp-off-shoulder-dress",
+          "zh": "露肩连衣裙",
+          "en": "Off-shoulder dress",
+          "concept": "将领口水平下移至双肩外侧的一字露肩连衣裙，横向延展肩颈留白，突出优雅柔美的女性锁骨线条。",
+          "visualEffect": "双肩与锁骨完整展露，领缘轻搭上臂，整体轮廓显得浪漫轻盈、优雅迷人。",
+          "hierarchyGroup": {
+            "zh": "连衣裙与套装",
+            "en": "Dresses & Suits"
+          },
+          "composedOf": [
+            "garm-dress",
+            "neck-off-shoulder"
+          ],
+          "occupiesDimensions": [
+            "neckline_shape"
+          ]
+        },
+        {
+          "id": "comp-slip-dress",
+          "zh": "丝绸吊带长裙",
+          "en": "Silk slip dress",
+          "concept": "纤细肩带悬挂柔滑真丝面料并垂至小腿的极简吊带裙，借斜裁流动光泽营造慵懒高级的贴身垂感。",
+          "visualEffect": "真丝裙面滑过水波般细腻柔光，衣料顺着身形自然垂落起伏，轻盈妩媚又显松弛。",
+          "aliases": [
+            "吊带裙",
+            "真丝吊带裙"
+          ],
+          "hierarchyGroup": {
+            "zh": "连衣裙与套装",
+            "en": "Dresses & Suits"
+          },
+          "composedOf": [
+            "garm-dress",
+            "sleeve-none",
+            "mat-silk",
+            "hem-calf"
+          ],
+          "occupiesDimensions": [
+            "sleeve_length",
+            "base_material",
+            "garment_hem_length"
+          ]
+        },
+        {
+          "id": "comp-evening-gown",
+          "zh": "拖地晚礼服",
+          "en": "Floor-length evening gown",
+          "concept": "裙摆垂落曳地的正式晚宴长礼服，融合华丽廓形、精致腰线与隆重仪态，是红毯与舞会的核心装束。",
+          "visualEffect": "长曳裙摆铺展地面并泛出礼服织物华彩，人物身姿修长挺拔，极具仪式感与星光魅力。",
+          "aliases": [
+            "晚礼服",
+            "礼服长裙"
+          ],
+          "hierarchyGroup": {
+            "zh": "连衣裙与套装",
+            "en": "Dresses & Suits"
+          },
+          "composedOf": [
+            "garm-dress",
+            "hem-floor",
+            "wear-evening"
+          ],
+          "typicalAssociations": [
+            "neck-sweetheart",
+            "sil-mermaid"
+          ],
+          "occupiesDimensions": [
+            "garment_hem_length"
+          ]
+        },
+        {
+          "id": "comp-wide-sleeve-robe",
+          "zh": "宽袖长袍",
+          "en": "Wide-sleeve flowing robe",
+          "concept": "宽大松弛的及踝袍身配以喇叭状大广袖，通过丰沛飘逸的布幅塑造超脱凡俗的东方或奇幻学者气度。",
+          "visualEffect": "宽袖垂落叠出大弧度衣褶，举手投足间袖摆与袍角翻涌流动，仙气或神秘感扑面而来。",
+          "aliases": [
+            "法师袍",
+            "宽袖袍"
+          ],
+          "hierarchyGroup": {
+            "zh": "连衣裙与套装",
+            "en": "Dresses & Suits"
+          },
+          "composedOf": [
+            "garm-robe",
+            "sleeve-bell",
+            "hem-ankle",
+            "fit-loose"
+          ],
+          "occupiesDimensions": [
+            "sleeve_shape",
+            "garment_hem_length",
+            "garment_fit"
+          ]
+        },
+        {
+          "id": "comp-sheer-pantyhose",
+          "zh": "连裤丝袜",
+          "en": "Sheer pantyhose",
+          "concept": "由超薄半透明锦纶弹力纱编织的一体式连裤袜，在细腻遮瑕的同时以丝滑薄雾感柔化并提亮腿部轮廓。",
+          "visualEffect": "双腿覆上一层均匀透肤的细腻薄纱感，受光弧面滑过丝质柔光，边缘色泽自然加深。",
+          "aliases": [
+            "丝袜",
+            "连裤袜",
+            "黑丝",
+            "肉丝",
+            "pantyhose",
+            "sheer tights"
+          ],
+          "hierarchyGroup": {
+            "zh": "袜履与贴身",
+            "en": "Hosiery & Footwear"
+          },
+          "composedOf": [
+            "garm-tights",
+            "mat-nylon",
+            "trans-translucent",
+            "thick-ultra-thin"
+          ],
+          "typicalAssociations": [
+            "mat-elastane"
+          ],
+          "occupiesDimensions": [
+            "base_material",
+            "optical_translucency",
+            "material_thickness"
+          ]
+        },
+        {
+          "id": "comp-sheer-stockings",
+          "zh": "长筒丝袜",
+          "en": "Sheer thigh-high stockings",
+          "concept": "延伸至大腿中上部的超薄半透长筒尼龙袜，常在袜口饰以蕾丝花边，在大腿处形成鲜明的肌肤分界。",
+          "visualEffect": "薄透袜身紧贴腿部泛出细腻丝光，大腿袜口清晰勾勒勒痕与花边细节，精致魅惑。",
+          "aliases": [
+            "过膝丝袜",
+            "大腿袜",
+            "丝袜",
+            "stockings"
+          ],
+          "hierarchyGroup": {
+            "zh": "袜履与贴身",
+            "en": "Hosiery & Footwear"
+          },
+          "composedOf": [
+            "garm-stockings",
+            "mat-nylon",
+            "trans-translucent",
+            "thick-ultra-thin"
+          ],
+          "typicalAssociations": [
+            "emb-lace-trim"
+          ],
+          "occupiesDimensions": [
+            "base_material",
+            "optical_translucency",
+            "material_thickness"
+          ]
+        },
+        {
+          "id": "comp-fishnet-tights",
+          "zh": "渔网丝袜",
+          "en": "Fishnet tights",
+          "concept": "以镂空菱形或六角网眼结构编织的尼龙连裤袜，借由规律几何网格与裸露肌肤形成强烈视觉对比。",
+          "visualEffect": "双腿表面布满随肌肉曲线拉伸疏密变化的立体网纹，自带鲜明的朋克或复古张力。",
+          "aliases": [
+            "渔网袜",
+            "网袜"
+          ],
+          "hierarchyGroup": {
+            "zh": "袜履与贴身",
+            "en": "Hosiery & Footwear"
+          },
+          "composedOf": [
+            "garm-tights",
+            "texsurf-open-mesh",
+            "mat-nylon"
+          ],
+          "occupiesDimensions": [
+            "base_material"
+          ]
+        },
+        {
+          "id": "comp-lace-corset",
+          "zh": "蕾丝束腰胸衣",
+          "en": "Lace-up corset",
+          "concept": "内置鱼骨塑形的束腰胸衣结合交叉抽绳系带与镂空蕾丝面料，融合维多利亚古典雕塑腰身与哥特华丽感。",
+          "visualEffect": "腰线被显著收紧成挺括沙漏状，抽绳系带与繁复蕾丝花纹交织出精致复古的立体层次。",
+          "aliases": [
+            "哥特束腰",
+            "紧身马甲"
+          ],
+          "hierarchyGroup": {
+            "zh": "袜履与贴身",
+            "en": "Hosiery & Footwear"
+          },
+          "composedOf": [
+            "garm-corset",
+            "close-lacing",
+            "texsurf-lace"
+          ],
+          "occupiesDimensions": [
+            "garment_closure"
+          ]
+        },
+        {
+          "id": "comp-lace-up-boots",
+          "zh": "系带皮革长靴",
+          "en": "Lace-up leather boots",
+          "concept": "硬挺皮革靴筒结合正面多排金属孔眼交叉系带，兼顾军工装的机能包裹感与利落帅气的街头态度。",
+          "visualEffect": "皮质靴身挺括带光泽折痕，前排密集鞋带与厚实鞋底勾勒出硬朗干练的足部轮廓。",
+          "aliases": [
+            "马丁靴",
+            "绑带靴",
+            "作战靴"
+          ],
+          "hierarchyGroup": {
+            "zh": "袜履与贴身",
+            "en": "Hosiery & Footwear"
+          },
+          "composedOf": [
+            "garm-boots",
+            "mat-leather",
+            "close-lacing"
+          ],
+          "occupiesDimensions": [
+            "base_material"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "painting_shortcut",
+      "name": {
+        "zh": "绘画快捷复合词",
+        "en": "Painting Shortcuts"
+      },
+      "layer": "visual_expression",
+      "categoryId": "l4-painting-render-shortcuts",
+      "type": "C",
+      "applicableMedia": [
+        "painting_2d",
+        "graphic_art",
+        "mixed_media"
+      ],
+      "description": "由绘画材料、技法、工具与笔触特征构成的成熟二维绘画表现快捷词",
+      "entries": [
+        {
+          "id": "comp-impasto-oil",
+          "zh": "厚涂油画",
+          "en": "Impasto oil painting",
+          "concept": "使用浓稠油画颜料以画刀或硬毛笔厚重堆砌，令颜料在画布上隆起实体肌理，兼具色彩饱和度与浮雕感。",
+          "visualEffect": "画面布满立体凸起的厚实笔触与刮刀痕，侧光下颜料脊线自带明暗，表现力奔放强烈。",
+          "composedOf": [
+            "paint-oil",
+            "tech-impasto",
+            "bvis-pronounced"
+          ],
+          "typicalAssociations": [
+            "sup-canvas",
+            "tool-palette-knife"
+          ],
+          "occupiesDimensions": [
+            "painting_material",
+            "brushstroke_visibility"
+          ]
+        },
+        {
+          "id": "comp-impressionist-oil",
+          "zh": "印象派油画",
+          "en": "Impressionist oil painting",
+          "concept": "融合油画颜料、破碎色块与可见短笔触的印象派绘画表现，可独立绑定至背景或局部区域。",
+          "visualEffect": "呈现鲜活的油画笔触肌理、冷暖色光交织与印象派松弛边缘。",
+          "aliases": [
+            "印象主义油画表现"
+          ],
+          "composedOf": [
+            "paint-oil",
+            "art-impressionism",
+            "tech-broken-color",
+            "bvis-visible"
+          ],
+          "typicalAssociations": [
+            "borg-short",
+            "sup-canvas"
+          ],
+          "occupiesDimensions": [
+            "painting_material",
+            "brushstroke_visibility"
+          ]
+        },
+        {
+          "id": "comp-transparent-watercolor",
+          "zh": "透明水彩",
+          "en": "Transparent watercolor",
+          "concept": "借助透明水彩颜料与清水湿画晕染，依靠纸底白度提亮色层，通过多次透明叠色呈现轻灵空气感。",
+          "visualEffect": "色彩清透水润且自然渗化交融，边缘留有微妙水渍与纸纹肌理，整体明快通透。",
+          "aliases": [
+            "水彩晕染"
+          ],
+          "composedOf": [
+            "paint-watercolor",
+            "tech-wash"
+          ],
+          "typicalAssociations": [
+            "sup-paper",
+            "tech-wet-on-wet"
+          ],
+          "occupiesDimensions": [
+            "painting_material"
+          ]
+        },
+        {
+          "id": "comp-pen-ink",
+          "zh": "钢笔淡彩/钢笔墨水画",
+          "en": "Pen and ink drawing",
+          "concept": "以钢笔蘸取墨水完成完整清晰的轮廓线稿，通过线条粗细顿挫与留白交代结构，呈现利落手绘插画感。",
+          "visualEffect": "黑墨线条锐利笃定、疏密有致，形体轮廓清晰明快，透出经典纸本插画的精致书卷气。",
+          "composedOf": [
+            "paint-ink",
+            "tool-pen",
+            "line-full-art"
+          ],
+          "occupiesDimensions": [
+            "painting_material",
+            "line_presence"
+          ]
+        },
+        {
+          "id": "comp-pen-cross-hatching",
+          "zh": "钢笔交叉排线",
+          "en": "Pen cross-hatching",
+          "concept": "纯以钢笔墨水沿形体走向反复叠加多方向交叉排线，利用网格疏密替代涂抹来构建细腻灰阶与体积。",
+          "visualEffect": "暗部由细密交错的钢笔网线织就，明暗过渡富有版画般严谨的节奏与复古雕版质感。",
+          "composedOf": [
+            "paint-ink",
+            "tool-pen",
+            "hatch-cross"
+          ],
+          "occupiesDimensions": [
+            "painting_material"
+          ]
+        },
+        {
+          "id": "comp-charcoal-drawing",
+          "zh": "炭笔画",
+          "en": "Charcoal drawing",
+          "concept": "以松软炭条在粗糙素描纸上铺陈并擦抹晕染，擅长大跨度深黑与亮白对比，极具戏剧性素描张力。",
+          "visualEffect": "画面呈现出绒密深邃的哑黑暗部、蓬松柔和的揉擦过渡与颗粒感十足的纸面肌理。",
+          "composedOf": [
+            "paint-charcoal",
+            "sup-paper"
+          ],
+          "typicalAssociations": [
+            "tool-charcoal-stick",
+            "blend-soft"
+          ],
+          "occupiesDimensions": [
+            "painting_material",
+            "painting_support"
+          ]
+        },
+        {
+          "id": "comp-graphite-drawing",
+          "zh": "铅笔素描",
+          "en": "Graphite drawing",
+          "concept": "用不同硬度石墨铅笔在素描纸上排线塑形，借由细腻灰调层叠与精准结构线再现对象体积与质感。",
+          "visualEffect": "整体呈温润银灰调，笔触精细有序且保留微妙石墨微光与纸纹颗粒，写实感克制纯粹。",
+          "composedOf": [
+            "paint-graphite",
+            "sup-paper",
+            "tool-pencil"
+          ],
+          "occupiesDimensions": [
+            "painting_material",
+            "painting_support"
+          ]
+        },
+        {
+          "id": "comp-ink-wash",
+          "zh": "水墨画",
+          "en": "Ink wash painting",
+          "concept": "运用毛笔调和松烟墨汁与清水在宣纸上挥洒晕染，以焦浓重淡清的墨色层次与大面积留白传达意境。",
+          "visualEffect": "笔墨枯润相生，水墨在纸面氤氲散开，虚实掩映间流露清雅空灵的东方诗意韵味。",
+          "composedOf": [
+            "paint-ink",
+            "tech-wash",
+            "tool-ink-brush"
+          ],
+          "typicalAssociations": [
+            "sup-paper",
+            "trad-chinese-ink"
+          ],
+          "occupiesDimensions": [
+            "painting_material"
+          ]
+        },
+        {
+          "id": "comp-digital-impasto",
+          "zh": "数字厚涂",
+          "en": "Digital impasto painting",
+          "concept": "在数字绘画中运用模拟油画肌理的厚涂笔刷，以块面塑形与可见笔触替代线稿，兼顾写实光影与手绘味。",
+          "visualEffect": "色彩饱满浑厚、色块衔接利落且留有鲜明数字笔刷肌理，兼具插画立体感与生动笔意。",
+          "composedOf": [
+            "paint-digital",
+            "tech-impasto",
+            "bvis-visible"
+          ],
+          "typicalAssociations": [
+            "tool-digital-brush"
+          ],
+          "occupiesDimensions": [
+            "painting_material",
+            "brushstroke_visibility"
+          ]
+        },
+        {
+          "id": "comp-flat-color-illustration",
+          "zh": "平涂插画",
+          "en": "Flat-color illustration",
+          "concept": "以大面积均匀纯色块配合简洁轮廓线组织画面，弱化复杂立体阴影，突出平面构成与现代装饰美感。",
+          "visualEffect": "画面色块干净利落、明快抢眼，形体凝练扁平，极具现代绘本与潮流平面海报感。",
+          "composedOf": [
+            "tech-flat-color",
+            "cblock-large",
+            "line-contour"
+          ],
+          "occupiesDimensions": [
+            "line_presence"
+          ]
+        },
+        {
+          "id": "comp-cel-2d",
+          "zh": "赛璐璐平涂插画",
+          "en": "Cel-shaded 2D illustration",
+          "concept": "现代二维数字绘画高频上色方式：清晰线稿配合均匀平涂色块与硬边缘阶梯明暗阴影。",
+          "visualEffect": "角色与景物轮廓线利落干净，受光与背光以鲜明硬边色块二分，呈现典型日系动画质感。",
+          "aliases": [
+            "赛璐璐上色",
+            "二维赛璐璐",
+            "赛璐珞上色",
+            "二分平涂"
+          ],
+          "composedOf": [
+            "shade-cel",
+            "tech-flat-color",
+            "line-full-art",
+            "pedge-hard"
+          ],
+          "typicalAssociations": [
+            "anim-anime",
+            "lcont-clean-precise"
+          ],
+          "occupiesDimensions": [
+            "shading_style",
+            "line_presence",
+            "painting_edge_softness"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "render_shortcut",
+      "name": {
+        "zh": "造型与渲染快捷复合词",
+        "en": "Modeling & Rendering Shortcuts"
+      },
+      "layer": "visual_expression",
+      "categoryId": "l4-painting-render-shortcuts",
+      "type": "C",
+      "applicableMedia": [
+        "cg_3d",
+        "physical_sculpture",
+        "mixed_media"
+      ],
+      "description": "整合三维造型语言、再现程度、渲染目标与着色风格的成熟三维复合概念",
+      "entries": [
+        {
+          "id": "comp-photoreal-cgi",
+          "zh": "照片级写实三维",
+          "en": "Photorealistic CGI",
+          "concept": "基于物理渲染管线、自然写实比例与路径追踪全局光照，力求三维画面在光影材质上难辨真假。",
+          "visualEffect": "材质反射折射与柔和漫射阴影高度逼真，景深与曝光宛如实拍电影摄影机直出。",
+          "composedOf": [
+            "rend-photorealistic",
+            "fw-pbr",
+            "rep-naturalistic"
+          ],
+          "typicalAssociations": [
+            "algo-path-tracing",
+            "rfx-global-illum"
+          ],
+          "occupiesDimensions": [
+            "render_target_goal",
+            "shading_framework",
+            "representation_level"
+          ]
+        },
+        {
+          "id": "comp-hyperreal-char-render",
+          "zh": "超写实三维角色渲染",
+          "en": "Hyperrealistic 3D character render",
+          "concept": "在物理写实三维基础上极致刻画微米级毛孔、绒毛与皮肤次表面散射，实现超越肉眼审视的逼真角色。",
+          "visualEffect": "人物肌肤透出鲜活血色与细腻毛孔纹理，眼神湿润反光，细节密度达到纤毫毕现的震撼度。",
+          "aliases": [
+            "超写实三维表现"
+          ],
+          "composedOf": [
+            "rend-hyperrealistic",
+            "fw-pbr",
+            "detail-intricate",
+            "dscale-micro"
+          ],
+          "typicalAssociations": [
+            "algo-path-tracing",
+            "phen-sss",
+            "skin-visible-pores"
+          ],
+          "occupiesDimensions": [
+            "render_target_goal",
+            "shading_framework",
+            "detail_density"
+          ]
+        },
+        {
+          "id": "comp-stylized-real-cgi",
+          "zh": "风格化写实三维",
+          "en": "Stylized realistic CGI",
+          "concept": "将微幅提炼的艺术化造型比例与真实物理光照材质结合，在真实可信与审美理想化之间达成平衡。",
+          "visualEffect": "人物或物体廓形精炼美观，同时表面保留细腻真实的材质光影与柔和电影级质感。",
+          "composedOf": [
+            "rend-stylized-realism",
+            "fw-pbr",
+            "rep-slightly-stylized"
+          ],
+          "occupiesDimensions": [
+            "render_target_goal",
+            "shading_framework",
+            "representation_level"
+          ]
+        },
+        {
+          "id": "comp-cartoon-3d",
+          "zh": "卡通三维角色",
+          "en": "Cartoon 3D character",
+          "concept": "借鉴动画电影的夸张头身比例、大眼五官与圆润光滑曲面模型，塑造亲和灵动的风格化三维角色。",
+          "visualEffect": "角色线条饱满流畅、比例夸张讨喜，神态生动鲜活，整体如主流三维动画电影剧照。",
+          "composedOf": [
+            "anim-stylized-3d",
+            "rep-stylized",
+            "exag-strong"
+          ],
+          "typicalAssociations": [
+            "mesh-smooth",
+            "sil-cont-smooth"
+          ],
+          "occupiesDimensions": [
+            "representation_level",
+            "exaggeration_level"
+          ]
+        },
+        {
+          "id": "comp-hard-surface-scifi",
+          "zh": "硬表面科幻三维",
+          "en": "Hard-surface sci-fi 3D",
+          "concept": "结合精密硬表面机械建模、倒角装甲分缝与物理金属材质，打造高完成度的未来工业与科幻载具美学。",
+          "visualEffect": "机身遍布精密接缝、利落倒角高光与拉丝金属磨损，呈现冰冷硬核的未来工业质感。",
+          "composedOf": [
+            "mod-hard-surface",
+            "prod-hard-surface-scifi",
+            "fw-pbr"
+          ],
+          "typicalAssociations": [
+            "edge-chamfered",
+            "comp-brushed-metal"
+          ],
+          "occupiesDimensions": [
+            "shading_framework"
+          ]
+        },
+        {
+          "id": "comp-low-poly-render",
+          "zh": "低多边形三维",
+          "en": "Low-poly 3D render",
+          "concept": "刻意使用极低面数网格并保留平直三角或四边刻面，不作平滑过渡，以几何折纸感构建极简三维美学。",
+          "visualEffect": "物体由棱角分明的平坦多边形拼合而成，每个切面呈现独立色块明暗，清爽利落。",
+          "composedOf": [
+            "mod-low-poly",
+            "mesh-faceted",
+            "plane-faceted"
+          ],
+          "occupiesDimensions": [
+            "mesh_visual_mode"
+          ]
+        },
+        {
+          "id": "comp-cel-shaded-3d",
+          "zh": "赛璐璐三维渲染",
+          "en": "Cel-shaded 3D render",
+          "concept": "在三维模型上运用非真实感卡通着色器与阶梯化硬边阴影，并常辅以轮廓描边，实现三转二的动画观感。",
+          "visualEffect": "三维主体呈现干净的硬边二分明暗与鲜亮平涂色阶，旋转镜头时宛如手绘番剧画面。",
+          "composedOf": [
+            "rend-npr",
+            "shade-cel",
+            "fw-non-physical"
+          ],
+          "occupiesDimensions": [
+            "render_target_goal",
+            "shading_style",
+            "shading_framework"
+          ]
+        },
+        {
+          "id": "comp-painterly-3d",
+          "zh": "绘画感三维渲染",
+          "en": "Painterly 3D render",
+          "concept": "通过非物理着色与手绘笔触贴图打破三维塑料感，将立体光影空间与二维厚涂插画笔意融为一体。",
+          "visualEffect": "立体模型表面覆盖鲜活的油画或水粉笔触，色彩过渡充满手绘温度与概念原画气息。",
+          "composedOf": [
+            "rend-npr",
+            "shade-painterly",
+            "fw-non-physical"
+          ],
+          "occupiesDimensions": [
+            "render_target_goal",
+            "shading_style",
+            "shading_framework"
+          ]
+        },
+        {
+          "id": "comp-classical-sculptural",
+          "zh": "古典雕塑感造型",
+          "en": "Classical sculptural form",
+          "concept": "遵循古典解剖写实比例、凝练体块雕塑感与重心微倾姿态，重现文艺复兴或古希腊石雕般的庄严永恒。",
+          "visualEffect": "形体体块清晰浑厚，肌肉与衣褶起伏如精雕大理石般流畅庄重，光影雕塑感极强。",
+          "composedOf": [
+            "sculpt-classical",
+            "mod-sculptural",
+            "htb-naturalistic"
+          ],
+          "typicalAssociations": [
+            "mat-marble",
+            "pose-contrapposto"
+          ],
+          "occupiesDimensions": [
+            "head_to_body_ratio"
+          ]
+        },
+        {
+          "id": "comp-inflatable-sculpture",
+          "zh": "充气雕塑造型",
+          "en": "Inflatable sculptural form",
+          "concept": "结合气压鼓胀变形、圆润无缝的饱满体积与高光膜材表现，呈现波普艺术气球雕塑般轻盈俏皮的造型。",
+          "visualEffect": "物体向外圆鼓膨起、接缝处形成柔和挤压褶痕，表面流转明亮圆滑的气球般高光。",
+          "composedOf": [
+            "sculpt-inflatable",
+            "def-inflation",
+            "vol-bulging",
+            "sil-cont-smooth"
+          ],
+          "typicalAssociations": [
+            "gloss-high",
+            "mat-pvc"
+          ],
+          "occupiesDimensions": [
+            "volume_fullness",
+            "silhouette_continuity"
+          ]
+        }
+      ]
+    }
+  ]
+}

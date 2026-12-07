@@ -1,0 +1,1505 @@
+{
+  "$schema": "./lexicon-module.schema.json",
+  "module": "l2_art_direction",
+  "version": "2.0.0",
+  "dimensions": [
+    {
+      "id": "historical_art_movement",
+      "name": {
+        "zh": "历史艺术风格与运动",
+        "en": "Historical Art Movements"
+      },
+      "layer": "art_direction",
+      "categoryId": "l2-historical-movements",
+      "type": "H",
+      "secondaryTypes": [
+        "M"
+      ],
+      "applicableScopes": [
+        "global",
+        "subject",
+        "background",
+        "environment"
+      ],
+      "granularity": "high_level",
+      "tier": "quick",
+      "entries": [
+        {
+          "id": "art-classicism",
+          "zh": "古典主义",
+          "en": "Classicism",
+          "concept": "源自古希腊罗马美学传统，崇尚理性秩序、黄金比例与克制典雅，追求永恒而普世的理想化和谐之美。",
+          "visualEffect": "构图对称严谨，轮廓清晰端庄，人物比例匀称理想，色调沉稳含蓄，整体透出肃穆而平衡的典雅感。"
+        },
+        {
+          "id": "art-renaissance",
+          "zh": "文艺复兴",
+          "en": "Renaissance",
+          "concept": "14至16世纪兴起于意大利的人文主义艺术复兴，将线性透视、解剖写实与古典神韵融入宗教与世俗题材。",
+          "visualEffect": "纵深透视严密，明暗过渡柔和自然，人物神态庄重立体，衣褶厚重考究，常带温暖的金棕油画光泽。"
+        },
+        {
+          "id": "art-mannerism",
+          "zh": "矫饰主义",
+          "en": "Mannerism",
+          "concept": "盛期文艺复兴后兴起的风格主义，刻意打破均衡比例，以拉长肢体、扭转姿态与智性奇巧表达优雅张力。",
+          "visualEffect": "人物颈项与四肢修长蛇形扭转，空间略显失衡拥挤，色彩偏冷艳酸亮，透出精致而略带不安的戏剧感。"
+        },
+        {
+          "id": "art-baroque",
+          "zh": "巴洛克",
+          "en": "Baroque",
+          "concept": "17世纪风靡欧洲天主教宫廷与教会的华丽风格，强调动感、情感冲击、宏大叙事与强烈的舞台剧张力。",
+          "visualEffect": "强明暗聚光对比，对角线动态构图，繁复烫金雕饰与翻涌织物并置，画面丰盈厚重、极具戏剧震撼力。",
+          "relations": {
+            "conflictsWith": [
+              "art-minimalism",
+              "art-bauhaus"
+            ]
+          }
+        },
+        {
+          "id": "art-rococo",
+          "zh": "洛可可",
+          "en": "Rococo",
+          "concept": "18世纪诞生于法国贵族沙龙的轻盈风格，以贝壳卷草纹饰、田园欢愉与精致享乐取代巴洛克的沉重庄严。",
+          "visualEffect": "粉蓝、浅桃、奶油金等柔美粉彩色主导，S形与C形曲线轻盈盘绕，细节精致甜美，氛围轻快优雅。",
+          "relations": {
+            "conflictsWith": [
+              "art-minimalism",
+              "art-bauhaus"
+            ]
+          }
+        },
+        {
+          "id": "art-neoclassicism",
+          "zh": "新古典主义",
+          "en": "Neoclassicism",
+          "concept": "18世纪中后期呼应启蒙思想与庞贝考古热潮的复古运动，借古希腊罗马英雄母题颂扬理性、美德与秩序。",
+          "visualEffect": "线条利落如浮雕，构图冷静克制且强调水平纵深，光线澄澈均匀，色彩冷峻明净，散发凛然史诗气度。"
+        },
+        {
+          "id": "art-romanticism",
+          "zh": "浪漫主义",
+          "en": "Romanticism",
+          "concept": "18世纪末至19世纪初反抗启蒙理性的思潮，推崇炽烈情感、个体想象、自然崇高感与神秘悲壮的英雄主义。",
+          "visualEffect": "风暴云海与戏剧光束交织，笔触奔放富有动势，明暗反差剧烈，人物在宏大自然前渺小却充满情绪张力。"
+        },
+        {
+          "id": "art-realism",
+          "zh": "现实主义",
+          "en": "Realism",
+          "concept": "19世纪中期兴起于法国的写实运动，拒绝浪漫美化与历史神话，主张如实描绘当代劳作阶层与日常真相。",
+          "visualEffect": "朴素沉实的土褐与灰绿色调，光线自然不加修饰，人物姿态质朴粗砺，细节诚实呈现生活沧桑与质感。"
+        },
+        {
+          "id": "art-naturalism",
+          "zh": "自然主义",
+          "en": "Naturalism",
+          "concept": "19世纪后期受实证科学影响的写实深化，强调如光学镜头般客观观察自然生态、时序光影与环境细节。",
+          "visualEffect": "室外漫射光真切柔和，植被土壤与肌肤纹理纤毫毕现，色彩克制贴近现实，呈现出冷静客观的纪实氛围。"
+        },
+        {
+          "id": "art-academic",
+          "zh": "学院派艺术",
+          "en": "Academic art",
+          "concept": "19世纪欧洲官方美术学院确立的典范体系，融合古典素描法度、历史神话叙事与高度打磨的完美技法。",
+          "visualEffect": "造型精准无瑕，表面平滑几乎隐去笔触，光影过渡细腻如瓷，构图堂皇讲究，呈现精致考究的沙龙质感。"
+        },
+        {
+          "id": "art-pre-raphaelitism",
+          "zh": "拉斐尔前派",
+          "en": "Pre-Raphaelitism",
+          "concept": "1848年英国青年画家发起的革新社团，效法拉斐尔之前的中世纪诚挚画风，热衷诗歌传奇与植物细节写生。",
+          "visualEffect": "宝石般澄澈饱满的色泽，白底罩染透出微光，长发织锦与花草叶片纤细入微，洋溢复古诗意的唯美气息。"
+        },
+        {
+          "id": "art-symbolism",
+          "zh": "象征主义",
+          "en": "Symbolism",
+          "concept": "19世纪末反对自然写实的诗意流派，借神话寓言、梦境意象与隐晦符号探索潜意识、爱欲、死亡与灵性。",
+          "visualEffect": "幽深蓝紫与暗金色调交融，轮廓朦胧或具装饰感，意象静谧恍惚，画面弥漫神秘、忧郁而催眠的寓言氛围。"
+        },
+        {
+          "id": "art-impressionism",
+          "zh": "印象主义",
+          "en": "Impressionism",
+          "concept": "19世纪70年代巴黎兴起的现代绘画先声，走出画室捕捉瞬间光色变化，主张视觉第一印象胜过固有色轮廓。",
+          "visualEffect": "松散跳跃的并置色点与碎笔触，阴影富含冷紫与青蓝，轮廓融于阳光与水波之中，充满轻盈通透的空气感。",
+          "aliases": [
+            "印象派",
+            "yinxiangpai"
+          ],
+          "relations": {
+            "conflictsWith": [
+              "world-cyberpunk",
+              "art-bauhaus"
+            ],
+            "related": [
+              "tech-broken-color"
+            ]
+          },
+          "ambiguityNote": "印象主义属于审美流派概念；若需油画笔触媒介请在第四层选择「油画颜料」与「分色笔触」。"
+        },
+        {
+          "id": "art-post-impressionism",
+          "zh": "后印象主义",
+          "en": "Post-Impressionism",
+          "concept": "19世纪末突破印象派瞬时感官局限的探索，转向几何结构秩序、主观强烈色彩或内在精神情绪的个人表达。",
+          "visualEffect": "轮廓线更明确有力，色彩饱满且带主观情感，笔触呈块面或旋涡韵律，画面兼具装饰张力与厚重体量感。"
+        },
+        {
+          "id": "art-neo-impressionism",
+          "zh": "新印象主义",
+          "en": "Neo-Impressionism",
+          "concept": "修拉与西涅克于19世纪80年代创立的科学分色流派，依据色彩光学理论将纯色细密并置以在人眼中混合发光。",
+          "visualEffect": "秩序井然的细密纯色斑点铺满画面，造型趋向静谧几何化，整体在视觉混合下散发清澈、微颤的匀净光泽。"
+        },
+        {
+          "id": "art-pointillism",
+          "zh": "点彩主义",
+          "en": "Pointillism",
+          "concept": "新印象主义最具代表性的技法与审美分支，以均匀细小的纯色圆点逐一落笔，彻底摒弃调色板上的传统混色。",
+          "visualEffect": "画面由数以万计细小纯色点阵构成，近观颗粒闪烁分明，远看自动融合出明丽柔和的光影与微粒呼吸感。",
+          "parentEntryId": "art-neo-impressionism"
+        },
+        {
+          "id": "art-art-nouveau",
+          "zh": "新艺术运动",
+          "en": "Art Nouveau",
+          "concept": "19世纪末至20世纪初席卷欧洲的装饰美学运动，从藤蔓花茎与昆虫翼脉汲取灵感，力求艺术与生活全面融合。",
+          "visualEffect": "流畅起伏的鞭梢曲线与繁复植物花框，柔和金绿与暖象牙平涂配色，轮廓清晰优雅，富有浪漫平面装饰美。",
+          "relations": {
+            "conflictsWith": [
+              "art-bauhaus",
+              "art-minimalism"
+            ]
+          }
+        },
+        {
+          "id": "art-fauvism",
+          "zh": "野兽派",
+          "en": "Fauvism",
+          "concept": "1905年马蒂斯等人引领的法国前卫运动，将色彩彻底从写实束缚中解放，以野性奔放的纯色宣泄直觉情绪。",
+          "visualEffect": "极高饱和的朱红、翠绿、钴蓝大胆撞色，粗犷简化的粗轮廓与平涂色块并存，画面炽烈明快、充满生机。"
+        },
+        {
+          "id": "art-expressionism",
+          "zh": "表现主义",
+          "en": "Expressionism",
+          "concept": "20世纪初兴盛于德国的内心风暴流派，刻意扭曲形体与透视，以激烈笔触与病态对比外化焦虑、孤寂与呐喊。",
+          "visualEffect": "尖锐锯齿状线条与夸张变形轮廓，刺目酸黄、深红与墨黑剧烈冲撞，阴影压迫感强，情绪焦灼极具冲击力。",
+          "relations": {
+            "conflictsWith": [
+              "art-academic"
+            ]
+          }
+        },
+        {
+          "id": "art-cubism",
+          "zh": "立体主义",
+          "en": "Cubism",
+          "concept": "毕加索与布拉克开创的现代空间革命，放弃单一焦点透视，将物象拆解为多视角几何切面并在二维平面重组。",
+          "visualEffect": "棱角分明的碎片化几何切面交叠穿插，以灰褐、赭石或拼贴色块构建浅浮雕空间，充满智性解构韵律。"
+        },
+        {
+          "id": "art-futurism",
+          "zh": "未来主义（历史艺术运动）",
+          "en": "Futurism",
+          "promptZh": "意大利未来主义艺术运动",
+          "promptEn": "Italian Futurism art movement",
+          "concept": "20世纪初意大利先锋艺术运动，狂热歌颂机械速度、工业都市与现代科技力量，力图在静态画面凝固运动轨迹。",
+          "visualEffect": "锐利斜线、放射光束与多重残影层叠交错，金属光泽与炽烈红橙碰撞，呈现高速疾驰与轰鸣般的动态张力。",
+          "ambiguityNote": "本词条特指 20 世纪初历史艺术运动 Futurism，与当代科幻语境的「未来感美学 Futuristic aesthetic」明确区分。"
+        },
+        {
+          "id": "art-constructivism",
+          "zh": "构成主义",
+          "en": "Constructivism",
+          "concept": "俄国十月革命后诞生的前卫设计思潮，主张艺术服务社会建设，以工业材料、工程逻辑与几何秩序组织视觉。",
+          "visualEffect": "红黑白高反差配色，倾斜几何块面与粗体标语式构图，锐利对角轴线富有机械力量感与冷峻秩序美。"
+        },
+        {
+          "id": "art-suprematism",
+          "zh": "至上主义",
+          "en": "Suprematism",
+          "concept": "马列维奇1915年创立的俄国纯抽象流派，摒弃一切具象叙事，仅借最纯粹的基本几何形表达“纯感觉的至上性”。",
+          "visualEffect": "极简黑红黄蓝方圆与斜条悬浮于纯白虚空，边缘锋利干净，毫无冗余装饰，流露出冷静超验的空间引力。"
+        },
+        {
+          "id": "art-de-stijl",
+          "zh": "风格派",
+          "en": "De Stijl",
+          "concept": "1917年蒙德里安等人在荷兰创立的新造型主义运动，试图用垂直水平线条与三原色提炼宇宙最本质的和谐法则。",
+          "visualEffect": "利落黑色纵横网格切割纯白底面，精准点缀红黄蓝原色矩形，结构绝对平直明晰，散发澄澈的理性秩序感。",
+          "relations": {
+            "overlapsWith": [
+              "art-bauhaus"
+            ]
+          }
+        },
+        {
+          "id": "art-dadaism",
+          "zh": "达达主义",
+          "en": "Dadaism",
+          "concept": "一战期间爆发的反艺术抗议运动，以荒诞拼贴、现成品挪用与随机偶发嘲弄理性文明与传统精英审美权威。",
+          "visualEffect": "断裂报纸字块、黑白老照片与异质物件荒诞拼贴，排版故意错位失衡，呈现出尖锐叛逆的戏谑冲击感。"
+        },
+        {
+          "id": "art-surrealism",
+          "zh": "超现实主义",
+          "en": "Surrealism",
+          "concept": "1924年布勒东宣言确立的梦境探索运动，汲取弗洛伊德潜意识理论，将日常物象以违背逻辑的诗意方式并置。",
+          "visualEffect": "写实细腻的物象在空旷异境中悬浮融化或错位共生，冷峻清晰的梦境光线拉长阴影，散发诡谲而迷人的魔幻感。"
+        },
+        {
+          "id": "art-art-deco",
+          "zh": "装饰艺术",
+          "en": "Art Deco",
+          "concept": "1920至30年代盛行欧美的摩登奢华风格，将几何对称、机械优雅、古埃及纹样与珍贵材质融合为时代摩登象征。",
+          "visualEffect": "阶梯折线、太阳放射纹与流线金属镶边，墨黑、翠绿与香槟金高雅辉映，表面光洁锐利，尽显爵士时代贵气。"
+        },
+        {
+          "id": "art-bauhaus",
+          "zh": "包豪斯",
+          "en": "Bauhaus",
+          "concept": "1919年德国创立的现代设计摇篮，倡导“形式追随功能”与艺工合一，奠定几何极简与现代平面工业设计基石。",
+          "visualEffect": "圆三角方基础几何清晰咬合，原色与黑白灰比例克制，网格严谨通透，无多余饰纹，呈现理性干练的现代美。",
+          "relations": {
+            "conflictsWith": [
+              "art-baroque",
+              "art-rococo",
+              "art-art-nouveau"
+            ],
+            "overlapsWith": [
+              "art-de-stijl"
+            ]
+          }
+        },
+        {
+          "id": "art-abstract-expressionism",
+          "zh": "抽象表现主义",
+          "en": "Abstract Expressionism",
+          "concept": "二战后纽约画派主导的前卫运动，以巨幅行动泼洒或静观冥想打破具象框架，让即兴身体动作直接承载精神情绪。",
+          "visualEffect": "豪放飞溅的厚重油彩、狂野滴流轨迹或宏大笔势铺满全幅，肌理粗粝生猛，扑面而来磅礴的原始情感能量。"
+        },
+        {
+          "id": "art-color-field",
+          "zh": "色域绘画",
+          "en": "Color Field painting",
+          "concept": "抽象表现主义的沉思分支，以罗斯科等为代表，取消笔触叙事，借大面积渗透铺陈的纯粹色块引发崇高精神共鸣。",
+          "visualEffect": "巨幅低对比或深邃色块彼此晕染漂浮，边缘如雾气般微颤，无中心焦点，让人沉浸在静谧宽广的色彩冥想中。",
+          "parentEntryId": "art-abstract-expressionism"
+        },
+        {
+          "id": "art-pop-art",
+          "zh": "波普艺术",
+          "en": "Pop Art",
+          "concept": "1950至60年代兴起于英美的消费文化艺术，挪用广告海报、漫画网点与明星商品，以戏谑反讽消解高雅艺术边界。",
+          "visualEffect": "高饱和荧光色块、粗黑漫画描边、本戴网点与丝网重复排列，对比鲜明直白，充满明快张扬的商业波普活力。"
+        },
+        {
+          "id": "art-op-art",
+          "zh": "欧普艺术",
+          "en": "Op Art",
+          "concept": "1960年代兴起的视错觉几何艺术，精密运用黑白高反差图形与互补色排列，在静态平面上诱发人眼律动幻觉。",
+          "visualEffect": "密集扭曲的条纹、棋盘格与同心波浪构成强烈震颤感，仿佛画面持续脉动或下陷，兼具炫目与迷幻张力。"
+        },
+        {
+          "id": "art-minimalism",
+          "zh": "极简主义",
+          "en": "Minimalism",
+          "concept": "1960年代源于美国极少主义的纯粹美学，奉行“少即是多”，剥离一切装饰与情感赘述，凸显形体、空间与材质本身。",
+          "visualEffect": "大量留白与极度克制的单色灰白米棕调，轮廓利落干净，几何比例精准舒展，散发出清冷宁静的高级克制感。",
+          "relations": {
+            "conflictsWith": [
+              "art-baroque",
+              "art-rococo",
+              "fashion-maximalist"
+            ]
+          },
+          "ambiguityNote": "极简主义侧重审美方向；若需精确控制画面留白或细节密度，请配合第三层「极简细节」或第五层「大量留白」。"
+        },
+        {
+          "id": "art-photorealism",
+          "zh": "照片写实主义",
+          "en": "Photorealism",
+          "concept": "1960年代末美国兴起的写实绘画流派，以摄影照片为直接蓝本，用极致手绘技法忠实复刻镜头透视、反光与焦外特征。",
+          "visualEffect": "镀铬金属、霓虹橱窗与玻璃倒影如实焦高清照片般锐利逼真，带有明显相机镜头感与冷静的当代日常气息。",
+          "relations": {
+            "overlapsWith": [
+              "art-hyperrealism"
+            ]
+          }
+        },
+        {
+          "id": "art-hyperrealism",
+          "zh": "超写实主义",
+          "en": "Hyperrealism",
+          "concept": "21世纪初由照片写实演化出的超级写实潮流，借助微距观察与细腻渲染创造出比肉眼与普通照片更锐利迫真的幻象。",
+          "visualEffect": "皮肤毛孔、水珠折射与纤毫绒毛纤细入微，质感丰润具触觉诱惑，在极致逼真中透出超现实感。",
+          "relations": {
+            "overlapsWith": [
+              "art-photorealism"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "regional_art_tradition",
+      "name": {
+        "zh": "地域艺术传统",
+        "en": "Regional Art Traditions"
+      },
+      "layer": "art_direction",
+      "categoryId": "l2-regional-traditions",
+      "type": "H",
+      "secondaryTypes": [
+        "M"
+      ],
+      "applicableScopes": [
+        "global",
+        "subject",
+        "background",
+        "environment"
+      ],
+      "granularity": "high_level",
+      "tier": "quick",
+      "entries": [
+        {
+          "id": "trad-chinese-gongbi",
+          "zh": "中国工笔画",
+          "en": "Chinese gongbi painting",
+          "concept": "肇始于战国、鼎盛于唐宋的中国传统精绘体系，以“工整细致”著称，讲求勾勒严谨、层层分染与典雅宫廷气韵。",
+          "visualEffect": "游丝铁线勾勒纤毫毕现，矿物颜料薄染晕色细腻温润，绢本设色端庄华美，羽翼花瓣与衣纹均静雅考究。",
+          "hierarchyGroup": {
+            "zh": "中国传统",
+            "en": "Chinese"
+          }
+        },
+        {
+          "id": "trad-chinese-freehand",
+          "zh": "中国写意画",
+          "en": "Chinese freehand painting",
+          "concept": "盛行于宋元明清文人画传统，重“写意传神”而不拘形似，借简练奔放的笔势抒发画家胸中逸气与诗性襟怀。",
+          "visualEffect": "落笔豪放洒脱，墨块与留白疏密相生，形体高度提炼传神，枯湿浓淡自然交融，洋溢率真飘逸的文人诗意。",
+          "hierarchyGroup": {
+            "zh": "中国传统",
+            "en": "Chinese"
+          }
+        },
+        {
+          "id": "trad-chinese-ink",
+          "zh": "中国水墨画",
+          "en": "Chinese ink painting",
+          "concept": "依托宣纸、毛笔与松烟墨发展的东方水墨美学，追求“墨分五色”的虚实意境，以单色浓淡涵容天地气象。",
+          "visualEffect": "焦浓重淡清五层墨韵自然晕散，飞白与水痕透气灵动，大片宣纸留白营造空灵意境，素雅中见磅礴气韵。",
+          "hierarchyGroup": {
+            "zh": "中国传统",
+            "en": "Chinese"
+          }
+        },
+        {
+          "id": "trad-chinese-landscape",
+          "zh": "中国山水画",
+          "en": "Chinese landscape painting",
+          "concept": "融合道家自然观与三远散点透视的中国山水画传统，以皴法点苔构筑可游可居的精神山川，追求天人合一意境。",
+          "visualEffect": "高远深远层峦叠嶂，云雾缭绕留白通气，斧劈披麻皴理苍润古拙，偶点青绿或浅绛，气势悠远清旷。",
+          "hierarchyGroup": {
+            "zh": "中国传统",
+            "en": "Chinese"
+          }
+        },
+        {
+          "id": "trad-ukiyo-e",
+          "zh": "日本浮世绘",
+          "en": "Ukiyo-e",
+          "concept": "日本江户时代繁盛的市民木刻版画艺术，描绘歌舞伎、美人与名胜风景，以平面构图和鲜明套色深刻影响西方现代派。",
+          "visualEffect": "墨线流畅有力，靛蓝朱红与暖米纸底平涂套印，海浪云纹装饰感十足，构图大胆裁切，充满江户风情与版画肌理。",
+          "aliases": [
+            "浮世绘",
+            "fushihui"
+          ],
+          "hierarchyGroup": {
+            "zh": "日本传统",
+            "en": "Japanese"
+          },
+          "relations": {
+            "conflictsWith": [
+              "world-cyberpunk"
+            ]
+          }
+        },
+        {
+          "id": "trad-sumi-e",
+          "zh": "日本水墨画",
+          "en": "Sumi-e",
+          "concept": "受宋元禅宗水墨启发而在日本室町时代成熟的禅意单色画，讲究一气呵成的瞬时笔势、克制留白与寂静幽玄之美。",
+          "visualEffect": "极简数笔枯润墨痕落于大面积素白和纸，对比清冽克制，无多余雕琢，散发空寂、禅定而清雅的余韵。",
+          "hierarchyGroup": {
+            "zh": "日本传统",
+            "en": "Japanese"
+          }
+        },
+        {
+          "id": "trad-rinpa",
+          "zh": "日本琳派",
+          "en": "Rinpa",
+          "concept": "日本江户时代俵屋宗达与尾形光琳开创的华丽装饰画派，擅以金银箔底、没骨泼彩与溜込晕染礼赞四季自然风雅。",
+          "visualEffect": "璀璨金箔背景托起饱满浓艳的草木流波，线条圆润富节奏，色彩边缘自然渗化，尽显华贵雅致的屏风装饰感。",
+          "hierarchyGroup": {
+            "zh": "日本传统",
+            "en": "Japanese"
+          }
+        },
+        {
+          "id": "trad-nihonga",
+          "zh": "日本画",
+          "en": "Nihonga",
+          "concept": "明治时期为对应西洋油画而确立的现代日本传统绘画体系，沿用岩绘具矿物颜料、金银箔与和纸胶彩，兼融现代光影。",
+          "visualEffect": "矿物颗粒呈现细腻微闪的哑光质感，色泽典雅温润、轮廓清雅含蓄，兼具传统平面诗意与微妙的空气层次感。",
+          "hierarchyGroup": {
+            "zh": "日本传统",
+            "en": "Japanese"
+          }
+        },
+        {
+          "id": "trad-persian-miniature",
+          "zh": "波斯细密画",
+          "en": "Persian miniature",
+          "concept": "13至16世纪鼎盛于伊朗宫廷的抄本细密画，融伊斯兰几何纹饰与中国云水笔意，无视阴影透视而构筑天堂般诗境。",
+          "visualEffect": "宝石青金石蓝、翠绿与贴金灿烂耀眼，高视点平铺庭院楼阁与繁花织毯，线条纤如发丝，人物清秀如诗意绘卷。",
+          "hierarchyGroup": {
+            "zh": "波斯与南亚",
+            "en": "Persian & South Asian"
+          }
+        },
+        {
+          "id": "trad-mughal-miniature",
+          "zh": "莫卧儿细密画",
+          "en": "Mughal miniature",
+          "concept": "16至18世纪印度莫卧儿帝国宫廷发展的细密画，在波斯精美传统上吸收印度丰润色彩与欧洲写实明暗，长于肖像纪实。",
+          "visualEffect": "侧面精细肖像神情生动，丝绸珠宝与宫殿雕花精雕细琢，色调温润华丽并具轻微立体感，边框常缀繁复金花。",
+          "hierarchyGroup": {
+            "zh": "波斯与南亚",
+            "en": "Persian & South Asian"
+          }
+        },
+        {
+          "id": "trad-indian-traditional",
+          "zh": "印度传统绘画",
+          "en": "Traditional Indian painting",
+          "concept": "涵盖阿旃陀壁画、拉贾斯坦与帕哈里画派的印度古典绘画传统，围绕史诗神祇与宫廷情爱，歌颂丰饶生命与神性光辉。",
+          "visualEffect": "藏红、孔雀蓝、明黄与朱砂浓郁碰撞，人物眼眸修长体态曼妙，莲花神兽纹繁密，洋溢炽烈神圣气息。",
+          "hierarchyGroup": {
+            "zh": "波斯与南亚",
+            "en": "Persian & South Asian"
+          }
+        },
+        {
+          "id": "trad-byzantine-icon",
+          "zh": "拜占庭圣像艺术",
+          "en": "Byzantine icon art",
+          "concept": "东罗马帝国及东正教世界延续千年的神圣圣像传统，以反透视、正面定式与金底光环引领观者超越尘世直面神圣。",
+          "visualEffect": "庄严金箔背景熠熠生辉，圣徒修长正面肃立，衣褶呈几何高光折线，深红靛蓝沉郁，散发神圣敬畏感。",
+          "hierarchyGroup": {
+            "zh": "欧洲中世纪",
+            "en": "Medieval & Byzantine"
+          }
+        },
+        {
+          "id": "trad-medieval-manuscript",
+          "zh": "欧洲中世纪手抄本插画",
+          "en": "Medieval illuminated manuscript art",
+          "concept": "欧洲中世纪修道院以羊皮纸手绘泥金而成的抄本艺术，将花体首字母、藤蔓边饰与圣经寓言融为精美微缩图景。",
+          "visualEffect": "泛黄羊皮纸上点缀朱砂、群青与贴金箔，缠枝怪兽花边环绕扁平叙事图，质感古朴华美、充满中世纪气息。",
+          "hierarchyGroup": {
+            "zh": "欧洲中世纪",
+            "en": "Medieval & Byzantine"
+          }
+        }
+      ]
+    },
+    {
+      "id": "comics_animation_aesthetic",
+      "name": {
+        "zh": "漫画与动画美学",
+        "en": "Comics & Animation Aesthetics"
+      },
+      "layer": "art_direction",
+      "categoryId": "l2-comics-animation",
+      "type": "H",
+      "secondaryTypes": [
+        "M"
+      ],
+      "applicableScopes": [
+        "global",
+        "subject",
+        "background"
+      ],
+      "granularity": "high_level",
+      "tier": "quick",
+      "entries": [
+        {
+          "id": "anim-anime",
+          "zh": "日式动画风格",
+          "en": "Anime style",
+          "concept": "源自日本战后电视与剧场动画的成熟视觉体系，以高度提炼的角色五官、情绪符号与分镜光影构建极具感染力的叙事。",
+          "visualEffect": "清晰细致的轮廓线、通透分层赛璐珞上色、大而灵动的眼眸与戏剧光晕，色彩清亮明快，充满青春或史诗动感。",
+          "aliases": [
+            "日漫风",
+            "二次元"
+          ]
+        },
+        {
+          "id": "anim-manga",
+          "zh": "日式漫画风格",
+          "en": "Manga style",
+          "concept": "日本纸媒连载漫画发展出的黑白叙事艺术，善用蘸水笔线粗细变化、网点纸灰度与夸张速度线操控阅读节奏与情绪爆发。",
+          "visualEffect": "黑白高反差画面中交织利落排线、细腻网点与集中速度线，分镜留白富有张力，笔锋凌厉而富有强烈情绪张力。"
+        },
+        {
+          "id": "anim-american-comic",
+          "zh": "美式漫画",
+          "en": "American comic book style",
+          "concept": "20世纪美国超级英雄与独立漫画确立的强力视觉传统，强调肌肉解剖、浓重墨影与大动态透视以彰显英雄气魄。",
+          "visualEffect": "粗犷黑色墨线与大片硬边暗影，鲜明三原色配印刷网点肌理，仰拍夸张透视极具力量感与复古漫画冲击力。"
+        },
+        {
+          "id": "anim-european-comic",
+          "zh": "欧洲漫画",
+          "en": "European comic art",
+          "concept": "法比与意大利等欧洲图像小说（BD）传统，强调作者个人画风、精致建筑场景考据与如插画般细腻考究的叙事氛围。",
+          "visualEffect": "精细钢笔勾线配柔和淡雅水彩或哑光平涂，场景建筑细节丰满，人物表情克制写实，洋溢文学性与异域漫游感。"
+        },
+        {
+          "id": "anim-ligne-claire",
+          "zh": "法比清晰线漫画",
+          "en": "Ligne claire",
+          "concept": "比利时漫画家埃尔热以《丁丁历险记》确立的“清晰线”学派，主张全图等宽闭合轮廓与无阴影纯色平涂的极致明晰。",
+          "visualEffect": "粗细均匀的利落黑线勾勒一切景物，柔和明快的纯色块干净平涂，几乎不见渐变与排线，画面清爽典雅一目了然。",
+          "parentEntryId": "anim-european-comic"
+        },
+        {
+          "id": "anim-newspaper-strip",
+          "zh": "报刊连环漫画",
+          "en": "Newspaper comic strip style",
+          "concept": "20世纪盛行于报纸副刊的幽默四格与连环漫画风格，以极简传神的卡通造型、轻快节奏与温和讽刺传递日常趣味。",
+          "visualEffect": "略带手绘颤感的轻松墨线，复古微黄新闻纸质感配淡彩有限套色，角色圆润诙谐，散发出亲切温暖的怀旧幽默感。"
+        },
+        {
+          "id": "anim-rubber-hose",
+          "zh": "经典橡皮管动画",
+          "en": "Rubber hose animation",
+          "concept": "1920至30年代早期有声卡通盛行的“橡皮管”动画美学，角色四肢无硬关节如软管般随爵士节拍自由弯曲弹跳。",
+          "visualEffect": "黑白或做旧复古微黄胶片色调，饼干眼角色与软绵曲线肢体夸张律动，边缘带轻微胶片噪点，充满复古滑稽活力。"
+        },
+        {
+          "id": "anim-vintage-cel",
+          "zh": "复古赛璐珞动画",
+          "en": "Vintage cel animation",
+          "concept": "20世纪80至90年代手绘赛璐珞透明胶片叠拍的黄金动画工艺，将手绘水粉背景与赛璐珞硬边角色层叠拍摄于胶片。",
+          "visualEffect": "暖调赛璐珞实色块配细腻手绘水粉背景，偶见胶片微颗粒、轻微色散与柔焦高光，洋溢复古手绘温度。",
+          "aliases": [
+            "赛璐璐",
+            "复古赛璐璐",
+            "赛璐珞动画"
+          ]
+        },
+        {
+          "id": "anim-contemporary-2d",
+          "zh": "现代二维动画",
+          "en": "Contemporary 2D animation",
+          "concept": "当代数字二维动画工业融合现代摄影后期与平面设计的美学体系，兼顾流畅作画张力与电影级光影色彩合成效果。",
+          "visualEffect": "线条纤细灵动且可带彩色描边，通透渐变光影、景深虚化与柔和辉光叠加，画面精致锐利且富有现代电影质感。"
+        },
+        {
+          "id": "anim-stylized-3d",
+          "zh": "风格化三维动画",
+          "en": "Stylized 3D animation",
+          "concept": "当代突破纯写实束缚的非真实感三维动画美学，将立体建模光影与手绘笔触、涂鸦线条或抽帧节奏创造性融合。",
+          "visualEffect": "立体光影体块覆盖手绘漆面、网点或笔刷肌理，色彩鲜明大胆，角色造型夸张有张力，酷炫且具设计感。"
+        },
+        {
+          "id": "anim-stop-motion",
+          "zh": "定格动画美学",
+          "en": "Stop-motion aesthetic",
+          "concept": "逐帧手动微调实体人偶与微缩布景拍摄的物理动画艺术，保留真实光线、织物纤维与手工雕琢的温暖触感与轻微抖动。",
+          "visualEffect": "微缩实景浅景深，毛毡木石纹理与手工缝线清晰可见，打光如微型舞台般细腻，透出奇妙童话手工感。"
+        },
+        {
+          "id": "anim-claymation",
+          "zh": "黏土动画美学",
+          "en": "Claymation aesthetic",
+          "concept": "定格动画中以可塑油泥或软陶捏制角色与场景的经典分支，借手工塑形与自由变形展现质朴憨厚又天马行空的幽默感。",
+          "visualEffect": "圆润饱满的哑光泥塑体块，表面隐约保留手工指纹与挤压痕，配色明快温暖，浅景深微缩布景散发亲切童趣。",
+          "parentEntryId": "anim-stop-motion"
+        }
+      ]
+    },
+    {
+      "id": "illustration_tradition",
+      "name": {
+        "zh": "插画与商业美术传统",
+        "en": "Illustration & Commercial Traditions"
+      },
+      "layer": "art_direction",
+      "categoryId": "l2-illustration-traditions",
+      "type": "H",
+      "secondaryTypes": [
+        "M"
+      ],
+      "applicableScopes": [
+        "global",
+        "subject",
+        "background"
+      ],
+      "granularity": "high_level",
+      "entries": [
+        {
+          "id": "illus-classical-book",
+          "zh": "古典书籍插画",
+          "en": "Classical book illustration",
+          "concept": "18至19世纪欧洲精装典籍盛行的版画与钢笔插图传统，讲究与文学篇章水乳交融的叙事严谨度与精致线描工艺。",
+          "visualEffect": "细密铜版或木口木刻般交叉排线，泛黄纸底配优雅墨黑或复古淡彩，构图典雅含蓄，散发厚重的书卷典藏韵味。"
+        },
+        {
+          "id": "illus-fairy-tale",
+          "zh": "童话插画",
+          "en": "Fairy-tale illustration",
+          "concept": "源于格林与安徒生童话黄金出版期的梦幻插画传统，用神秘森林、奇异生灵与诗意光影构建既迷人又略带敬畏的秘境。",
+          "visualEffect": "柔金暮光与幽蓝密林交织，缠绕枝蔓与精细服饰充满奇幻细节，线条优雅灵动，氛围既纯真浪漫又暗藏神秘魔力。"
+        },
+        {
+          "id": "illus-picture-book",
+          "zh": "绘本美学",
+          "en": "Picture-book aesthetic",
+          "concept": "面向儿童与全龄读者的现代绘本视觉美学，将平面构成、质朴手绘肌理与富有留白的图文叙事融为温暖想象空间。",
+          "visualEffect": "蜡笔、水粉或拼贴般的温润纸面肌理，造型稚拙可爱、色彩柔和明快，留白舒展轻盈，传递治愈童真的亲和力。"
+        },
+        {
+          "id": "illus-golden-age",
+          "zh": "黄金时代插画",
+          "en": "Golden Age illustration",
+          "concept": "19世纪末至20世纪初欧美出版印刷技术飞跃催生的插画黄金时代，融合新艺术装饰线、学院派造型与华丽故事舞台感。",
+          "visualEffect": "流畅优美的墨线配浓郁水彩或油画罩染，构图饱满华美，金色与暖褐主调流露典雅浪漫的史诗叙事魅力。"
+        },
+        {
+          "id": "illus-pulp",
+          "zh": "廉价纸浆书插画",
+          "en": "Pulp illustration",
+          "concept": "20世纪上半叶廉价纸浆通俗杂志封面催生的商业绘画风格，以极高戏剧冲突、惊悚奇遇与艳丽色彩瞬间攫取街头视线。",
+          "visualEffect": "炽烈红黄青强烈撞色，豪放油画厚涂笔触与戏剧逆光，人物表情惊骇或英勇张扬，充满复古粗粝的冒险悬疑张力。"
+        },
+        {
+          "id": "illus-vintage-ad",
+          "zh": "复古广告插画",
+          "en": "Vintage advertising illustration",
+          "concept": "20世纪中叶消费黄金期盛行的商业海报与杂志广告插画，以理想化微笑人物、光洁商品描绘与明快构图传递乐观生活向往。",
+          "visualEffect": "温润复古暖色与清爽平涂渐变，人物神采奕奕、产品光泽诱人，带轻微网点纸纹，散发轻松怀旧摩登感。"
+        },
+        {
+          "id": "illus-retro-scifi",
+          "zh": "复古科幻插画",
+          "en": "Retro science-fiction illustration",
+          "concept": "20世纪50至70年代科幻杂志与封面绘画塑造的复古星际愿景，畅想流线火箭、奇异外星地貌与宇航英雄的浪漫探索。",
+          "visualEffect": "绚烂青橙撞色星云、光滑银白太空船与奇岩异星，结合传统喷枪水粉质感，洋溢天马行空又怀旧的太空歌剧气息。"
+        },
+        {
+          "id": "illus-fantasy",
+          "zh": "奇幻插画",
+          "en": "Fantasy illustration",
+          "concept": "汲取中世纪神话与剑与魔法文学的现代奇幻插画传统，擅长塑造宏伟魔法世界、神兽巨龙与身披华甲的传奇角色。",
+          "visualEffect": "恢宏远景构图与璀璨魔法光效交相辉映，材质渲染厚重精致，色彩瑰丽富有史诗纵深，极具沉浸式奇观魅力。"
+        },
+        {
+          "id": "illus-dark-fantasy",
+          "zh": "黑暗奇幻插画",
+          "en": "Dark fantasy illustration",
+          "concept": "融合哥特恐怖、残破神话与宿命悲剧的暗黑奇幻插画分支，剥离浪漫光环，直面腐朽古国、扭曲魔物与幽暗抗争。",
+          "visualEffect": "灰暗冷褐、血红与幽绿主导的低调配色，残破铠甲与迷雾废墟肌理粗粝，强逆光勾勒阴郁轮廓，压迫与凄美并存。",
+          "parentEntryId": "illus-fantasy"
+        },
+        {
+          "id": "illus-vintage-poster",
+          "zh": "美式复古海报",
+          "en": "Vintage American poster art",
+          "concept": "20世纪上半叶美国国家公园与铁路旅游宣传确立的经典海报艺术，依托丝网套印简化复杂风景为豪迈平面色块。",
+          "visualEffect": "高度概括的大块暖橙、松绿与天蓝色面，利落剪影层次分明，带柔和丝网颗粒与泛黄纸边，大气明朗极具怀旧感。"
+        },
+        {
+          "id": "illus-propaganda",
+          "zh": "宣传画美学",
+          "en": "Propaganda poster aesthetic",
+          "concept": "20世纪政治动员与公共号召催生的强力视觉海报传统，通过仰视英雄群像、放射线与高反差色块激发集体意志与号召力。",
+          "visualEffect": "红黄黑高饱和对比，刚劲有力的粗轮廓与仰角纪念碑式构图，放射背景增强气势，传递极具鼓动性的庄严力量感。"
+        }
+      ]
+    },
+    {
+      "id": "digital_game_aesthetic",
+      "name": {
+        "zh": "数字艺术与游戏美学",
+        "en": "Digital & Game Aesthetics"
+      },
+      "layer": "art_direction",
+      "categoryId": "l2-digital-game-aesthetics",
+      "type": "H",
+      "secondaryTypes": [
+        "M"
+      ],
+      "applicableScopes": [
+        "global",
+        "subject",
+        "background"
+      ],
+      "granularity": "high_level",
+      "tier": "quick",
+      "entries": [
+        {
+          "id": "dig-pixel-art",
+          "zh": "像素艺术",
+          "en": "Pixel art",
+          "concept": "诞生于早期低分辨率电子硬件的逐点创作艺术，在严格网格与有限调色板限制下以精妙像素排列凝练出生动形象。",
+          "visualEffect": "清晰锐利的方形像素块与锯齿边缘，复古抖动过渡配高辨识度有限色板，精致怀旧又兼具极客童趣。",
+          "relations": {
+            "related": [
+              "gfx-pixelation"
+            ]
+          }
+        },
+        {
+          "id": "dig-vector-art",
+          "zh": "矢量艺术",
+          "en": "Vector art",
+          "concept": "基于数学贝塞尔曲线与几何路径构建的现代数字图形美学，无限缩放不失真，广泛活跃于品牌视觉与扁平插画领域。",
+          "visualEffect": "绝对顺滑利落的几何轮廓，纯净平涂色块与细腻规则渐变，边缘毫无毛刺，呈现极度干练清爽的平面感。",
+          "relations": {
+            "related": [
+              "gfx-vector-contours"
+            ]
+          }
+        },
+        {
+          "id": "dig-voxel-art",
+          "zh": "体素艺术",
+          "en": "Voxel art",
+          "concept": "将二维像素延伸至三维空间的体素积木美学，以等大立方体单元堆叠构筑完整立体场景，兼具像素怀旧与微缩模型乐趣。",
+          "visualEffect": "场景万物皆由整齐小方块垒砌，常配等轴测视角与柔和全局光照，色块明快立体，宛若精致数字乐高。",
+          "relations": {
+            "related": [
+              "mesh-voxelized"
+            ]
+          }
+        },
+        {
+          "id": "dig-low-poly-art",
+          "zh": "低多边形艺术",
+          "en": "Low-poly art",
+          "concept": "源自早期三维图形算力受限的折纸式简化美学，后演化为独立设计风格，以极少三角面片与锐利棱角凝练立体形态。",
+          "visualEffect": "明显可见的三角形切面与硬朗转折，明暗在平面上干净折射，色彩清新明快，兼具科技感与纸雕雕塑美。",
+          "relations": {
+            "related": [
+              "mod-low-poly"
+            ]
+          }
+        },
+        {
+          "id": "dig-collage",
+          "zh": "数字拼贴",
+          "en": "Digital collage",
+          "concept": "承袭达达与超现实拼贴精神的数字混搭美学，通过图层抠像、质感叠加与跨时代素材重组创造荒诞而机智的视觉隐喻。",
+          "visualEffect": "复古照片、手绘切片、几何图形与噪点纸纹错落叠合，边缘利落裁切或毛边撕裂，充满先锋实验跳跃感。",
+          "relations": {
+            "related": [
+              "gfx-collage"
+            ]
+          }
+        },
+        {
+          "id": "dig-glitch-art",
+          "zh": "故障艺术",
+          "en": "Glitch art",
+          "concept": "将数字信号损坏、编码错位与显像管故障美学化的先锋视觉流派，借系统崩坏的偶然失真表达赛博焦虑与反叛张力。",
+          "visualEffect": "RGB通道撕裂错位、扫描线横纹、马赛克块错乱与荧光色噪点突现，画面仿佛濒临崩溃的屏幕信号，凌厉迷幻。",
+          "relations": {
+            "related": [
+              "pfx-glitch"
+            ]
+          }
+        },
+        {
+          "id": "dig-generative",
+          "zh": "生成艺术",
+          "en": "Generative art",
+          "concept": "由数学公式、分形算法与程序规则驱动的当代新媒体美学，探索秩序与随机涌现之间超越人工手绘的复杂形态之美。",
+          "visualEffect": "精密繁复的数学曲线、粒子流场或有机分形阵列有序蔓延，细节无限精微富律动，散发冷静算法未来美。"
+        },
+        {
+          "id": "dig-retro-arcade",
+          "zh": "复古街机游戏美学",
+          "en": "Retro arcade aesthetic",
+          "concept": "1980至90年代街机黄金时代由CRT显像管与高密度像素精灵塑造的热血游戏美学，追求瞬间抓住眼球的绚丽节奏感。",
+          "visualEffect": "高饱和霓虹像素画面叠加CRT扫描线、荧光辉光与炫目爆炸特效，构图张扬动感，满载热血街机怀旧感。"
+        },
+        {
+          "id": "dig-retro-handheld",
+          "zh": "复古掌机游戏美学",
+          "en": "Retro handheld game aesthetic",
+          "concept": "以初代Game Boy等经典掌机液晶屏硬件特征为核心的怀旧美学，在极窄像素分辨率与极简四阶色板中提炼纯粹趣味。",
+          "visualEffect": "标志性复古豆绿单色或四色点阵，细密LCD像素格栅与轻微残影清晰可辨，古朴纯粹，满载童年掌机记忆。"
+        },
+        {
+          "id": "dig-early-3d",
+          "zh": "早期三维游戏美学",
+          "en": "Early 3D game aesthetic",
+          "concept": "1990年代末至2000年代初初代3D主机（如PS1/N64）开创的早期多边形美学，带有鲜明硬件局限造就的神秘抽离感。",
+          "visualEffect": "粗犷低模棱角、低清像素贴图、顶点抖动与浓郁距离雾气交织，光线略生硬，流露怪异怀旧的电子氛围。"
+        },
+        {
+          "id": "dig-realistic-game",
+          "zh": "现代写实游戏美学",
+          "en": "Realistic game art aesthetic",
+          "concept": "当代3A游戏依托基于物理渲染（PBR）与实时光追打造的电影级写实美学，致力于让虚拟材质与光影无限逼近真实世界。",
+          "visualEffect": "金属划痕、潮湿皮肤与尘雾体积光细腻逼真，次表面散射与全局光照自然丰盈，兼具摄影实感与史诗张力。"
+        },
+        {
+          "id": "dig-stylized-game",
+          "zh": "风格化游戏美学",
+          "en": "Stylized game art aesthetic",
+          "concept": "当代游戏美术中将手绘质感、简化形体与高可读性色彩融合的艺术化方向，既保持立体空间感又具备独特辨识度。",
+          "visualEffect": "概括有力的体块造型配细腻手绘笔触贴图，色彩明朗主次分明，边缘光柔和提亮，画面灵动耐看富亲和力。"
+        }
+      ]
+    },
+    {
+      "id": "worldview_subculture",
+      "name": {
+        "zh": "世界观与亚文化美学",
+        "en": "Worldview & Subculture Aesthetics"
+      },
+      "layer": "art_direction",
+      "categoryId": "l2-worldview-subculture",
+      "type": "H",
+      "secondaryTypes": [
+        "M"
+      ],
+      "applicableScopes": [
+        "global",
+        "subject",
+        "environment",
+        "background"
+      ],
+      "granularity": "high_level",
+      "tier": "quick",
+      "entries": [
+        {
+          "id": "world-scifi",
+          "zh": "科幻美学",
+          "en": "Science fiction",
+          "concept": "以科学推演与未来技术变革为根基的广义科幻美学，借星际航行、人工智能与巨型奇观探索人类文明的未知疆界。",
+          "visualEffect": "宏伟星舰、冷峻精密科技结构与深空冷暖光辉交织，合金与玻璃质感冷洁，理性克制又充满未知震撼力。"
+        },
+        {
+          "id": "world-space-age",
+          "zh": "太空时代美学",
+          "en": "Space Age aesthetic",
+          "concept": "1950至60年代美苏太空竞赛催生的乐观主义摩登美学，崇尚流线飞碟造型、合成塑料材质与昂扬的星际探索理想。",
+          "visualEffect": "纯白、亮橙、青绿与镀铬银搭配圆润球形舱体与抛物线曲线，表面光滑亮洁，洋溢轻快前卫的复古宇航摩登感。"
+        },
+        {
+          "id": "world-cyberpunk",
+          "zh": "赛博朋克",
+          "en": "Cyberpunk",
+          "concept": "1980年代反乌托邦科幻思潮代表，以“高科技、低生活”为核心，刻画巨企垄断、义体改造与底层街头交织的赛博都市。",
+          "visualEffect": "潮湿雨夜反射品红电蓝霓虹广告，高密垂直贫民窟叠加全息投影与凌乱线缆，冷峻迷离又充满压迫感。",
+          "aliases": [
+            "saibo"
+          ],
+          "relations": {
+            "conflictsWith": [
+              "art-impressionism",
+              "trad-ukiyo-e",
+              "world-solarpunk"
+            ]
+          }
+        },
+        {
+          "id": "world-steampunk",
+          "zh": "蒸汽朋克",
+          "en": "Steampunk",
+          "concept": "以19世纪维多利亚工业革命为架空舞台的复古科幻亚文化，设想蒸汽动力取代电力主导世界，融合机械奇巧与古典绅士风。",
+          "visualEffect": "黄铜齿轮、铆钉铁管、深棕皮革与蒸汽白雾交缠，琥珀暖光映照复古仪表与礼服，繁复华丽富机械浪漫。"
+        },
+        {
+          "id": "world-dieselpunk",
+          "zh": "柴油朋克",
+          "en": "Dieselpunk",
+          "concept": "锚定一战至二战间内燃机鼎盛期的复古科幻分支，融合装饰艺术摩登建筑、黑色电影阴影与厚重钢铁工业的硬派浪漫。",
+          "visualEffect": "沉重拉丝钢铁、油污铜绿与战时卡其色调，烟雾弥漫的巨型飞艇与硬朗流线机甲在冷暖强对比光下显得冷峻厚重。"
+        },
+        {
+          "id": "world-atompunk",
+          "zh": "原子朋克",
+          "en": "Atompunk",
+          "concept": "以1945至1965年原子时代与冷战初期为背景的架空美学，将核能乐观幻想、流线尾翼汽车与核战阴影凝为奇特时代印记。",
+          "visualEffect": "薄荷绿、亮红与镀铬金属配原子轨道徽章、玻璃穹顶与复古核能控制台，色彩明艳俏皮却隐含一丝冷战怀旧张力。"
+        },
+        {
+          "id": "world-solarpunk",
+          "zh": "太阳朋克",
+          "en": "Solarpunk",
+          "concept": "面向生态可持续未来的乐观科幻美学，反叛反乌托邦阴郁基调，构想太阳能洁净能源、新艺术建筑与繁茂植物共生社区。",
+          "visualEffect": "明媚阳光洒满玻璃穹顶、空中花园与风力叶片，翠绿、暖白与木铜色调清朗通透，洋溢生机勃勃希望感。",
+          "relations": {
+            "conflictsWith": [
+              "world-cyberpunk",
+              "world-post-apocalyptic"
+            ]
+          }
+        },
+        {
+          "id": "world-biopunk",
+          "zh": "生物朋克",
+          "en": "Biopunk",
+          "concept": "聚焦基因工程、合成生物学与肉体异化的反乌托邦科幻亚文化，以活体有机组织取代冰冷钢铁，探讨生命伦理边界。",
+          "visualEffect": "潮湿半透明黏膜、荧光培养液、脉动血管与外骨骼交织，酸绿肉粉与实验室冷光营造诡异惊悚有机感。"
+        },
+        {
+          "id": "world-retrofuturism",
+          "zh": "复古未来主义",
+          "en": "Retrofuturism",
+          "concept": "回望过去时代人们对未来想象的怀旧科幻美学，将昔日的前卫预测转化为今日充满情怀与反差趣味的时光胶囊。",
+          "visualEffect": "褪色印刷暖调中呈现圆顶玻璃城、单轨列车与镀铬机器人，结合复古颗粒与旧日字体气质，兼具怀旧浪漫与奇趣。"
+        },
+        {
+          "id": "world-futuristic",
+          "zh": "未来感美学",
+          "en": "Futuristic aesthetic",
+          "concept": "立足当代尖端科技想象的纯粹未来感美学，以极简流线、超材料光感与无缝智能交互塑造前瞻性的明日视觉体验。",
+          "visualEffect": "流畅无接缝曲面、冷白与冰蓝冷光源、透明全息界面与微闪钛金属表面，空间洁净高冷，尽显先锋科技精致感。",
+          "ambiguityNote": "本词条表达当代科幻语境的“未来感美学”，与 2.1 历史艺术运动「未来主义 Futurism」严格区分。"
+        },
+        {
+          "id": "world-post-apocalyptic",
+          "zh": "后末日美学",
+          "en": "Post-apocalyptic aesthetic",
+          "concept": "描绘文明在核战、生态剧变或瘟疫崩塌后的废土世界观，展现残骸重组、自然反噬与幸存者顽强求生的苍凉图景。",
+          "visualEffect": "锈蚀钢铁、风化断壁与黄沙灰霾笼罩，破旧拼凑装备配低饱和赭褐青灰色调，粗粝干裂的质感流露荒凉孤绝感。"
+        },
+        {
+          "id": "world-high-fantasy",
+          "zh": "高奇幻",
+          "en": "High fantasy",
+          "concept": "以托尔金式完整架空史诗为典范的宏大奇幻世界观，构筑精灵古国、魔法秩序与正邪宿命交锋的神话级幻想天地。",
+          "visualEffect": "巍峨白石圣城、发光古树与云端浮岛在晨曦中展开，服饰华美精致、色彩瑰丽通透，洋溢辽阔传奇美感。"
+        },
+        {
+          "id": "world-dark-fantasy",
+          "zh": "黑暗奇幻",
+          "en": "Dark fantasy",
+          "concept": "在奇幻框架内融入哥特惊悚与残酷现实主义的暗黑世界观，描绘神明堕落、诅咒蔓延与微光中挣扎求存的悲壮宿命。",
+          "visualEffect": "铅灰阴云、干枯荆棘、残破古堡与黯淡火把交映，配色沉郁冷峻点缀暗红幽蓝，弥漫肃杀绝望的凄美感。"
+        },
+        {
+          "id": "world-urban-fantasy",
+          "zh": "都市奇幻",
+          "en": "Urban fantasy",
+          "concept": "将古老魔法、妖精幽灵与秘密结社隐藏于现代都市霓虹之下的奇幻分支，营造熟悉日常与超自然奇观碰撞的奇妙反差。",
+          "visualEffect": "现代地铁站、雨夜便利店与摩天楼宇间浮现微光符阵或异兽，现实冷灰与奇幻流光交融，摩登又神秘。"
+        },
+        {
+          "id": "world-gothic",
+          "zh": "哥特美学",
+          "en": "Gothic aesthetic",
+          "concept": "承袭中世纪尖拱教堂与18世纪哥特文学的幽暗浪漫美学，痴迷于死亡诗意、废墟美感、神秘庄严与华丽的悲剧气质。",
+          "visualEffect": "墨黑、酒红与冷银交织，尖拱玫瑰窗、烛火鸦羽与蕾丝绒缎在月影下轮廓嶙峋，散发高贵忧郁神秘气场。"
+        },
+        {
+          "id": "world-dreamcore",
+          "zh": "梦核",
+          "en": "Dreamcore",
+          "concept": "兴起于互联网视觉亚文化的超现实梦境美学，借柔和模糊的童年记忆碎片、浮空眼睛与云端草坪复现恍惚失真的梦游体验。",
+          "visualEffect": "柔焦粉紫天空、失真低清画质、孤立门窗与奇异漂浮意象并置，色调甜美却微带抽离，宛若温柔迷惘幻梦。"
+        },
+        {
+          "id": "world-weirdcore",
+          "zh": "怪核",
+          "en": "Weirdcore",
+          "concept": "源自早期互联网低像素美学与数字恐怖谷的亚文化风格，通过失真压缩、突兀文字与错位日常照片制造难以言喻的疏离感。",
+          "visualEffect": "强烈JPEG伪影、高对比暗角、空荡错乱旧建筑配突兀文字与符号，画面粗糙冷峻，唤起强烈迷失不安感。"
+        },
+        {
+          "id": "world-liminal",
+          "zh": "阈限空间美学",
+          "en": "Liminal aesthetic",
+          "concept": "聚焦“过渡地带”心理体验的当代网络美学，捕捉空无一人的走廊、深夜商厦与黄昏泳池所激发的时空停滞与似曾相识感。",
+          "visualEffect": "惨白日光灯照亮空旷磁砖通道或米黄地毯，人物彻底缺席，轻微颗粒与压迫透视流露安静而诡异的悬停感。"
+        },
+        {
+          "id": "world-vaporwave",
+          "zh": "蒸汽波",
+          "en": "Vaporwave",
+          "concept": "2010年代初诞生的网络复古微流派，挪用80至90年代消费广告、古希腊石膏像与早期电脑界面，以迷离怀旧反讽消费主义。",
+          "visualEffect": "粉青紫渐变夕阳、棕榈剪影、大理石像、格纹地板与旧弹窗交织，叠加VHS扫描线，散发慵懒迷幻复古感。"
+        },
+        {
+          "id": "world-synthwave",
+          "zh": "合成波",
+          "en": "Synthwave",
+          "concept": "致敬1980年代合成器电音、科幻动作片与街机赛车的复古未来美学，以炽热电光速度感重塑八十年代的酷炫夜色幻想。",
+          "visualEffect": "品红电紫与炽橙横纹落日照耀无限发光霓虹网格，流线复古超跑飞驰其间，对比锐利炫目，满载酷炫律动。"
+        },
+        {
+          "id": "world-y2k",
+          "zh": "Y2K 美学",
+          "en": "Y2K aesthetic",
+          "concept": "1990年代末至2000年代初千禧年之际兴起的乐观科技潮流，融合互联网初生想象、金属银感、果冻半透明与玩味少女未来感。",
+          "visualEffect": "液态银铬、冰蓝粉紫珠光、半透明彩塑与星星蝴蝶3D贴图碰撞，高光炫闪灵动，呈现前卫俏皮的千禧流行活力。"
+        }
+      ]
+    },
+    {
+      "id": "fashion_aesthetic",
+      "name": {
+        "zh": "时尚与服装审美",
+        "en": "Fashion Aesthetics"
+      },
+      "layer": "art_direction",
+      "categoryId": "l2-fashion-aesthetics",
+      "type": "H",
+      "secondaryTypes": [
+        "M"
+      ],
+      "applicableScopes": [
+        "global",
+        "outfit",
+        "subject",
+        "character"
+      ],
+      "defaultScope": "outfit",
+      "granularity": "high_level",
+      "entries": [
+        {
+          "id": "fashion-classic",
+          "zh": "经典时尚风格",
+          "en": "Classic style",
+          "concept": "经受时代淘洗而历久弥新的传统正装与常青穿搭体系，推崇得体剪裁、考究面料与超越短暂潮流的优雅克制风范。",
+          "visualEffect": "挺括合身的西装风衣轮廓，藏青、驼色、黑白灰中性配色沉稳耐看，走线精致考究，流露干练从容高级感。"
+        },
+        {
+          "id": "fashion-casual",
+          "zh": "休闲时尚风格",
+          "en": "Casual style",
+          "concept": "以日常舒适自在与自然松弛为核心的现代穿着美学，摒弃刻板束缚，通过基础单品与柔和层次展现随性亲和的生活气质。",
+          "visualEffect": "宽松柔软的棉麻针织与丹宁面料，清爽低压力配色，廓形松弛贴合身态，呈现出轻松舒适、不费力的日常感。"
+        },
+        {
+          "id": "fashion-streetwear",
+          "zh": "街头风格",
+          "en": "Streetwear aesthetic",
+          "concept": "源于滑板、嘻哈与涂鸦街头亚文化的现代潮流时尚，强调宽松廓形、大胆印花、球鞋文化与鲜明自我态度的张扬表达。",
+          "visualEffect": "落肩廓形卫衣、叠穿工装裤与抢眼潮鞋组合，亮色撞色与醒目涂鸦标语鲜明夺目，散发率性不羁的都市青年活力。"
+        },
+        {
+          "id": "fashion-sporty",
+          "zh": "运动风格",
+          "en": "Sporty aesthetic",
+          "concept": "将专业竞技运动装备与日常时尚融合的活力美学，强调人体工学线条、轻盈透气科技面料与利落矫健的现代动感。",
+          "visualEffect": "修身弹力或轻盈防风面料，明快荧光拼色条纹与拉链网眼细节，剪裁利落具流线速度感，洋溢阳光活力。"
+        },
+        {
+          "id": "fashion-vintage",
+          "zh": "复古时尚",
+          "en": "Vintage fashion",
+          "concept": "汲取20世纪各经典年代服饰基因的复古穿搭美学，迷恋旧日廓形、历久温润的面料光泽与沉淀时光的故事韵味。",
+          "visualEffect": "格纹粗花呢、丝绒波点与复古收腰大摆剪裁，配做旧琥珀、酒红、墨绿暖调，散发怀旧优雅的胶片气质。"
+        },
+        {
+          "id": "fashion-minimalist",
+          "zh": "极简时尚",
+          "en": "Minimalist fashion",
+          "concept": "奉行“少即是多”的现代高级极简穿衣哲学，彻底去除繁冗装饰，凭借雕塑感剪裁、纯净色调与顶奢材质塑造冷静气场。",
+          "visualEffect": "黑白灰驼单色系大块利落廓形，线条笔直克制且无多余配饰，垂坠羊绒与挺括精纺面料凸显清冷高级的建筑感。",
+          "relations": {
+            "conflictsWith": [
+              "fashion-maximalist"
+            ]
+          }
+        },
+        {
+          "id": "fashion-maximalist",
+          "zh": "极繁时尚",
+          "en": "Maximalist fashion",
+          "concept": "反叛克制审美的“多即是美”繁复时尚哲学，大胆叠搭冲突印花、浓郁色彩与夸张配饰，以丰盛视觉欢庆极致个性表达。",
+          "visualEffect": "刺绣提花、动物纹与宝石亮片高密堆叠，浓艳高饱和色彩华丽碰撞，层次繁复丰满，极具张扬戏剧感染力。",
+          "relations": {
+            "conflictsWith": [
+              "fashion-minimalist",
+              "art-minimalism"
+            ]
+          }
+        },
+        {
+          "id": "fashion-avant-garde",
+          "zh": "先锋时尚",
+          "en": "Avant-garde fashion",
+          "concept": "挑战传统身体比例与穿着常规的先锋实验时尚，将服装视作行走的概念雕塑，不断突破材质、结构与美丑边界。",
+          "visualEffect": "非对称夸张建筑廓形、奇异立体褶皱与反常规材质组合，冷峻黑白或极端配色强化实验感，视觉冲击强烈。"
+        },
+        {
+          "id": "fashion-deconstructivist",
+          "zh": "解构主义时尚",
+          "en": "Deconstructivist fashion",
+          "concept": "受哲学解构思潮及川久保玲、马吉拉等大师启发的革新风格，刻意拆解重组传统制衣结构，袒露毛边、缝线与未完成之美。",
+          "visualEffect": "外露锁边缝线、错位拼接领袖、不规则毛边与倒置口袋，低饱和灰黑水洗色调透出智性而叛逆的冷感美学。"
+        },
+        {
+          "id": "fashion-techwear",
+          "zh": "机能风",
+          "en": "Techwear",
+          "concept": "融合户外防水机能科技、军事模块化设计与都市未来感的实用穿搭美学，专为应对多变都市环境而打造硬核防卫感。",
+          "visualEffect": "哑光黑灰压胶面料配多口袋战术飘带、磁吸扣具与立体膝部剪裁，线条锐利冷酷，兼具实用精密与赛博范。"
+        },
+        {
+          "id": "fashion-workwear",
+          "zh": "工装风",
+          "en": "Workwear aesthetic",
+          "concept": "源自19至20世纪美日蓝领工装与矿工农人制服的实用主义美学，崇尚耐磨厚实面料、功能大口袋与经年穿着养成的沧桑感。",
+          "visualEffect": "重磅帆布、原色丹宁与做旧灯芯绒，卡其、靛蓝与铁锈棕色泽朴实，明线铆钉扎实耐看，透出硬朗手工温度。"
+        },
+        {
+          "id": "fashion-preppy",
+          "zh": "学院风",
+          "en": "Preppy style",
+          "concept": "起源于20世纪中期美国东海岸常春藤盟校预科生校服文化的雅致风格，将英伦绅士传统与青春校园活力融为一体。",
+          "visualEffect": "菱格针织背心、徽章西装、百褶裙与牛津衬衫叠搭，藏青、酒红、米白与格纹清爽得体，书卷精致感兼具。"
+        },
+        {
+          "id": "fashion-punk",
+          "zh": "朋克时尚",
+          "en": "Punk fashion",
+          "concept": "1970年代诞生于英美地下摇滚现场的反叛亚文化时尚，以撕裂拼贴、铆钉别针与DIY破坏美学公然挑衅主流规范。",
+          "visualEffect": "破洞格纹、涂鸦黑皮夹克、金属铆钉铁链与厚底靴碰撞，黑红高反差凌厉野性，充满不羁反抗街头张力。"
+        },
+        {
+          "id": "fashion-gothic",
+          "zh": "哥特时尚",
+          "en": "Gothic fashion",
+          "concept": "融合维多利亚丧服、中世纪神秘主义与暗潮音乐亚文化的深沉时尚，借暗黑丝绒、束腰蕾丝与银饰演绎忧郁华贵的夜之魅。",
+          "visualEffect": "深邃纯黑配酒红紫罗兰，丝绒、网纱、镂空蕾丝与银质十字雕饰层叠交映，廓形修长，散发高冷暗夜仪式感。"
+        },
+        {
+          "id": "fashion-bohemian",
+          "zh": "波西米亚风",
+          "en": "Bohemian fashion",
+          "concept": "承袭吉普赛流浪精神与1960年代嬉皮风潮的自由波西米亚风格，崇尚自然随性、手工艺民族纹样与无拘无束的诗意漫游感。",
+          "visualEffect": "飘逸印花长裙、流苏麂皮、手工钩针刺绣与银松石饰品，暖棕姜黄大地色调丰润柔和，洋溢慵懒异域风情。"
+        },
+        {
+          "id": "fashion-lolita",
+          "zh": "洛丽塔时尚",
+          "en": "Lolita fashion",
+          "concept": "兴起于日本原宿街头并汲取洛可可与维多利亚童装灵感的精致次文化风格，以洋娃娃般端庄华美的钟形轮廓演绎梦幻仪式感。",
+          "visualEffect": "撑裙托起蓬松钟形裙摆、精细花边荷叶边、蝴蝶结与发带，甜美粉彩或深红纯黑皆极尽精致华丽与童话感。"
+        },
+        {
+          "id": "fashion-military",
+          "zh": "军装风",
+          "en": "Military-inspired fashion",
+          "concept": "从历代军装制服提炼硬朗结构与秩序美感的时尚风格，保留肩章、双排扣与功能剪裁，塑造英挺威严而利落的现代气场。",
+          "visualEffect": "橄榄绿、卡其与藏青挺括毛呢，利落垫肩、金属双排扣、束腰腰带与风琴口袋勾勒飒爽英气，刚毅而时髦。"
+        },
+        {
+          "id": "fashion-romantic",
+          "zh": "浪漫时尚",
+          "en": "Romantic fashion",
+          "concept": "汲取19世纪浪漫主义与古典宫廷诗意的柔美时尚美学，善用轻盈飘逸面料与精致花朵意象衬托梦幻温柔的女性化韵味。",
+          "visualEffect": "轻透雪纺薄纱、泡泡袖、荷叶边与淡雅碎花蕾丝，柔和粉雾、奶油白与浅香槟色调如微风轻拂，唯美仙气。"
+        },
+        {
+          "id": "fashion-haute-couture",
+          "zh": "高级定制美学",
+          "en": "Haute couture aesthetic",
+          "concept": "以巴黎高定公会为巅峰的顶级手工订制服装艺术，不计工本融合羽毛刺绣、立体剪裁与艺术奇想，代表时尚工艺最高殿堂。",
+          "visualEffect": "雕塑般磅礴礼服廓形与极致繁复手工钉珠、亮片刺绣及真丝褶裥，光泽华贵非凡，散发殿堂级奢华气场。"
+        },
+        {
+          "id": "fashion-futuristic",
+          "zh": "未来感时尚",
+          "en": "Futuristic fashion",
+          "concept": "面向星际与科技未来的先锋服装美学，突破天然纤维局限，运用金属镀膜、3D打印结构与发光材料重塑人体轮廓。",
+          "visualEffect": "液态金属银、镭射虹彩与半透明PVC贴合流畅几何剪裁，立体肩甲与微光线条点缀其间，冷峻炫目富明日感。"
+        }
+      ]
+    },
+    {
+      "id": "sculpture_product_aesthetic",
+      "name": {
+        "zh": "雕塑与产品造型美学",
+        "en": "Sculpture & Product Aesthetics"
+      },
+      "layer": "art_direction",
+      "categoryId": "l2-sculpture-product",
+      "type": "H",
+      "secondaryTypes": [
+        "M"
+      ],
+      "applicableScopes": [
+        "global",
+        "subject",
+        "props",
+        "accessories"
+      ],
+      "defaultScope": "subject",
+      "granularity": "high_level",
+      "entries": [
+        {
+          "id": "sculpt-classical",
+          "zh": "古典雕塑美学",
+          "en": "Classical sculpture",
+          "concept": "植根于古希腊罗马与文艺复兴的大理石青铜雕像传统，崇尚理想人体解剖、微妙重心律动与永恒静穆的雕琢美感。",
+          "visualEffect": "洁白微透大理石或古铜温润光泽，衣褶如流水般贴合舒展肌肉线条，光影在细腻雕凿面上柔缓流转，庄重典雅。"
+        },
+        {
+          "id": "sculpt-modernist",
+          "zh": "现代主义雕塑",
+          "en": "Modernist sculpture",
+          "concept": "20世纪布朗库西、亨利·摩尔等大师开创的现代雕塑美学，摆脱具象写实束缚，将自然形体提炼为纯粹体量与孔洞空间关系。",
+          "visualEffect": "高度概括的抛光青铜、原木或石材质感，流畅曲面与穿透孔洞赋予呼吸感，形体凝练有力，沉静富现代气度。"
+        },
+        {
+          "id": "sculpt-minimalist",
+          "zh": "极简雕塑",
+          "en": "Minimalist sculpture",
+          "concept": "1960年代极少主义在三维空间的极致呈现，以工业金属板、亚克力或混凝土构成纯粹几何序列，让空间光线本身成为作品。",
+          "visualEffect": "锐利规整的立方体、板片或等距阵列，表面哑光拉丝或镜面无瑕，毫无手工雕痕，呈现冷峻宏大空间秩序。"
+        },
+        {
+          "id": "sculpt-inflatable",
+          "zh": "充气雕塑",
+          "en": "Inflatable sculpture",
+          "concept": "源于当代波普与公共装置艺术的充气雕塑美学，借气膜张力或镜面气球质感将沉重雕塑化为轻盈诙谐的视觉奇观。",
+          "visualEffect": "鼓胀圆润的缝合气囊褶皱与镜面糖果亮色反光，体态饱满仿佛随时腾空漂浮，兼具荒诞童趣与鲜明当代波普活力。"
+        },
+        {
+          "id": "prod-biomorphic",
+          "zh": "仿生设计",
+          "en": "Biomorphic design",
+          "concept": "20世纪中叶以来师法生物解剖与自然演化的工业设计哲学，借壳体骨架、流线羽翼等仿生结构兼顾功能效率与生命美感。",
+          "visualEffect": "如贝壳、翅脉或骨骼般自然过渡的流线曲面，结构轻巧具力学张力，哑光或柔润光泽透出智慧自然科技感。"
+        },
+        {
+          "id": "prod-organic",
+          "zh": "生物形态美学",
+          "en": "Organic design aesthetic",
+          "concept": "崇尚自然界无棱角生长律动的有机造型美学，以柔和连贯的流动曲率取代冰冷直角，赋予器物建筑温润亲人的生命气息。",
+          "visualEffect": "浑然天成的不对称柔润曲面，边缘圆滑如鹅卵石或流动水滴，配原木、陶瓷或温润暖调，触感柔和视觉舒缓。"
+        },
+        {
+          "id": "prod-hard-surface-scifi",
+          "zh": "硬表面科幻美学",
+          "en": "Hard-surface sci-fi aesthetic",
+          "concept": "当代科幻电影与游戏工业确立的硬表面装备美学，通过精密倒角、装甲接缝与功能模块构建极具工程说服力的未来造物。",
+          "visualEffect": "利落多边切面、清晰分件缝隙、微磨损金属漆面配警示标识与指示灯，结构严谨硬核，充满厚重工业科技感。"
+        },
+        {
+          "id": "prod-streamline-moderne",
+          "zh": "流线型现代风格",
+          "en": "Streamline Moderne",
+          "concept": "1930年代大萧条后期美国兴起的流线型现代主义设计，受空气动力学风洞启发，借泪滴弧线与速度纹寄托进步与速度梦想。",
+          "visualEffect": "圆润子弹头曲面、水平镀铬加速条纹、舷窗圆孔与浅绿银白光泽并置，造型优雅圆滑且富有复古速度动感。"
+        },
+        {
+          "id": "prod-industrial",
+          "zh": "工业美学",
+          "en": "Industrial aesthetic",
+          "concept": "源自包豪斯、迪特·拉姆斯与现代制造业的功能主义工业设计美学，崇尚坦诚裸露结构、理性比例与实用至上的专业秩序。",
+          "visualEffect": "拉丝铝材、哑光工程塑料、裸露紧固件与清晰刻度按键，黑白灰点缀亮橙功能色，冷静严谨富专业工具美感。"
+        },
+        {
+          "id": "prod-mechanical",
+          "zh": "机械美学",
+          "en": "Mechanical aesthetic",
+          "concept": "迷恋精密机械传动、钟表擒纵与复杂联动结构的工程美学，将原本隐藏的齿轮、液压杆与连杆化作直观震撼的视觉焦点。",
+          "visualEffect": "裸露咬合的钢制齿轮、活塞连杆、精密弹簧与油润金属光泽交错排布，零件精密严密，散发硬核机械浪漫感。"
+        },
+        {
+          "id": "prod-designer-toy",
+          "zh": "玩具美学",
+          "en": "Designer toy aesthetic",
+          "concept": "源于当代潮流艺术与搪胶手办的潮玩造型美学，以大头短身卡通比例、鲜明IP符号与丰富材质涂装融合街头文化与收藏趣味。",
+          "visualEffect": "圆润Q版块面轮廓配哑光搪胶、植绒或半透明果冻质感，配色潮流大胆、细节干练，洋溢摩登玩味收藏感。"
+        },
+        {
+          "id": "prod-miniature",
+          "zh": "微缩模型美学",
+          "en": "Miniature aesthetic",
+          "concept": "依托微缩建筑模型与沙盘微景工艺的袖珍美学，在极小尺度内精工还原现实世界，借尺度反差激发观者俯瞰童话般的惊奇。",
+          "visualEffect": "移轴极浅景深压缩空间，手工涂装小物件、草粉树冠与柔和顶光细致入微，精致小巧、梦幻又富手工温度。"
+        }
+      ]
+    },
+    {
+      "id": "overall_mood",
+      "name": {
+        "zh": "整体气氛与情绪方向",
+        "en": "Mood & Atmosphere"
+      },
+      "layer": "art_direction",
+      "categoryId": "l2-mood-atmosphere",
+      "type": "M",
+      "applicableScopes": [
+        "global",
+        "environment",
+        "background",
+        "subject"
+      ],
+      "granularity": "high_level",
+      "tier": "quick",
+      "entries": [
+        {
+          "id": "mood-serene",
+          "zh": "宁静气氛",
+          "en": "Serene",
+          "concept": "以心境澄明、风平浪静为核心的静谧情绪方向，摒弃一切冲突与躁动，引导观者在舒缓秩序中感受时间缓缓流淌的安宁。",
+          "visualEffect": "柔和低对比自然光、开阔水平构图与清淡青蓝米白色调，水面镜映微风轻拂，画面恬淡通透、令人心神安顿。"
+        },
+        {
+          "id": "mood-romantic",
+          "zh": "浪漫气氛",
+          "en": "Romantic",
+          "concept": "歌颂柔情蜜意、诗意邂逅与感性悸动的情感氛围，借助柔和光晕与温暖意象营造令人沉醉的私密柔情与理想化美感。",
+          "visualEffect": "暖金夕照或温柔逆光勾勒发丝光晕，粉杏、玫瑰金与柔紫交融，轻微柔焦配花瓣光斑飘散，满溢缱绻诗意。"
+        },
+        {
+          "id": "mood-dreamlike",
+          "zh": "梦幻气氛",
+          "en": "Dreamlike",
+          "concept": "介于清醒与熟睡之间的迷离幻想情绪，打破日常写实边界，以似真似幻的光色与失重诗意勾起潜意识里的温柔漫游感。",
+          "visualEffect": "轻雾氤氲、柔焦高光与虹彩粉蓝微光交错，物象边缘略溶散飘忽，层次缥缈如云端幻境，散发沉醉梦游感。"
+        },
+        {
+          "id": "mood-ethereal",
+          "zh": "空灵气氛",
+          "en": "Ethereal",
+          "concept": "超脱尘俗烟火气的空灵澄澈美学，追求羽化登仙般的轻盈透明与神性微光，给人可远观而不可亵玩的纯净飘逸感受。",
+          "visualEffect": "极高明度清冷白光与淡青银辉通透弥漫，轻纱薄雾半透明交叠，形体轻盈似无重力，画面清冽圣洁、不染尘埃。"
+        },
+        {
+          "id": "mood-mysterious",
+          "zh": "神秘气氛",
+          "en": "Mysterious",
+          "concept": "围绕未知秘境与未揭谜底构筑的悬念氛围，借欲露还休的遮蔽感与幽深空间层次激发观者的好奇心与敬畏探索欲。",
+          "visualEffect": "大片幽深暗部吞没背景细节，仅以一缕冷月光、微弱幽蓝或琥珀点光源照亮局部线索，雾气朦胧，耐人寻味。"
+        },
+        {
+          "id": "mood-melancholic",
+          "zh": "忧郁气氛",
+          "en": "Melancholic",
+          "concept": "沉浸于淡淡惆怅、失落追忆与诗意孤寂的忧郁情绪方向，不激烈宣泄而是以低回克制的沉静色调触动内心柔软角落。",
+          "visualEffect": "阴雨冷蓝、青灰与褪色莫兰迪低饱和色调，窗玻璃水痕或空旷背影配散射弱光，弥漫清冷哀婉的孤寂诗意。"
+        },
+        {
+          "id": "mood-oppressive",
+          "zh": "压抑气氛",
+          "en": "Oppressive",
+          "concept": "通过空间闭塞、巨物压顶与沉重阴霾制造心理窒息感的压迫氛围，直观传达无处可逃的焦虑、威压与窒息束缚。",
+          "visualEffect": "低矮阴云或逼仄框架挤压画面，浓重死黑阴影与浑浊灰绿铁锈色主导，构图紧绷沉重，令人喘不过气。"
+        },
+        {
+          "id": "mood-eerie",
+          "zh": "阴森气氛",
+          "en": "Eerie",
+          "concept": "潜伏在寂静暗影中的阴冷惊悚情绪，不靠血腥冲击而借寒意渗透的荒僻空间与莫名注视感唤起脊背发凉的不安。",
+          "visualEffect": "惨绿、幽蓝冷月光穿透枯枝残雾，细长扭曲暗影潜伏角落，高对比暗调画面寂静无声却仿佛危机四伏、寒气逼人。"
+        },
+        {
+          "id": "mood-uncanny",
+          "zh": "诡异气氛",
+          "en": "Uncanny",
+          "concept": "源自弗洛伊德“恐怖谷”式的诡异心理体验，在高度熟悉、秩序井然的日常表象下埋藏微妙违和，引发难以名状的异样感。",
+          "visualEffect": "过分规整僵硬的对称构图、失真冷白照明与反常微表情并存，看似寻常却处处透出令人心悸的违和反差。"
+        },
+        {
+          "id": "mood-cheerful",
+          "zh": "欢快气氛",
+          "en": "Cheerful",
+          "concept": "传递明朗喜悦、乐观昂扬与生机活力的积极情绪方向，以澄澈阳光与轻快律动瞬间点亮观者心情，洋溢纯粹欢愉感。",
+          "visualEffect": "明媚通透日光普照，明黄、天蓝、珊瑚橙等清亮高明度色彩活泼跃动，构图开放轻盈，洋溢爽朗欢欣气息。"
+        },
+        {
+          "id": "mood-cozy",
+          "zh": "温馨气氛",
+          "en": "Cozy",
+          "concept": "聚焦归属感、庇护感与人间烟火暖意的温馨氛围，借柔和室内灯火与柔软日常物件营造令人卸下防备的治愈港湾。",
+          "visualEffect": "暖橙壁炉或台灯漫射柔和金光，木质、毛毯与热饮纹理温润亲切，构图紧凑包容，散发慵懒居家治愈温度。"
+        },
+        {
+          "id": "mood-solemn",
+          "zh": "庄严气氛",
+          "en": "Solemn",
+          "concept": "承载仪式感、崇敬心与历史厚重感的庄严情绪方向，摒弃浮华轻佻，以沉稳静穆的秩序唤起深沉的敬畏与肃穆心境。",
+          "visualEffect": "庄重对称构图配垂直顶光柱洒下，深沉墨绿、黑金或冷石灰色调沉静肃立，明暗凝重，自带殿堂神圣威仪。"
+        },
+        {
+          "id": "mood-grandiose",
+          "zh": "宏伟气氛",
+          "en": "Grandiose",
+          "concept": "极力彰显宏阔体量、磅礴排场与建筑纪念碑感的壮观氛围，通过强烈尺度对比让观者瞬间为恢宏气势所折服。",
+          "visualEffect": "极广角仰拍强化巨型建筑或壮阔山河的纵深压迫感，微小前景人物反衬庞大体量，光线大气磅礴，尽显雄伟气派。"
+        },
+        {
+          "id": "mood-epic",
+          "zh": "史诗气氛",
+          "en": "Epic",
+          "concept": "凝聚传奇命运、风云激荡与英雄征程的史诗级叙事氛围，将浩大天地景观与炽烈戏剧冲突升华为波澜壮阔的时代画卷。",
+          "visualEffect": "翻涌雷云与破云金光交相辉映，宏大远景与激昂动态构图相融，冷蓝与炽橙强烈撞击，散发荡气回肠震撼力。"
+        },
+        {
+          "id": "mood-dramatic",
+          "zh": "戏剧性气氛",
+          "en": "Dramatic",
+          "concept": "借鉴舞台聚光与经典电影冲突美学的戏剧化氛围，刻意放大情绪峰值与明暗对抗，让瞬间画面充满呼之欲出的故事张力。",
+          "visualEffect": "锐利明暗交界线与强烈斜射聚光切开深暗背景，高反差色彩与动态斜线构图聚焦力极强，拉满紧绷舞台张力。"
+        },
+        {
+          "id": "mood-nostalgic",
+          "zh": "怀旧气氛",
+          "en": "Nostalgic",
+          "concept": "唤起对旧日时光、童年记忆与逝去岁月的温柔追怀情绪，借时光滤镜为寻常景致镀上一层带着微甜惆怅的记忆光晕。",
+          "visualEffect": "泛黄暖褐与褪色青绿胶片色调，柔和午后斜阳、轻微颗粒与暗角交织，影像宛如翻开旧相册般温暖而略带怅惘。"
+        },
+        {
+          "id": "mood-luxurious",
+          "zh": "奢华气氛",
+          "en": "Luxurious",
+          "concept": "彰显顶级财力、尊贵排场与精致感官享受的奢华氛围，借珍稀材质光泽与从容典雅的空间尺度呈现富丽堂皇的贵气。",
+          "visualEffect": "香槟金、翡翠绿、丝绒黑与大理石镜面流光溢彩，暖金重点打光凸显丝绸珠宝质感，画面丰润考究尽显名流华贵。"
+        },
+        {
+          "id": "mood-gritty",
+          "zh": "粗粝气氛",
+          "en": "Gritty",
+          "concept": "拒绝光鲜粉饰的粗粝纪实氛围，直面街头尘垢、风霜磨损与原始硬派的生存质感，传递毫不妥协的真实力量与沧桑感。",
+          "visualEffect": "粗糙噪点颗粒、高反差冷硬色调、斑驳墙面与油污划痕一览无遗，阴影脏旧生猛，透出野性逼真的街头硬汉质感。"
+        },
+        {
+          "id": "mood-detached",
+          "zh": "疏离气氛",
+          "en": "Detached",
+          "concept": "带有冷静旁观、情感抽离与都市孤独意味的疏离情绪方向，拉开主体与观者的心理距离，呈现客观克制甚至冷漠的凝视感。",
+          "visualEffect": "广角远距冷静构图配大量空旷留白，冷灰青白低饱和色调与平淡漫射光消解温情，人物孤立、克制疏离。"
+        },
+        {
+          "id": "mood-absurd",
+          "zh": "荒诞气氛",
+          "en": "Absurd",
+          "concept": "打破常识逻辑、借荒诞反差与黑色幽默消解严肃秩序的奇异氛围，在一本正经的呈现中制造出人意料的荒谬与哲思笑意。",
+          "visualEffect": "违背常理的尺度错位、古怪并置物件与写实打光形成强烈反差，色调过分明艳或冷幽默呆板，奇趣怪诞。"
+        }
+      ]
+    }
+  ]
+}

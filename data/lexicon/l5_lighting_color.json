@@ -1,0 +1,1840 @@
+{
+  "$schema": "./lexicon-module.schema.json",
+  "module": "l5_lighting_color",
+  "version": "2.0.0",
+  "dimensions": [
+    {
+      "id": "light_role",
+      "name": {
+        "zh": "光源角色",
+        "en": "Light Role"
+      },
+      "layer": "composition_presentation",
+      "categoryId": "l5-light-sources",
+      "type": "S",
+      "description": "单光源在布光系统中的功能角色",
+      "entries": [
+        {
+          "id": "lrole-key",
+          "zh": "主光",
+          "en": "Key light",
+          "concept": "布光系统中照度最高、主导光向与曝光基准的核心光源，决定主体受光面与主投影走向。",
+          "visualEffect": "确立画面视觉重心与立体塑形骨架，奠定整体明暗基调与戏剧张力。",
+          "tier": "quick"
+        },
+        {
+          "id": "lrole-fill",
+          "zh": "补光",
+          "en": "Fill light",
+          "concept": "置于主光异侧、强度低于主光的辅助光源，用于提亮阴影面并控制主辅光比。",
+          "visualEffect": "保留暗部质感细节、缓和明暗生硬断层，使人物肤色与过渡更柔和自然。",
+          "tier": "quick"
+        },
+        {
+          "id": "lrole-rim",
+          "zh": "轮廓光",
+          "en": "Rim light",
+          "concept": "位于主体侧后或正后方的窄角度勾边光源，沿发丝、肩线与外轮廓掠射出亮边。",
+          "visualEffect": "将主体从深色或杂乱背景中干净剥离，增强空间纵深感与雕塑般轮廓线条。",
+          "tier": "quick"
+        },
+        {
+          "id": "lrole-background",
+          "zh": "背景光",
+          "en": "Background light",
+          "concept": "独立投射于主体后方环境或幕布的专用光源，不直接介入前景主体的受光曝光。",
+          "visualEffect": "营造背景明暗渐变、光斑层次或色彩冷暖呼应，拉开前景与背景的景深分离。"
+        },
+        {
+          "id": "lrole-ambient",
+          "zh": "环境照明",
+          "en": "Ambient illumination",
+          "concept": "源自天穹、墙面多次漫反射构成的均匀无定向基础光场，构成场景最低照度底线。",
+          "visualEffect": "托底暗部避免死黑断层，统一环境色彩渗透，赋予空间真实自然的空气连贯感。"
+        },
+        {
+          "id": "lrole-practical",
+          "zh": "画内实景光",
+          "en": "Practical light",
+          "concept": "直接出现在取景框内的台灯、霓虹、壁炉或车灯等真实发光源，为布光提供叙事动机。",
+          "visualEffect": "建立可信的局域光衰减与暖冷色染，显著提升画面的生活实感与沉浸氛围。"
+        }
+      ]
+    },
+    {
+      "id": "light_emitter",
+      "name": {
+        "zh": "发光来源",
+        "en": "Light Emitter"
+      },
+      "layer": "composition_presentation",
+      "categoryId": "l5-light-sources",
+      "type": "H",
+      "secondaryTypes": [
+        "S"
+      ],
+      "description": "画面中实际发射光线的物理光源类型",
+      "entries": [
+        {
+          "id": "emit-sunlight",
+          "zh": "太阳光",
+          "en": "Sunlight",
+          "concept": "太阳发出的近似平行高能自然直射光，色温随太阳高度角在暖金与冷白之间大幅迁移。",
+          "visualEffect": "投下干脆利落的平行长影与清晰亮暗分界，赋予室外场景鲜明的时间感与通透质感。",
+          "hierarchyGroup": {
+            "zh": "自然光",
+            "en": "Natural"
+          },
+          "tier": "quick"
+        },
+        {
+          "id": "emit-skylight",
+          "zh": "天空光",
+          "en": "Skylight",
+          "concept": "大气瑞利散射与云层漫射形成的穹顶式冷调自然面光源，色温常高于日光直射。",
+          "visualEffect": "向阴影面注入柔和清冷的蓝调补光，减弱硬影反差，呈现通透细腻的户外暗部层次。",
+          "hierarchyGroup": {
+            "zh": "自然光",
+            "en": "Natural"
+          },
+          "tier": "quick"
+        },
+        {
+          "id": "emit-moonlight",
+          "zh": "月光",
+          "en": "Moonlight",
+          "concept": "月球反射太阳形成的极微弱自然光，影视创作中常借冷青色调与低照度高光比模拟夜感。",
+          "visualEffect": "在幽暗环境中勾勒银白冷峻的边缘反光，营造静谧、孤寂或带有悬疑色彩的夜间氛围。",
+          "hierarchyGroup": {
+            "zh": "自然光",
+            "en": "Natural"
+          },
+          "tier": "quick"
+        },
+        {
+          "id": "emit-firelight",
+          "zh": "火焰光",
+          "en": "Firelight",
+          "concept": "明火燃烧产生的约1800–2200K极低色温脉动光源，方向偏低且亮度随火舌跳动起伏。",
+          "visualEffect": "将受光面染上炽烈橙红并在暗部投出晃动长影，烘托原始、温暖或危机潜伏的戏剧感。",
+          "hierarchyGroup": {
+            "zh": "燃烧光",
+            "en": "Combustion"
+          }
+        },
+        {
+          "id": "emit-candlelight",
+          "zh": "烛光",
+          "en": "Candlelight",
+          "concept": "烛芯发出的极弱近距离暖色点光源，遵循平方反比律呈现急剧的照度衰减。",
+          "visualEffect": "在人物面部聚拢温润琥珀光晕而四周迅速沉入深暗，带来私密、复古与静谧仪式感。",
+          "hierarchyGroup": {
+            "zh": "燃烧光",
+            "en": "Combustion"
+          }
+        },
+        {
+          "id": "emit-incandescent",
+          "zh": "白炽灯",
+          "en": "Incandescent light",
+          "concept": "钨丝热辐射产生的连续光谱暖黄人工光，典型色温约2700–3200K，显色自然饱满。",
+          "visualEffect": "赋予室内空间怀旧温润的家居暖调，使肤色与木质织物呈现柔和舒适的居家气息。",
+          "hierarchyGroup": {
+            "zh": "人工灯具",
+            "en": "Artificial"
+          }
+        },
+        {
+          "id": "emit-fluorescent",
+          "zh": "荧光灯",
+          "en": "Fluorescent light",
+          "concept": "气体放电激发荧光粉形成的线状人工冷白光，光谱呈不连续尖峰且常带微弱偏绿倾向。",
+          "visualEffect": "塑造平板苍白、缺乏暖意的照明观感，常用于医院、办公室或冷峻疏离的都市情绪。",
+          "hierarchyGroup": {
+            "zh": "人工灯具",
+            "en": "Artificial"
+          }
+        },
+        {
+          "id": "emit-led",
+          "zh": "LED灯",
+          "en": "LED light",
+          "concept": "半导体电致发光构成的现代可控人工光源，可精确覆盖宽广色温范围及高纯度RGB色光。",
+          "visualEffect": "带来干净利落的现代表现力或鲜明撞色氛围，兼顾精准色彩还原与前沿科技视觉风格。",
+          "hierarchyGroup": {
+            "zh": "人工灯具",
+            "en": "Artificial"
+          }
+        },
+        {
+          "id": "emit-neon",
+          "zh": "霓虹灯",
+          "en": "Neon light",
+          "concept": "惰性气体玻璃灯管激发的高饱和冷阴极线状彩光，常见洋红、电光蓝与青绿等强烈色相。",
+          "visualEffect": "在潮湿路面与人物肤面染出浓郁色光漫反射，渲染迷幻、摩登或赛博朋克都市夜景。",
+          "hierarchyGroup": {
+            "zh": "人工灯具",
+            "en": "Artificial"
+          },
+          "tier": "quick"
+        },
+        {
+          "id": "emit-flash",
+          "zh": "闪光灯",
+          "en": "Flash light",
+          "concept": "微秒级瞬间释放高能量的脉冲人工光源，色温接近标准日光（约5500K），常贴近机位直射。",
+          "visualEffect": "瞬间凝固高速动作并在主体背后压出紧贴硬影，呈现出直白凌厉的纪实或时尚杂志质感。",
+          "hierarchyGroup": {
+            "zh": "人工灯具",
+            "en": "Artificial"
+          }
+        }
+      ]
+    },
+    {
+      "id": "light_shape",
+      "name": {
+        "zh": "光源形态",
+        "en": "Light Shape"
+      },
+      "layer": "composition_presentation",
+      "categoryId": "l5-light-sources",
+      "type": "S",
+      "description": "光源几何发射形态与发散特征",
+      "entries": [
+        {
+          "id": "lshape-point",
+          "zh": "点光源",
+          "en": "Point light",
+          "concept": "发光源尺寸极小且向四周全向辐射的几何光源，光线呈放射状扩散且随距离快速衰减。",
+          "visualEffect": "产生边界锐利的放射状投影与集中点状高光，强化局部空间张力与材质微纹理。"
+        },
+        {
+          "id": "lshape-linear",
+          "zh": "线光源",
+          "en": "Linear light",
+          "concept": "沿单一轴向延伸的灯管、灯带或狭缝形发光体，在长轴方向呈柔光而短轴方向偏硬。",
+          "visualEffect": "在金属、车漆与眼眸中拉出修长利落的条形反光，呈现现代建筑感与利落工业美感。"
+        },
+        {
+          "id": "lshape-area",
+          "zh": "面光源",
+          "en": "Area light",
+          "concept": "具显著发光面积的柔光箱、窗户或漫射面板，通过多角度入射光线柔化阴影半影区。",
+          "visualEffect": "形成丝滑绵长的明暗渐变与大面积温润高光，极大提升人像皮肤与产品表面的高级质感。"
+        },
+        {
+          "id": "lshape-directional",
+          "zh": "方向光",
+          "en": "Directional light",
+          "concept": "模拟无限远发光体的平行光束模型，画面内各处入射角一致且无明显距离照度衰减。",
+          "visualEffect": "使全场物体投下方向整齐划一的清晰阴影，构筑宏大、有序且具建筑雕塑感的空间格局。"
+        },
+        {
+          "id": "lshape-spotlight",
+          "zh": "聚光灯",
+          "en": "Spotlight",
+          "concept": "配备透镜、遮扉或束光筒的锥形定向光源，光线被严格约束于可调光束角与羽化边缘内。",
+          "visualEffect": "在暗场中切割出醒目的圆形或几何光池，强制锁定观者视线并激发强烈舞台焦点感。",
+          "tier": "quick"
+        },
+        {
+          "id": "lshape-environmental",
+          "zh": "环境光源",
+          "en": "Environmental light",
+          "concept": "由360度全景天光、室内墙面反射或HDRI环境贴图构成的包裹式全向照明场。",
+          "visualEffect": "带来高度贴合真实物理反射与柔润环境遮蔽的自然观感，使物体无缝融入所处空间。"
+        }
+      ]
+    },
+    {
+      "id": "light_modulation",
+      "name": {
+        "zh": "光照调制方式",
+        "en": "Light Modulation"
+      },
+      "layer": "composition_presentation",
+      "categoryId": "l5-light-sources",
+      "type": "M",
+      "description": "光线抵达主体前的直射、漫射、反射或遮挡调制方式",
+      "entries": [
+        {
+          "id": "lmod-direct",
+          "zh": "直射光",
+          "en": "Direct illumination",
+          "concept": "光线从发光体未经柔化或反射直达主体表面，保持原始发散角、最高照度与定向性。",
+          "visualEffect": "刻画出棱角分明的明暗交界线与高反差立体轮廓，凸显材质颗粒与强烈戏剧力度。"
+        },
+        {
+          "id": "lmod-diffused",
+          "zh": "漫射光",
+          "en": "Diffused illumination",
+          "concept": "光线穿透柔光布、磨砂玻璃或厚云层发生多向散射，有效扩大表观光源面积并降低方向性。",
+          "visualEffect": "大幅抚平皮肤瑕疵与刺眼高光，令暗部过渡绵密柔和，营造温润雅致的视觉舒适度。",
+          "tier": "quick"
+        },
+        {
+          "id": "lmod-bounced",
+          "zh": "反射光",
+          "en": "Bounced light",
+          "concept": "将原光投向墙面、天花板或反光板后再二次反射至主体，吸收锐度并继承反射面色偏。",
+          "visualEffect": "呈现宛如自然溢流的轻盈光感与细腻环境色融，消除直打生硬感并丰富暗部色彩层次。"
+        },
+        {
+          "id": "lmod-filtered",
+          "zh": "遮挡式光照",
+          "en": "Filtered light",
+          "concept": "光线穿过百叶窗、树冠、蕾丝或影棚Gobo遮片时被局部裁切，投射出带有图案的明暗分布。",
+          "visualEffect": "在主体与墙面织就节奏鲜明的光影纹样，注入含蓄叙事线索、时间流动与黑色电影韵味。"
+        }
+      ]
+    },
+    {
+      "id": "light_azimuth",
+      "name": {
+        "zh": "光照水平方向",
+        "en": "Light Azimuth"
+      },
+      "layer": "composition_presentation",
+      "categoryId": "l5-light-sources",
+      "type": "S",
+      "secondaryTypes": [
+        "N"
+      ],
+      "description": "主光源相对主体的水平入射方位（可扩展为角度数值）",
+      "entries": [
+        {
+          "id": "lazim-front",
+          "zh": "正面光",
+          "en": "Frontal lighting",
+          "concept": "光源位于相机轴线附近正对主体照射，受光面积最大化且主体投影被隐于自身后方。",
+          "visualEffect": "最大限度淡化皱纹与凹凸起伏，色彩还原最直白，画面平展明快但立体纵深相对克制。",
+          "tier": "quick"
+        },
+        {
+          "id": "lazim-front-left",
+          "zh": "左前侧光",
+          "en": "Front-left lighting",
+          "concept": "主光自画面左前方约30°–60°斜向入射，构筑经典四分之三受光面与四分之一暗部结构。",
+          "visualEffect": "顺应左至右阅读习惯自然雕琢面部骨骼与体积转折，兼具辨识度与沉稳优雅的立体感。"
+        },
+        {
+          "id": "lazim-left",
+          "zh": "左侧光",
+          "en": "Left side lighting",
+          "concept": "光源自画面正左侧约90°水平切入，沿主体中轴形成近乎对半的明暗分割与横向投影。",
+          "visualEffect": "强烈凸显表面肌理起伏与棱角结构，营造刚毅、深沉或隐喻内心对立的鲜明张力。",
+          "tier": "quick"
+        },
+        {
+          "id": "lazim-rear-left",
+          "zh": "左后侧光",
+          "en": "Rear-left lighting",
+          "concept": "光线从主体左后方约120°–150°斜逆射入，主要照亮左侧轮廓边缘并将主体正面留入阴影。",
+          "visualEffect": "在左侧肩颈与发梢勾出璀璨亮边，配合正面幽暗层次营造含蓄神秘且极具景深的电影感。"
+        },
+        {
+          "id": "lazim-rear",
+          "zh": "背面逆光",
+          "en": "Backlighting",
+          "promptEn": "rear backlighting",
+          "concept": "主光源置于主体正后方约180°迎向镜头照射，正面完全处于背光暗面而周身泛起亮廓。",
+          "visualEffect": "催生半透明发丝光晕、眩光雾化或强烈剪影反差，赋予画面抒情浪漫或史诗崇高气质。",
+          "tier": "quick"
+        },
+        {
+          "id": "lazim-rear-right",
+          "zh": "右后侧光",
+          "en": "Rear-right lighting",
+          "concept": "光线由主体右后方约120°–150°斜向逆射，重点提亮右侧外沿并令前景暗部向右前延展。",
+          "visualEffect": "为右侧边缘镶嵌利落光带并向左侧投射深邃阴影，在动态构图中制造出众的空间呼应感。"
+        },
+        {
+          "id": "lazim-right",
+          "zh": "右侧光",
+          "en": "Right side lighting",
+          "concept": "光源自画面正右侧约90°横向掠射，照亮主体右半侧而将左半侧与长投影推向画面左方。",
+          "visualEffect": "锐化五官与材质的凹凸浮雕感，以鲜明左右阴阳反差强化戏剧冲突与冷峻力量感。"
+        },
+        {
+          "id": "lazim-front-right",
+          "zh": "右前侧光",
+          "en": "Front-right lighting",
+          "concept": "主光位于画面右前方约30°–60°斜照主体，让右侧呈现饱满受光并向左侧平缓过渡至暗面。",
+          "visualEffect": "自然展现主体三维体量与表情神态，为画面建立均衡和谐且富有雕塑层次的视觉引导。"
+        }
+      ]
+    },
+    {
+      "id": "light_elevation",
+      "name": {
+        "zh": "光照垂直高度",
+        "en": "Light Elevation"
+      },
+      "layer": "composition_presentation",
+      "categoryId": "l5-light-sources",
+      "type": "O",
+      "secondaryTypes": [
+        "N"
+      ],
+      "description": "光源相对主体的垂直入射仰角等级",
+      "entries": [
+        {
+          "id": "lelev-below",
+          "zh": "底部仰光",
+          "en": "Lighting from below",
+          "concept": "光源低于主体由下向上仰射，完全颠覆人类习惯的天光照射规律，鼻影与眉影向上投射。",
+          "visualEffect": "使眼窝与颧骨阴影形态显得反常诡谲，极易诱发悬疑、惊悚、压迫或异界神秘情绪。"
+        },
+        {
+          "id": "lelev-low",
+          "zh": "低位光照",
+          "en": "Low-angle illumination",
+          "concept": "光源处于略低于或接近地平线的低仰角入射，类似日出日落时的低斜掠射日光。",
+          "visualEffect": "在地面拉出修长戏剧性投影并充分勾勒表面微小起伏，饱含抒情暮色或英雄主义气概。"
+        },
+        {
+          "id": "lelev-eye",
+          "zh": "水平光照",
+          "en": "Eye-level illumination",
+          "concept": "光源高度与主体视线或镜头光轴基本齐平，水平投射且上下方向不产生明显垂直落影。",
+          "visualEffect": "平实还原面部正面细节并点亮柔和眼神光，带来坦诚亲切、客观平和的交流质感。"
+        },
+        {
+          "id": "lelev-elevated",
+          "zh": "高位光照",
+          "en": "Elevated illumination",
+          "concept": "光源高于主体呈约30°–50°俯角斜照，模拟自然日光常角，是最通用的塑形布光高度。",
+          "visualEffect": "在鼻下与下颌形成自然收敛的立体阴影，既显脸型紧致又保持眼部清晰神采。",
+          "tier": "quick"
+        },
+        {
+          "id": "lelev-overhead",
+          "zh": "顶部光照",
+          "en": "Overhead illumination",
+          "concept": "光源位于主体正上方近90°垂直下射，宛如正午烈日或审讯室顶灯直压头顶与双肩。",
+          "visualEffect": "在眉骨下压出深暗眼窝与短促下垂鼻影，塑造冷峻、孤立、压抑或肃穆的宿命感。",
+          "tier": "quick"
+        }
+      ]
+    },
+    {
+      "id": "light_hardness",
+      "name": {
+        "zh": "光照软硬程度",
+        "en": "Light Hardness"
+      },
+      "layer": "composition_presentation",
+      "categoryId": "l5-light-sources",
+      "type": "O",
+      "description": "光源表观尺寸决定的光线柔和度或硬朗度",
+      "entries": [
+        {
+          "id": "lhard-very-soft",
+          "zh": "极柔光",
+          "en": "Very soft light",
+          "concept": "由超大表观发光面或全景漫反射构成的包裹式光线，入射方向极度分散，几乎无清晰影界。",
+          "visualEffect": "阴影如薄雾般化开，明暗过渡极致顺滑无痕，赋予画面空灵纯净、轻盈疗愈的柔和美感。"
+        },
+        {
+          "id": "lhard-soft",
+          "zh": "柔光",
+          "en": "Soft light",
+          "concept": "经大型柔光箱、阴天云层或墙面反射形成的大面积光源，能生成宽阔平缓的阴影半影区。",
+          "visualEffect": "柔和修饰肤质与物体转折，保留温润立体感而不显凌厉，适合肖像、静物与雅致商业画面。",
+          "tier": "quick"
+        },
+        {
+          "id": "lhard-moderate",
+          "zh": "中等软硬光",
+          "en": "Moderately soft light",
+          "concept": "介于柔光箱与裸灯之间的中等尺寸光源（如雷达罩或小八角箱），兼顾聚拢方向与适度过渡。",
+          "visualEffect": "既有明快清脆的轮廓塑形与高光层次，又维持干净可控的影缘柔度，呈现利落高级的时尚感。"
+        },
+        {
+          "id": "lhard-hard",
+          "zh": "硬光",
+          "en": "Hard light",
+          "concept": "表观发光面积较小的裸灯、聚光灯或晴日直射光，光线准直性强且半影宽度极窄。",
+          "visualEffect": "雕琢出刀刻般鲜明的明暗交界、璀璨点状高光与粗粝肌理，显著增强画面冲击与戏剧张力。",
+          "tier": "quick"
+        },
+        {
+          "id": "lhard-very-hard",
+          "zh": "极硬光",
+          "en": "Very hard light",
+          "concept": "近乎理想点源或强准直聚光发射的极致锐利光线，本影边界几乎零羽化且反差拉至极限。",
+          "visualEffect": "形成剪纸般冷峻凌厉的黑白切块与锋利投影，极具实验先锋感、暴力美学或酷烈烈日感。"
+        }
+      ]
+    },
+    {
+      "id": "light_intensity",
+      "name": {
+        "zh": "光照强度",
+        "en": "Light Intensity"
+      },
+      "layer": "composition_presentation",
+      "categoryId": "l5-light-sources",
+      "type": "O",
+      "description": "光源相对照度强弱等级",
+      "entries": [
+        {
+          "id": "lint-dim",
+          "zh": "微弱光照",
+          "en": "Dim illumination",
+          "concept": "照度逼近可见下限的极微弱照明状态，仅以稀疏弱光勉强勾勒出主体最突出的边缘与反光。",
+          "visualEffect": "大部分空间隐没于深邃幽暗中，诱发观者主动窥探，传递私密、孤寂、潜伏或静夜氛围。"
+        },
+        {
+          "id": "lint-low",
+          "zh": "低强度光照",
+          "en": "Low-intensity illumination",
+          "concept": "整体照度刻意压低的克制照明水平，高光收敛于中亮区，暗部占比偏大但仍保留可辨纹理。",
+          "visualEffect": "营造沉静内敛、舒缓压低情绪的视觉空间，适合室内暮色、忧郁叙事与复古胶片基调。"
+        },
+        {
+          "id": "lint-moderate",
+          "zh": "适中光照",
+          "en": "Moderate illumination",
+          "concept": "贴合常规人眼舒适曝光区间的均衡照度水平，亮部不过曝、暗部不死黑，动态范围充裕。",
+          "visualEffect": "清晰从容地呈现场景色彩、层次与细节，提供自然可信、久看不累的常态叙事观感。"
+        },
+        {
+          "id": "lint-intense",
+          "zh": "高强度光照",
+          "en": "Intense illumination",
+          "concept": "远超常规基准的高能量强光照射，令高光区域逼近甚至突破溢白阈值并激起强烈反光。",
+          "visualEffect": "带来刺眼灼热、能量爆棚或超现实圣洁冲击感，极大提升画面视觉刺激与情绪峰值。"
+        }
+      ]
+    },
+    {
+      "id": "white_light_temperature",
+      "name": {
+        "zh": "白光色温倾向",
+        "en": "White Light Color Temperature"
+      },
+      "layer": "composition_presentation",
+      "categoryId": "l5-light-sources",
+      "type": "O",
+      "secondaryTypes": [
+        "N"
+      ],
+      "description": "白光光源的冷暖色温倾向（有色光复用 5.3 基础颜色系统）",
+      "entries": [
+        {
+          "id": "ltemp-warm",
+          "zh": "暖白光",
+          "en": "Warm white light",
+          "concept": "色温处于约2700–3800K区间的偏黄琥珀色白光，接近黄金时刻日光或室内暖色钨丝灯。",
+          "visualEffect": "为画面注入亲切温情、怀旧惬意与浪漫暖意，同时让肤色与暖色调材质更显健康饱满。",
+          "tier": "quick"
+        },
+        {
+          "id": "ltemp-neutral",
+          "zh": "中性白光",
+          "en": "Neutral white light",
+          "concept": "色温约5000–5600K的标准正午日光级纯白光，红蓝光谱能量均衡，几乎不引入额外色偏。",
+          "visualEffect": "忠实还原物体固有色与真实材质观感，传递客观、洁净、理性且现代感十足的视觉基调。"
+        },
+        {
+          "id": "ltemp-cool",
+          "zh": "冷白光",
+          "en": "Cool white light",
+          "concept": "色温高于6500K的偏青蓝色冷白光，常见于阴天散射天光、高冷荧光灯或寒冬暮色。",
+          "visualEffect": "塑造清冽、克制、疏离甚至略带忧郁与未来科技感的视觉情绪，强化冷调空间深度。",
+          "tier": "quick"
+        }
+      ]
+    },
+    {
+      "id": "overall_contrast",
+      "name": {
+        "zh": "整体明暗对比",
+        "en": "Overall Contrast"
+      },
+      "layer": "composition_presentation",
+      "categoryId": "l5-lighting-relations",
+      "type": "O",
+      "description": "画面亮部与暗部之间的整体反差等级",
+      "entries": [
+        {
+          "id": "cont-very-low",
+          "zh": "极低对比",
+          "en": "Very low contrast",
+          "concept": "画面黑位抬升、高光压缩至极窄中间灰区，亮暗像素亮度差被压缩到接近平调雾化。",
+          "visualEffect": "消解尖锐视觉冲突，呈现如晨雾朦胧、梦境褪色或极简淡雅的静谧失重氛围。"
+        },
+        {
+          "id": "cont-low",
+          "zh": "低对比",
+          "en": "Low contrast",
+          "concept": "整体光比平缓克制，高光与暗部保留充沛中间灰过渡，缺乏刺眼的纯白与死黑落差。",
+          "visualEffect": "营造柔和温润、细腻松弛的视觉韵律，适合清新日系、复古褪色胶片或温情日常题材。"
+        },
+        {
+          "id": "cont-moderate",
+          "zh": "中等对比",
+          "en": "Moderate contrast",
+          "concept": "遵循自然视觉经验的均衡明暗反差分布，黑位扎实、高光通透且中间调层次绵密完整。",
+          "visualEffect": "既保立体感与材质辨识度又不过度刺激，是兼顾写实质感与耐看度的通用视觉基准。"
+        },
+        {
+          "id": "cont-high",
+          "zh": "高对比",
+          "en": "High contrast",
+          "concept": "显著拉开主光与暗部光比，压缩中间灰过渡带，强化纯黑暗部与耀眼高光之间的正面碰撞。",
+          "visualEffect": "极大提振画面视觉冲击力、硬朗立体度与戏剧紧绷感，常见于动作大片与硬派人像。",
+          "tier": "quick"
+        },
+        {
+          "id": "cont-extreme",
+          "zh": "极高对比",
+          "en": "Extreme contrast",
+          "concept": "将画面推向近乎非黑即白的极限反差阈值，中间过渡几乎被吞噬，仅留夺目光块与深渊暗域。",
+          "visualEffect": "构建版画般凌厉震撼的图形化视觉张力，渲染黑色电影、末世冷峻或极致冲突情绪。"
+        }
+      ]
+    },
+    {
+      "id": "shadow_depth",
+      "name": {
+        "zh": "阴影深度",
+        "en": "Shadow Depth"
+      },
+      "layer": "composition_presentation",
+      "categoryId": "l5-lighting-relations",
+      "type": "O",
+      "description": "暗部与投影的明度下沉程度",
+      "entries": [
+        {
+          "id": "shd-light",
+          "zh": "浅阴影",
+          "en": "Light shadows",
+          "concept": "暗部经充分补光或环境反射托举，明度停留在浅中灰区间，几乎不存在沉重黑块。",
+          "visualEffect": "画面轻盈通透、明朗欢快，完整呈现暗面纹理，有效消除沉重感与视觉压迫。"
+        },
+        {
+          "id": "shd-moderate",
+          "zh": "中等阴影",
+          "en": "Moderate shadows",
+          "concept": "阴影下沉至自然写实的深灰层次，在维持暗部细节可读的同时确立稳固的立体体量感。",
+          "visualEffect": "让物体落地生根、结构交代清楚，展现不偏不倚的真实空间厚度与稳健影调平衡。"
+        },
+        {
+          "id": "shd-deep",
+          "zh": "深阴影",
+          "en": "Deep shadows",
+          "concept": "阴影明度大幅压低至接近深炭黑，仅在暗部最亮边缘残存隐约可辨的轮廓与肌理暗示。",
+          "visualEffect": "显著加重画面体量感、厚重氛围与心理隐秘感，令受光主体在深沉暗域中格外突出。",
+          "tier": "quick"
+        },
+        {
+          "id": "shd-near-black",
+          "zh": "近黑阴影",
+          "en": "Near-black shadows",
+          "concept": "暗部信息被彻底压沉至近纯黑阈值，几乎不留补光细节，以大面积负空间暗块吞没次要元素。",
+          "visualEffect": "制造极具吞噬感与未知压迫的视觉深渊，以极简负空间将焦点死死锁在亮部主体上。"
+        }
+      ]
+    },
+    {
+      "id": "shadow_edge",
+      "name": {
+        "zh": "阴影边缘",
+        "en": "Shadow Edge"
+      },
+      "layer": "composition_presentation",
+      "categoryId": "l5-lighting-relations",
+      "type": "O",
+      "description": "投影轮廓从清晰到羽化的过渡状态",
+      "entries": [
+        {
+          "id": "sedge-soft",
+          "zh": "柔化阴影",
+          "en": "Soft-edged shadows",
+          "concept": "大表观光源在阴影外围形成宽阔渐变的半影过渡带，投影轮廓自然虚化并与受光面融为一体。",
+          "visualEffect": "削弱画面几何切割感，赋予空间温润静谧、轻柔舒缓且富有空气感的视觉包裹体验。"
+        },
+        {
+          "id": "sedge-semi-hard",
+          "zh": "半硬边阴影",
+          "en": "Semi-hard shadows",
+          "concept": "投影边缘兼具可辨认的外形轮廓与适度收窄的羽化过渡，既不模糊溃散也不似刀切生硬。",
+          "visualEffect": "在清晰交代物体形态、位置关系与保留自然舒适观感之间取得精妙平衡。"
+        },
+        {
+          "id": "sedge-hard",
+          "zh": "硬边阴影",
+          "en": "Hard-edged shadows",
+          "concept": "点状或强准直直射光形成极窄半影区，投射出轮廓笔直、转折清晰的锐利实影。",
+          "visualEffect": "赋予画面强烈图形结构感、灼热晴朗气息或冷峻凌厉的几何视觉冲击力。"
+        }
+      ]
+    },
+    {
+      "id": "lighting_evenness",
+      "name": {
+        "zh": "光照均匀度",
+        "en": "Lighting Evenness"
+      },
+      "layer": "composition_presentation",
+      "categoryId": "l5-lighting-relations",
+      "type": "O",
+      "description": "照明在画面空间中的分布均匀程度",
+      "entries": [
+        {
+          "id": "leven-even",
+          "zh": "均匀照明",
+          "en": "Even lighting",
+          "concept": "照明能量在前景、主体与背景间分布均衡平摊，全画幅不存在骤然塌陷的明暗衰减区。",
+          "visualEffect": "信息传达清晰直观、无视觉死角，营造明朗坦荡、平实洁净的商业展示或纪实氛围。"
+        },
+        {
+          "id": "leven-uneven",
+          "zh": "局部变化照明",
+          "en": "Uneven lighting",
+          "concept": "空间内存在多处起伏错落的亮区与暗带，通过自然遮挡或局部布光构建节奏明暗交替。",
+          "visualEffect": "打破平板单调，以光影明暗走廊引导观者视线逐层游走，强化真实环境深度与故事性。"
+        },
+        {
+          "id": "leven-concentrated",
+          "zh": "高度集中照明",
+          "en": "Highly concentrated lighting",
+          "concept": "将绝大部分照度高度束缚于狭小核心光池之内，光斑之外的周围空间迅速衰减沉入暗处。",
+          "visualEffect": "形成无可回避的绝对视觉中心与孤岛般聚光仪式感，瞬间放大主体的戏剧分量与情绪密度。"
+        }
+      ]
+    },
+    {
+      "id": "lighting_spatial_fx",
+      "name": {
+        "zh": "光线空间效果",
+        "en": "Spatial Lighting Effects"
+      },
+      "layer": "composition_presentation",
+      "categoryId": "l5-lighting-relations",
+      "type": "M",
+      "description": "光线穿过介质或掠过轮廓形成的可见空间光效",
+      "entries": [
+        {
+          "id": "lfx-volumetric",
+          "zh": "体积光",
+          "en": "Volumetric lighting",
+          "concept": "光线穿透含尘埃、水雾或烟霭的三维大气介质发生米氏散射，使无形光场呈现可见体积厚度。",
+          "visualEffect": "让空气本身获得可感知的实体层次与光雾纵深，极大增强画面的史诗感与电影沉浸度。",
+          "tier": "quick"
+        },
+        {
+          "id": "lfx-light-shafts",
+          "zh": "可见光束",
+          "en": "Visible light shafts",
+          "concept": "强定向光穿过云隙、窗棂或林冠缝隙并在雾尘介质中形成丁达尔效应，拉出清晰可见的束状光柱。",
+          "visualEffect": "以强烈的斜向光柱切割空间、指引视线，倾注神圣庄严、希望降临或戏剧救赎的氛围。",
+          "aliases": [
+            "耶稣光",
+            "god rays",
+            "丁达尔效应"
+          ],
+          "tier": "quick"
+        },
+        {
+          "id": "lfx-dappled",
+          "zh": "斑驳光影",
+          "en": "Dappled light",
+          "concept": "日光或人造光穿过摇曳枝叶与镂空缝隙，在地面、墙面与人物周身洒下碎裂错落的亮暗光斑。",
+          "visualEffect": "赋予画面自然灵动的呼吸节律与温暖时光感，让静态构图流淌出微风拂动般的诗意生机。",
+          "tier": "quick"
+        },
+        {
+          "id": "lfx-rim-highlights",
+          "zh": "轮廓高光",
+          "en": "Rim highlights",
+          "concept": "逆向或侧逆强光以极小掠射角擦过发丝、绒毛、肩背与物体边缘，激发高亮度细密勾边光带。",
+          "visualEffect": "使主体轮廓熠熠生辉并与背景利落抽离，增添通透空气感、精致材质光泽与主角光环。",
+          "aliases": [
+            "轮廓光",
+            "边缘高光"
+          ],
+          "tier": "quick"
+        },
+        {
+          "id": "lfx-diffused-glow",
+          "zh": "散射光晕",
+          "en": "Diffused glow",
+          "concept": "强高光经薄雾、黑柔滤镜或镜头内部微散射向外柔和溢出，在亮部周边晕染出朦胧光环。",
+          "visualEffect": "柔化数字锐度并赋予亮部梦幻温润的胶片呼吸感，唤起记忆滤镜、浪漫柔情与超现实美感。"
+        },
+        {
+          "id": "lfx-silhouette",
+          "zh": "剪影照明",
+          "en": "Silhouette lighting",
+          "concept": "在极强逆光背景前将曝光锁定于亮背景，使前景主体正面因极度欠曝坍缩为纯黑剪影轮廓。",
+          "visualEffect": "剥离面部与表层细节，以极具力量感的纯黑图形语言突出肢体姿态、神秘感与符号张力。"
+        }
+      ]
+    },
+    {
+      "id": "lighting_scheme",
+      "name": {
+        "zh": "布光方案",
+        "en": "Lighting Schemes"
+      },
+      "layer": "composition_presentation",
+      "categoryId": "l5-lighting-relations",
+      "type": "C",
+      "secondaryTypes": [
+        "M"
+      ],
+      "description": "成熟的高阶或复合布光方案，保留完整行业语义，部分方案可展开为光源与反差参数",
+      "entries": [
+        {
+          "id": "scheme-cinematic",
+          "zh": "电影布光",
+          "en": "Cinematic lighting",
+          "concept": "以叙事动机与情绪节拍为核心的影视级综合布光体系，统筹主辅光比、空间明暗层次与冷暖呼应。",
+          "visualEffect": "令单帧画面充满银幕级纵深感、人物宿命张力与未尽的故事余韵，摆脱平淡摆拍感。",
+          "typicalAssociations": [
+            "cont-high",
+            "lfx-volumetric",
+            "lfx-rim-highlights"
+          ],
+          "granularity": "high_level"
+        },
+        {
+          "id": "scheme-natural-daylight",
+          "zh": "自然日光",
+          "en": "Natural daylight",
+          "concept": "以直射日光为主光、穹顶天空光与环境漫反射为自然补光的户外与靠窗日间复合照明系统。",
+          "visualEffect": "呈现清新真实、毫不造作的自然光色过渡与时间质感，赋予画面鲜活可信的生活气息。",
+          "composedOf": [
+            "emit-sunlight",
+            "emit-skylight"
+          ],
+          "occupiesDimensions": [
+            "light_emitter"
+          ]
+        },
+        {
+          "id": "scheme-soft-diffuse",
+          "zh": "柔和漫射光",
+          "en": "Soft diffuse lighting",
+          "concept": "整合大面积漫射光源、柔和光质与羽化影缘的复合柔光方案，最大限度消除刺眼高光与生硬折影。",
+          "visualEffect": "打造细腻丝滑的肤质与如奶油般化开的暗部过渡，营造舒缓、典雅且高包容度的审美观感。",
+          "composedOf": [
+            "lmod-diffused",
+            "lhard-soft",
+            "sedge-soft"
+          ],
+          "occupiesDimensions": [
+            "light_hardness",
+            "shadow_edge"
+          ]
+        },
+        {
+          "id": "scheme-studio",
+          "zh": "影棚布光",
+          "en": "Studio lighting",
+          "concept": "在隔绝杂散光的影棚内运用可控人工灯具与塑光附件精准构建的商业级模块化照明方案。",
+          "visualEffect": "实现高度洁净的高光轨迹、精准色彩还原与可控背景分离，彰显精致利落的专业商业质感。",
+          "typicalAssociations": [
+            "lshape-area",
+            "lhard-soft"
+          ],
+          "granularity": "high_level"
+        },
+        {
+          "id": "scheme-three-point",
+          "zh": "三点布光",
+          "en": "Three-point lighting",
+          "concept": "由主光定型、补光控比、轮廓光分层的影视与人像黄金基础布光架构，可灵活衍生各类变体。",
+          "visualEffect": "全面兼顾主体立体塑形、暗部细节与背景剥离，产出稳健均衡、三维层次分明的标准画面。",
+          "typicalAssociations": [
+            "lrole-key",
+            "lrole-fill",
+            "lrole-rim"
+          ]
+        },
+        {
+          "id": "scheme-rembrandt",
+          "zh": "伦勃朗布光",
+          "en": "Rembrandt lighting",
+          "concept": "源自荷兰大师伦勃朗的侧高位（约45°）肖像布光，暗侧鼻影与颧骨影相接并在眼下围出倒三角光斑。",
+          "visualEffect": "兼具古典油画般的深沉戏剧反差与立体骨骼雕刻感，赋予人物厚重、庄重而耐人寻味的灵魂深度。",
+          "composedOf": [
+            "lazim-front-left",
+            "lelev-elevated",
+            "cont-high",
+            "shd-deep"
+          ],
+          "occupiesDimensions": [
+            "overall_contrast",
+            "shadow_depth"
+          ],
+          "relations": {
+            "conflictsWith": [
+              "scheme-high-key"
+            ]
+          }
+        },
+        {
+          "id": "scheme-butterfly",
+          "zh": "蝴蝶光",
+          "en": "Butterfly lighting",
+          "concept": "又称派拉蒙光，将主光置于镜头正上方高仰角居中下照，在鼻底投出对称微小的蝶形阴影。",
+          "visualEffect": "提亮额头与颧骨并收紧双颊下颌线条，呈现经典好莱坞黄金时代般的华美、精致与时尚气场。",
+          "composedOf": [
+            "lazim-front",
+            "lelev-elevated",
+            "lhard-soft"
+          ],
+          "occupiesDimensions": [
+            "light_azimuth",
+            "light_elevation"
+          ]
+        },
+        {
+          "id": "scheme-loop",
+          "zh": "环形布光",
+          "en": "Loop lighting",
+          "concept": "将主光置于正前微偏侧高位（约25°–45°），令鼻影向暗侧颊部斜下方延伸成小环而不与脸影闭合。",
+          "visualEffect": "在立体塑形与自然亲和之间达成理想折中，既显面部精致立体又适配绝大多数脸型的日常人像。",
+          "composedOf": [
+            "lazim-front-left",
+            "lelev-elevated"
+          ],
+          "occupiesDimensions": [
+            "light_azimuth",
+            "light_elevation"
+          ]
+        },
+        {
+          "id": "scheme-split",
+          "zh": "分割布光",
+          "en": "Split lighting",
+          "concept": "将单侧主光移至人物正侧90°且克制补光，沿鼻梁中线将面部精准一分为二，一半明亮一半深暗。",
+          "visualEffect": "制造极具冲击力的阴阳两面心理隐喻，强化坚毅、神秘、矛盾挣扎或硬派摇滚式的戏剧张力。",
+          "composedOf": [
+            "lazim-left",
+            "cont-high",
+            "shd-deep"
+          ],
+          "occupiesDimensions": [
+            "light_azimuth",
+            "overall_contrast"
+          ]
+        },
+        {
+          "id": "scheme-high-key",
+          "zh": "高调布光",
+          "en": "High-key lighting",
+          "concept": "以高强度均匀主光配合充分补光与明亮背景构成的极低光比布光体系，画面整体明度高企。",
+          "visualEffect": "几乎消除沉重暗影，呈现明快、洁净、乐观轻盈的视觉氛围，常见于美妆、喜剧与纯白空间。",
+          "composedOf": [
+            "leven-even",
+            "cont-low",
+            "shd-light",
+            "lhard-soft"
+          ],
+          "occupiesDimensions": [
+            "overall_contrast",
+            "shadow_depth",
+            "lighting_evenness"
+          ],
+          "conflictSeverity": "error",
+          "relations": {
+            "conflictsWith": [
+              "scheme-low-key",
+              "scheme-chiaroscuro",
+              "scheme-rembrandt"
+            ]
+          }
+        },
+        {
+          "id": "scheme-low-key",
+          "zh": "低调布光",
+          "en": "Low-key lighting",
+          "concept": "压低整体照度并大幅缩减补光，以高光比、大面积深黑暗部与窄范围主光主导画面影调。",
+          "visualEffect": "渲染压抑、冷峻、悬疑或深沉内省的情绪基调，将观众注意力高度凝缩于微弱亮面之上。",
+          "composedOf": [
+            "cont-high",
+            "shd-near-black",
+            "leven-concentrated"
+          ],
+          "occupiesDimensions": [
+            "overall_contrast",
+            "shadow_depth",
+            "lighting_evenness"
+          ],
+          "conflictSeverity": "error",
+          "relations": {
+            "conflictsWith": [
+              "scheme-high-key"
+            ],
+            "overlapsWith": [
+              "scheme-rembrandt"
+            ]
+          }
+        },
+        {
+          "id": "scheme-chiaroscuro",
+          "zh": "戏剧性明暗对照",
+          "en": "Dramatic chiaroscuro",
+          "concept": "源自巴洛克与卡拉瓦乔画派的极致硬光对照技法，以集中强光穿透漆黑背景形成剧烈明暗冲撞。",
+          "visualEffect": "使人物与物象宛如从深渊浮雕般骤然跃出，爆发出震撼人心的宗教肃穆感与史诗戏剧张力。",
+          "aliases": [
+            "明暗对照法",
+            "卡拉瓦乔光影",
+            "chiaroscuro"
+          ],
+          "composedOf": [
+            "cont-extreme",
+            "shd-near-black",
+            "leven-concentrated",
+            "lhard-hard"
+          ],
+          "occupiesDimensions": [
+            "overall_contrast",
+            "shadow_depth",
+            "light_hardness"
+          ],
+          "conflictSeverity": "error",
+          "relations": {
+            "conflictsWith": [
+              "scheme-high-key"
+            ],
+            "overlapsWith": [
+              "scheme-rembrandt"
+            ]
+          }
+        },
+        {
+          "id": "scheme-theatrical",
+          "zh": "舞台布光",
+          "en": "Theatrical lighting",
+          "concept": "借鉴剧场演出的顶置聚光、追光与戏剧色片组合布光，以强方向性光束在暗舞台上切割表演区。",
+          "visualEffect": "营造高度人工化、仪式感拉满的焦点光池与浓郁情绪色彩，赋予画面强烈的舞台表演张力。",
+          "composedOf": [
+            "lshape-spotlight",
+            "leven-concentrated",
+            "cont-high"
+          ],
+          "occupiesDimensions": [
+            "light_shape",
+            "lighting_evenness"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "base_color_hue",
+      "name": {
+        "zh": "基础色相",
+        "en": "Base Color Hue"
+      },
+      "layer": "composition_presentation",
+      "categoryId": "l5-base-color",
+      "type": "S",
+      "defaultScope": "subject",
+      "description": "可绑定至任意对象、材质、头发、服装、环境或光源的基础色相实体（全局唯一定义）",
+      "entries": [
+        {
+          "id": "color-red",
+          "zh": "红色",
+          "en": "Red",
+          "concept": "可见光谱中波长最长的暖色原色相，视觉穿透力与视网膜唤起度居所有色相之首。",
+          "visualEffect": "瞬间抓取画面焦点并拉升情绪热度，传达激情、危险、权威、生命力或热烈喜庆气息。",
+          "tier": "quick"
+        },
+        {
+          "id": "color-orange",
+          "zh": "橙色",
+          "en": "Orange",
+          "concept": "介于红与黄之间的高可见度暖调二次色相，融合红色的活力驱动与黄色的明朗温度。",
+          "visualEffect": "释放充沛能量与亲和暖意，常见于暮色夕照、秋日丰饶与热情奔放的视觉情绪表达。"
+        },
+        {
+          "id": "color-yellow",
+          "zh": "黄色",
+          "en": "Yellow",
+          "concept": "全色轮中固有明度最高的暖色原色相，在日光环境下具备极高的反射率与远距识别度。",
+          "visualEffect": "为画面注入明快欢愉、阳光警醒或轻盈跃动感，极易充当暗调构图中的亮眼视觉锚点。"
+        },
+        {
+          "id": "color-green",
+          "zh": "绿色",
+          "en": "Green",
+          "concept": "位于可见光谱中段的自然平衡色相，处于人眼视锥细胞最敏感且视觉疲劳最低的波段。",
+          "visualEffect": "带来生机盎然、平和疗愈与自然舒展感，偏冷暗时亦可转为神秘幽深或赛博病态氛围。"
+        },
+        {
+          "id": "color-cyan",
+          "zh": "青色",
+          "en": "Cyan",
+          "concept": "居于蓝与绿交界处的清澈冷色相，既是减色印刷三原色之一，也是数字光色中常见的冷调基底。",
+          "visualEffect": "呈现清透冰爽、洁净水感与理性科技气质，在影视青橙调色中常承担暗部冷调支撑。"
+        },
+        {
+          "id": "color-blue",
+          "zh": "蓝色",
+          "en": "Blue",
+          "concept": "短波长冷色原色相，在空间透视中具有天然视觉后退属性，也是天空与深海的主导色域。",
+          "visualEffect": "拓展画面空间深远感并安抚视觉躁动，传达冷静、信任、忧郁、静夜或宏大孤寂情绪。",
+          "tier": "quick"
+        },
+        {
+          "id": "color-purple",
+          "zh": "紫色",
+          "en": "Purple",
+          "concept": "由长波红与短波蓝混合而成的复色相，在自然界较为稀缺，兼具冷色调的沉静与暖色调的暗涌。",
+          "visualEffect": "赋予画面高贵、神秘、梦幻或略带迷幻超现实的独特气质，常见于奇幻与暮夜审美。"
+        },
+        {
+          "id": "color-magenta",
+          "zh": "品红色",
+          "en": "Magenta",
+          "concept": "位于光谱两端红蓝交汇处的非单色高饱和复色相，属于减色三原色，极具人工现代视觉张力。",
+          "visualEffect": "带来大胆前卫、炙热魅惑与霓虹电子冲击感，在暗夜与高对比画面中尤为夺目张扬。"
+        },
+        {
+          "id": "color-pink",
+          "zh": "粉色",
+          "en": "Pink",
+          "concept": "红色混入白色提高明度并柔化纯度后形成的浅暖色相，涵盖柔粉、珊瑚粉至玫瑰粉等区间。",
+          "visualEffect": "削弱红色的攻击性，传递温柔甜美、浪漫梦境、青春轻盈或俏皮波普的柔情基调。"
+        },
+        {
+          "id": "color-brown",
+          "zh": "棕色",
+          "en": "Brown",
+          "concept": "橙红与黄色大幅降低明度与饱和度形成的深暖复色相，广泛见于泥土、原木、皮革与烘焙质感。",
+          "visualEffect": "赋予画面沉稳踏实、质朴温厚与岁月沉淀感，是复古怀旧与自然有机材质的核心基色。"
+        },
+        {
+          "id": "color-beige",
+          "zh": "米色",
+          "en": "Beige",
+          "concept": "极低饱和度的高明度浅暖中性色，由淡棕、浅黄与白色调和而成，贴近原棉、细沙与羊皮纸色。",
+          "visualEffect": "呈现温润克制、毫不刺眼的雅致底色，营造松弛疗愈、极简自然与经典隽永的高级感。"
+        },
+        {
+          "id": "color-white",
+          "zh": "白色",
+          "en": "White",
+          "concept": "等量反射全波段可见光的最高明度无彩色，在色彩体系中象征光源极点与纯净留白。",
+          "visualEffect": "大幅提亮并扩张空间视觉体量，传递圣洁、极简、清澈与毫无杂质的留白呼吸感。",
+          "tier": "quick"
+        },
+        {
+          "id": "color-gray",
+          "zh": "灰色",
+          "en": "Gray",
+          "concept": "介于纯黑与纯白之间不含色相倾向的中间无彩色系，按明度跨越浅银灰至深炭灰区间。",
+          "visualEffect": "充当色彩冲突的冷静缓冲带，营造克制理性、工业极简、阴郁静谧或高级沉稳的中性基调。"
+        },
+        {
+          "id": "color-black",
+          "zh": "黑色",
+          "en": "Black",
+          "concept": "几乎吸收全部入射可见光的最低明度无彩色，界定画面暗部锚点与负空间边界。",
+          "visualEffect": "强化画面视觉分量、权威庄重与冷峻神秘感，同时借极暗底色令相邻亮色与高光更显璀璨。",
+          "tier": "quick"
+        }
+      ]
+    },
+    {
+      "id": "color_saturation",
+      "name": {
+        "zh": "饱和度等级",
+        "en": "Color Saturation"
+      },
+      "layer": "composition_presentation",
+      "categoryId": "l5-base-color",
+      "type": "O",
+      "description": "色彩纯度与鲜艳程度等级",
+      "entries": [
+        {
+          "id": "sat-achromatic",
+          "zh": "无彩色",
+          "en": "Achromatic",
+          "concept": "彻底抽离全部色相与彩度信息，仅依靠从纯黑、各阶灰调至纯白的明度梯度构建画面。",
+          "visualEffect": "排除色彩干扰而将注意力纯粹聚焦于光影结构、构图线条与表情张力，极具永恒纪实感。"
+        },
+        {
+          "id": "sat-low",
+          "zh": "低饱和度",
+          "en": "Low saturation",
+          "concept": "色彩中混入较高比例的中性灰以压低纯度，色相倾向退居含蓄柔和的克制区间。",
+          "visualEffect": "消除浮躁艳俗感，呈现沉静雅致、耐看克制且带有怀旧阴天或电影感的高级灰韵味。",
+          "tier": "quick"
+        },
+        {
+          "id": "sat-moderate",
+          "zh": "中等饱和度",
+          "en": "Moderate saturation",
+          "concept": "保持贴合人眼日常日光感知的自然彩度水平，色彩鲜活可辨但不过度刺激视神经。",
+          "visualEffect": "在生动表现力与舒适写实度之间取得从容平衡，确保肤色健康、材质真实且久看舒展。"
+        },
+        {
+          "id": "sat-high",
+          "zh": "高饱和度",
+          "en": "High saturation",
+          "concept": "色彩接近色轮纯色外缘、灰分极少，具备强烈色相纯度与高昂视觉能量。",
+          "visualEffect": "赋予画面明艳饱满、活力四射的视觉冲击力，快速提振情绪感染力与画面装饰张力。",
+          "tier": "quick"
+        },
+        {
+          "id": "sat-very-high",
+          "zh": "极高饱和度",
+          "en": "Highly saturated",
+          "concept": "将彩度推至近乎溢出边界的超现实极限纯度，常见于荧光霓虹、波普艺术与高浓电子色光。",
+          "visualEffect": "制造极具侵略性的炽烈视网膜刺激与迷幻狂喜感，塑造鲜明的超现实与赛博前卫风格。"
+        }
+      ]
+    },
+    {
+      "id": "color_lightness",
+      "name": {
+        "zh": "明度等级",
+        "en": "Color Lightness"
+      },
+      "layer": "composition_presentation",
+      "categoryId": "l5-base-color",
+      "type": "O",
+      "description": "色彩的明暗深浅程度等级",
+      "entries": [
+        {
+          "id": "val-very-dark",
+          "zh": "极暗明度",
+          "en": "Very dark",
+          "concept": "色彩混入大量黑色使明度跌至色阶最底端，色相仅在微弱受光处透出深沉底色。",
+          "visualEffect": "赋予对象沉甸甸的视觉重量、厚重质感与隐秘压迫感，常用于深邃暗部与神秘轮廓。"
+        },
+        {
+          "id": "val-dark",
+          "zh": "偏暗明度",
+          "en": "Dark",
+          "concept": "明度明显低于中性灰基准的深色调区间，保留清晰色相辨识度同时具备稳固下沉重心。",
+          "visualEffect": "呈现浓郁深沉、端庄典雅或肃穆内敛的视觉气质，令画面重心稳固并衬托亮色焦点。"
+        },
+        {
+          "id": "val-medium",
+          "zh": "中等明度",
+          "en": "Medium lightness",
+          "concept": "处于明暗色阶中段约40%–65%的常规明度区，是绝大多数色相最能充分展现纯度的区间。",
+          "visualEffect": "保持平稳扎实、清晰可辨的日常写实质感，为高光提亮与阴影下沉预留充足对比余地。"
+        },
+        {
+          "id": "val-light",
+          "zh": "明亮明度",
+          "en": "Light",
+          "concept": "在原色中混入较多白色以抬升反射亮度，色彩趋于清透柔和而视觉重量显著减轻。",
+          "visualEffect": "营造开阔明朗、清新舒展的视觉氛围，赋予主体轻盈灵动、温婉明媚的愉悦观感。"
+        },
+        {
+          "id": "val-very-light",
+          "zh": "极亮明度",
+          "en": "Very light",
+          "concept": "明度逼近纯白极值的极浅色阶，仅保留如薄纱般的微弱色相呼吸与精细高光微差。",
+          "visualEffect": "呈现宛如瓷釉、薄雪或晨雾般空灵洁净的梦幻感，大幅拓展空间通透度与仙逸气质。"
+        }
+      ]
+    },
+    {
+      "id": "color_temperature_bias",
+      "name": {
+        "zh": "色彩冷暖倾向",
+        "en": "Color Temperature Bias"
+      },
+      "layer": "composition_presentation",
+      "categoryId": "l5-base-color",
+      "type": "O",
+      "description": "单一对象色或局部色彩的冷暖偏向",
+      "entries": [
+        {
+          "id": "ctemp-cool",
+          "zh": "冷色倾向",
+          "en": "Cool-toned",
+          "concept": "局部或对象色彩在色轮上向青、蓝、蓝紫侧偏移，心理联结冰雪、深水与冷月光感。",
+          "visualEffect": "赋予元素视觉后退倾向与清冽理智气质，营造冷静、疏离、忧郁或高科技质感。",
+          "tier": "quick"
+        },
+        {
+          "id": "ctemp-neutral",
+          "zh": "中性倾向",
+          "en": "Neutral-toned",
+          "concept": "色彩冷暖倾向高度平衡而无明显红蓝偏色，贴近无彩色系或精准校准的中性灰白基准。",
+          "visualEffect": "保持克制客观、洁净从容的视觉中立性，作为背景或载体可稳健衬托任何情绪色彩。"
+        },
+        {
+          "id": "ctemp-warm",
+          "zh": "暖色倾向",
+          "en": "Warm-toned",
+          "concept": "局部或对象色彩向红、橙、琥珀黄侧倾斜，心理联结日光、炉火与人类肌肤温度。",
+          "visualEffect": "赋予元素视觉前突亲近感与蓬勃暖意，传达热情、温馨、怀旧或生机盎然的感染力。",
+          "tier": "quick"
+        }
+      ]
+    },
+    {
+      "id": "palette_structure",
+      "name": {
+        "zh": "配色结构法则",
+        "en": "Palette Structure"
+      },
+      "layer": "composition_presentation",
+      "categoryId": "l5-palette-grading",
+      "type": "S",
+      "secondaryTypes": [
+        "M"
+      ],
+      "description": "色轮上主色与辅色之间的色彩关系结构",
+      "entries": [
+        {
+          "id": "pstruct-mono",
+          "zh": "单色配色",
+          "en": "Monochromatic palette",
+          "concept": "围绕单一色相展开，仅通过明度深浅、饱和度高低及中性灰层次构建整幅色彩体系。",
+          "visualEffect": "实现极致统一纯粹的视觉秩序与沉浸式情绪包裹，极易塑造克制高级与氛围聚焦感。",
+          "tier": "quick"
+        },
+        {
+          "id": "pstruct-analogous",
+          "zh": "邻近色配色",
+          "en": "Analogous palette",
+          "concept": "选取色轮上相邻约30°–90°的连续色相（如蓝青绿或红橙黄）协同组织画面色彩关系。",
+          "visualEffect": "过渡行云流水、和谐融洽而无突兀割裂，自然呈现如自然四季或日出暮色般的温润韵律。",
+          "tier": "quick"
+        },
+        {
+          "id": "pstruct-complementary",
+          "zh": "互补配色",
+          "en": "Complementary palette",
+          "concept": "采用色轮正对约180°的互补双色（如青橙、红绿、蓝黄）构建最高强度的色相与冷暖对峙。",
+          "visualEffect": "两色彼此激发令双方更显鲜明夺目，产生强烈视觉冲击、主角聚焦与戏剧冲突张力。",
+          "tier": "quick"
+        },
+        {
+          "id": "pstruct-split-comp",
+          "zh": "分裂互补配色",
+          "en": "Split-complementary palette",
+          "concept": "以一主色搭配其互补色左右两侧相邻的两个辅色形成Y字形三色结构，柔化直面冲撞。",
+          "visualEffect": "在保留鲜明冷暖对比与视觉活力的同时显著降低生硬刺眼风险，兼顾张力与丰富层次。"
+        },
+        {
+          "id": "pstruct-triadic",
+          "zh": "三等分配色",
+          "en": "Triadic palette",
+          "concept": "在色轮上等距120°选取三个平衡色相（如红黄蓝或橙绿紫），常以一主二辅分配面积比例。",
+          "visualEffect": "即使降低饱和度仍保有灵动饱满的色彩活力，呈现活泼明快、富于童趣或古典油画平衡感。"
+        },
+        {
+          "id": "pstruct-tetradic",
+          "zh": "四色配色",
+          "en": "Tetradic palette",
+          "concept": "由色轮上两组互补色组成矩形或正方形的四色复合架构，涵盖最丰富的色相与冷暖变化。",
+          "visualEffect": "支撑高度繁复华丽的叙事场景，若合理控比主次可展现缤纷盛大而不杂乱的视觉盛宴。"
+        },
+        {
+          "id": "pstruct-achromatic",
+          "zh": "无彩色配色",
+          "en": "Achromatic palette",
+          "concept": "全画幅仅采用黑、白、灰无彩色系构筑配色关系，完全摒弃有彩色相介入。",
+          "visualEffect": "剥离表层喧嚣色彩，以极致纯粹的明暗节奏、形体轮廓与质感肌理传达隽永经典美学。"
+        }
+      ]
+    },
+    {
+      "id": "color_count_tendency",
+      "name": {
+        "zh": "色彩数量倾向",
+        "en": "Color Count Tendency"
+      },
+      "layer": "composition_presentation",
+      "categoryId": "l5-palette-grading",
+      "type": "O",
+      "description": "画面使用色相数量的精简或丰富程度",
+      "entries": [
+        {
+          "id": "ccnt-single",
+          "zh": "单一主色",
+          "en": "Single dominant hue",
+          "concept": "全画幅由单一压倒性主色相占据绝对面积，其余区域退居该色明暗变体或中性无彩色。",
+          "visualEffect": "形成高度凝练的符号化视觉记忆点与强烈情绪浸染，令画面一眼可辨且风格鲜明。"
+        },
+        {
+          "id": "ccnt-limited",
+          "zh": "限制性色板",
+          "en": "Limited color palette",
+          "concept": "将整幅作品严格约束在2至3个核心色相及中性过渡色之内，主动剔除多余杂色干扰。",
+          "visualEffect": "显著提升整体协调度与艺术设计感，使构图主次分明、叙事聚焦且极具电影美术控制力。",
+          "tier": "quick"
+        },
+        {
+          "id": "ccnt-moderate",
+          "zh": "中等色彩数量",
+          "en": "Moderate color variety",
+          "concept": "包含约4至5个协调分布的色相并维持明确主辅面积梯度，贴近丰富而有序的现实观察。",
+          "visualEffect": "兼顾生活真实感与色彩韵律，既不单调乏味又能保持清晰视觉动线与舒展阅读体验。"
+        },
+        {
+          "id": "ccnt-rich",
+          "zh": "丰富色板",
+          "en": "Rich color palette",
+          "concept": "在画面中并置众多跨越全色轮的色相与层次变化，依靠光影、面积或统一色调加以统合。",
+          "visualEffect": "呈现出万花筒般丰饶喧闹、生机勃发或华丽奇幻的视觉盛景，极大拓展探索细节乐趣。"
+        }
+      ]
+    },
+    {
+      "id": "overall_tonality",
+      "name": {
+        "zh": "画面整体明调",
+        "en": "Overall Tonality"
+      },
+      "layer": "composition_presentation",
+      "categoryId": "l5-palette-grading",
+      "type": "O",
+      "description": "整幅画面的平均明度调性分布",
+      "entries": [
+        {
+          "id": "tone-low-key",
+          "zh": "低明调",
+          "en": "Low-key tonality",
+          "concept": "整幅画面像素亮度直方图重心明显偏向暗部区间，深色调占据主导面积而亮部仅作点睛。",
+          "visualEffect": "确立深沉、冷峻、私密或危机四伏的情绪基调，令有限的高光主体产生强烈的视觉穿透力。"
+        },
+        {
+          "id": "tone-mid-key",
+          "zh": "中间明调",
+          "en": "Mid-key tonality",
+          "concept": "整幅画面的平均明度稳居中间灰区域，亮部与暗部占比大致平衡，影调分布自然从容。",
+          "visualEffect": "呈现真实平实、稳健沉着的视觉基调，既能容纳细腻层次又避免极端暗沉或刺眼苍白。"
+        },
+        {
+          "id": "tone-high-key",
+          "zh": "高明调",
+          "en": "High-key tonality",
+          "concept": "整幅画面亮度直方图重心高悬于明亮区间，浅灰、高明度彩与留白占据绝大部分视域。",
+          "visualEffect": "传递轻盈明朗、纯洁通透、浪漫欢快或空灵梦境般的积极氛围，整体视觉极为舒展轻快。"
+        }
+      ]
+    },
+    {
+      "id": "palette_warm_cool_balance",
+      "name": {
+        "zh": "画面冷暖主导",
+        "en": "Warm-Cool Balance"
+      },
+      "layer": "composition_presentation",
+      "categoryId": "l5-palette-grading",
+      "type": "O",
+      "description": "整幅画面的整体冷暖色彩重心",
+      "entries": [
+        {
+          "id": "wcb-cool",
+          "zh": "冷色主导",
+          "en": "Cool-dominant palette",
+          "concept": "整幅画面由蓝、青、蓝绿或冷紫等冷色域占据面积与氛围主导，暖色仅零星点缀或完全隐退。",
+          "visualEffect": "渲染清冷、理智、静谧、忧郁或未来科技感的整体世界观，赋予空间深远开阔的呼吸感。",
+          "tier": "quick"
+        },
+        {
+          "id": "wcb-balanced",
+          "zh": "冷暖均衡",
+          "en": "Balanced warm and cool palette",
+          "concept": "画面中暖色与冷色在面积、饱和度或明暗位置上形成对等呼应，彼此制衡而不偏废一方。",
+          "visualEffect": "既展现冷暖交锋的生动立体层次，又保持和谐稳定的整体视觉平衡，耐看且富于情绪张力。"
+        },
+        {
+          "id": "wcb-warm",
+          "zh": "暖色主导",
+          "en": "Warm-dominant palette",
+          "concept": "整幅画面由红、橙、金黄或暖棕等暖色域统领基调，冷色退居阴影微调或极小面积衬托。",
+          "visualEffect": "包裹出浓郁的温馨、炙热、怀旧或丰饶氛围，迅速拉近观者心理距离并点燃情感共鸣。",
+          "tier": "quick"
+        }
+      ]
+    },
+    {
+      "id": "color_contrast_type",
+      "name": {
+        "zh": "色彩对比方式",
+        "en": "Color Contrast Type"
+      },
+      "layer": "composition_presentation",
+      "categoryId": "l5-palette-grading",
+      "type": "M",
+      "description": "画面依赖的主要色彩对比机制",
+      "entries": [
+        {
+          "id": "ccont-hue",
+          "zh": "色相对比",
+          "en": "Hue contrast",
+          "concept": "依靠多种色轮间距鲜明的不同色相直接并置（如红黄蓝碰撞）来制造主要视觉区隔。",
+          "visualEffect": "产生明朗活泼、装饰感强且直白醒目的视觉节奏，常见于插画、民俗艺术与波普风格。"
+        },
+        {
+          "id": "ccont-value",
+          "zh": "明度对比",
+          "en": "Value contrast",
+          "concept": "以亮色与暗色之间的显著明度落差作为构图主轴，即便转为黑白依然具备清晰图形骨架。",
+          "visualEffect": "最稳固地保障主体辨识度、空间层次与视觉引导力，构建干脆利落的强焦点画面结构。"
+        },
+        {
+          "id": "ccont-saturation",
+          "zh": "饱和度对比",
+          "en": "Saturation contrast",
+          "concept": "在广袤低饱和灰调背景中置入小面积高纯度鲜色主体，借彩度悬殊差异驱动视觉反差。",
+          "visualEffect": "以极度克制的手法瞬间锁死视觉焦点，兼具高级灰的沉稳雅致与一点点睛的惊艳张力。"
+        },
+        {
+          "id": "ccont-warm-cool",
+          "zh": "冷暖对比",
+          "en": "Warm-cool contrast",
+          "concept": "借暖色视觉前突、冷色视觉后退的感知特性，在受光与阴影或前景与背景间拉开冷暖差。",
+          "visualEffect": "显著增强三维空气纵深、光影真实感与情绪戏剧冲突，是电影摄影最核心的色彩文法。",
+          "tier": "quick"
+        },
+        {
+          "id": "ccont-complementary",
+          "zh": "互补色对比",
+          "en": "Complementary contrast",
+          "concept": "将色轮180°正对的互补色相邻并置，利用视网膜同时对比效应令双方彩度相互放大。",
+          "visualEffect": "爆发出极具振颤感与冲突美学的强烈色彩张力，令关键道具或人物瞬间跃出画面。"
+        }
+      ]
+    },
+    {
+      "id": "color_accuracy_tendency",
+      "name": {
+        "zh": "色彩准确性倾向",
+        "en": "Color Accuracy Tendency"
+      },
+      "layer": "composition_presentation",
+      "categoryId": "l5-palette-grading",
+      "type": "S",
+      "description": "画面色彩忠实于客观物理世界还是服务于主观艺术表现",
+      "entries": [
+        {
+          "id": "cacc-naturalistic",
+          "zh": "自然色彩",
+          "en": "Naturalistic colors",
+          "concept": "严格遵循物理光学反射与人眼常态色彩适应规律，追求环境、材质与肤色的真实客观还原。",
+          "visualEffect": "建立高度可信的纪实沉浸感与自然亲和力，让观者毫不察觉后期修饰而直抵场景本身。",
+          "tier": "quick"
+        },
+        {
+          "id": "cacc-expressive",
+          "zh": "表现性色彩",
+          "en": "Expressive colors",
+          "concept": "立足真实世界色彩逻辑，但主动夸张、偏移或提纯局部色相与冷暖关系以服务主观情感叙事。",
+          "visualEffect": "在保留可信现实根基的同时大幅放大情绪浓度与艺术感染力，形成鲜明作者审美印记。"
+        },
+        {
+          "id": "cacc-non-naturalistic",
+          "zh": "非自然色彩",
+          "en": "Non-naturalistic colors",
+          "concept": "彻底摆脱客观固有色束缚，以反常、架空或概念化的颠覆性色彩组合重构画面视觉语言。",
+          "visualEffect": "营造强烈异世界疏离感、梦境荒诞感或实验波普冲击力，瞬间打破日常视觉惯性。"
+        }
+      ]
+    },
+    {
+      "id": "named_color_palette",
+      "name": {
+        "zh": "常用色板与色彩分级",
+        "en": "Color Palettes & Grading"
+      },
+      "layer": "composition_presentation",
+      "categoryId": "l5-palette-grading",
+      "type": "C",
+      "secondaryTypes": [
+        "H"
+      ],
+      "description": "行业高频复用的完整色板与影视色彩分级预设",
+      "entries": [
+        {
+          "id": "pal-pastel",
+          "zh": "粉彩色板",
+          "en": "Pastel palette",
+          "concept": "将各色相混入大量白色并压低纯度形成的高明度柔粉彩体系，呈现粉笔或奶油般的轻浅色阶。",
+          "visualEffect": "散发温柔梦幻、轻盈甜美与童话般舒缓治愈气息，极度削弱尖锐冲突与厚重压迫感。",
+          "hierarchyGroup": {
+            "zh": "设计色板",
+            "en": "Design Palettes"
+          },
+          "composedOf": [
+            "sat-low",
+            "val-light"
+          ],
+          "occupiesDimensions": [
+            "color_saturation",
+            "color_lightness"
+          ]
+        },
+        {
+          "id": "pal-earth-tone",
+          "zh": "大地色板",
+          "en": "Earth-tone palette",
+          "concept": "取材于泥土、陶瓦、枯叶、沙石与原木的低饱和暖中性色板，涵括赭石、卡其、焦糖与橄榄棕。",
+          "visualEffect": "流露质朴温厚、自然有机与沉静恒久的大地生命力，兼具复古质感与松弛高级格调。",
+          "hierarchyGroup": {
+            "zh": "设计色板",
+            "en": "Design Palettes"
+          },
+          "composedOf": [
+            "sat-low",
+            "wcb-warm"
+          ],
+          "occupiesDimensions": [
+            "color_saturation",
+            "palette_warm_cool_balance"
+          ]
+        },
+        {
+          "id": "pal-jewel-tone",
+          "zh": "宝石色板",
+          "en": "Jewel-tone palette",
+          "concept": "灵感源自祖母绿、蓝宝石、红宝石与紫水晶的高饱和偏暗华贵色板，色质浓醇深邃。",
+          "visualEffect": "彰显富丽堂皇、神秘奢华与天鹅绒般的厚重质感，常赋予宫廷、复古时尚或奇幻庄严气场。",
+          "hierarchyGroup": {
+            "zh": "设计色板",
+            "en": "Design Palettes"
+          },
+          "composedOf": [
+            "sat-high",
+            "val-dark"
+          ],
+          "occupiesDimensions": [
+            "color_saturation",
+            "color_lightness"
+          ]
+        },
+        {
+          "id": "pal-neon",
+          "zh": "荧光色板",
+          "en": "Neon palette",
+          "concept": "由电光蓝、荧光洋红、镭射青与酸绿等超高饱和自发光色相构成，常配以深暗夜底衬托。",
+          "visualEffect": "迸发炽热炫目的都市脉冲能量与前卫迷幻张力，典型塑造赛博朋克、夜店与电子浪潮氛围。",
+          "hierarchyGroup": {
+            "zh": "设计色板",
+            "en": "Design Palettes"
+          },
+          "composedOf": [
+            "sat-very-high",
+            "cacc-non-naturalistic"
+          ],
+          "occupiesDimensions": [
+            "color_saturation",
+            "color_accuracy_tendency"
+          ]
+        },
+        {
+          "id": "pal-warm-vintage",
+          "zh": "复古暖色板",
+          "en": "Warm vintage palette",
+          "concept": "模拟老照片与褪色彩色胶片的低饱和偏暖琥珀色板，暗部微带暖褐而高光泛出柔和奶油黄。",
+          "visualEffect": "唤醒温柔绵长的时代滤镜与怀旧私人记忆，令画面浸润在时光沉淀的温暖叙事氛围中。",
+          "hierarchyGroup": {
+            "zh": "设计色板",
+            "en": "Design Palettes"
+          },
+          "composedOf": [
+            "sat-low",
+            "wcb-warm"
+          ],
+          "occupiesDimensions": [
+            "color_saturation",
+            "palette_warm_cool_balance"
+          ]
+        },
+        {
+          "id": "pal-cool-metallic",
+          "zh": "冷调金属色板",
+          "en": "Cool metallic palette",
+          "concept": "围绕银灰、枪铁蓝、冷钛灰与冰青构建的低饱和冷调色板，贴合抛光金属与硬核工业材质。",
+          "visualEffect": "传递精准冷峻、坚硬克制的机械美学与未来科技感，凸显锋利高光反射与理性秩序。",
+          "hierarchyGroup": {
+            "zh": "设计色板",
+            "en": "Design Palettes"
+          },
+          "composedOf": [
+            "sat-low",
+            "wcb-cool"
+          ],
+          "occupiesDimensions": [
+            "color_saturation",
+            "palette_warm_cool_balance"
+          ]
+        },
+        {
+          "id": "pal-candy",
+          "zh": "糖果色板",
+          "en": "Candy-colored palette",
+          "concept": "采用高饱和且偏高明度的明艳缤纷色组合，如樱桃红、柠檬黄、薄荷绿与亮天蓝等糖衣色泽。",
+          "visualEffect": "释放清脆俏皮、元气满溢的甜蜜多巴胺活力，极具流行波普感、青春童趣与强吸睛力。",
+          "hierarchyGroup": {
+            "zh": "设计色板",
+            "en": "Design Palettes"
+          },
+          "composedOf": [
+            "sat-high",
+            "val-light"
+          ],
+          "occupiesDimensions": [
+            "color_saturation",
+            "color_lightness"
+          ]
+        },
+        {
+          "id": "pal-macaron",
+          "zh": "马卡龙色板",
+          "en": "Macaron palette",
+          "concept": "比传统粉彩更清透浅亮的极高明度低饱和法式甜点色板，包含浅鹅黄、淡薰衣草与嫩薄荷绿。",
+          "visualEffect": "呈现入口即化般的空气轻盈感与精致少女甜润度，营造洁净明媚、毫无负担的浪漫愉悦感。",
+          "hierarchyGroup": {
+            "zh": "设计色板",
+            "en": "Design Palettes"
+          },
+          "composedOf": [
+            "sat-low",
+            "val-very-light"
+          ],
+          "occupiesDimensions": [
+            "color_saturation",
+            "color_lightness"
+          ]
+        },
+        {
+          "id": "pal-morandi",
+          "zh": "莫兰迪色板",
+          "en": "Muted Morandi-inspired palette",
+          "concept": "以意大利画家乔治·莫兰迪静物画为蓝本，在限制色相中均匀掺入中性灰形成的中明度低饱和灰调色板。",
+          "visualEffect": "消解色相锋芒令诸色如静水般互融共鸣，散发极度克制、宁静隽永且不显张扬的东方与当代高级感。",
+          "hierarchyGroup": {
+            "zh": "设计色板",
+            "en": "Design Palettes"
+          },
+          "composedOf": [
+            "sat-low",
+            "val-medium",
+            "ccnt-limited"
+          ],
+          "occupiesDimensions": [
+            "color_saturation",
+            "color_count_tendency"
+          ]
+        },
+        {
+          "id": "pal-bw-mono",
+          "zh": "黑白单色",
+          "en": "Black and white monochrome",
+          "concept": "完全舍弃色彩信息、仅借黑白灰明度与反差层次塑形的经典单色影像呈现方式。",
+          "visualEffect": "将光影结构、构图几何与人物神情提纯至极致，赋予画面跨越时代的庄重纪实感与艺术永恒感。",
+          "hierarchyGroup": {
+            "zh": "单色与色调",
+            "en": "Monochrome & Toning"
+          },
+          "composedOf": [
+            "sat-achromatic",
+            "pstruct-achromatic"
+          ],
+          "occupiesDimensions": [
+            "color_saturation",
+            "palette_structure"
+          ]
+        },
+        {
+          "id": "pal-sepia",
+          "zh": "棕褐色调",
+          "en": "Sepia toning",
+          "concept": "源自19世纪蛋白印相与硫化调色工艺的单一暖棕褐色调体系，以深焦褐至米黄取代冷硬黑白。",
+          "visualEffect": "在黑白影调的纯粹结构上覆以温润沧桑的古旧质感，瞬间唤起尘封史料与复古年代记忆。",
+          "hierarchyGroup": {
+            "zh": "单色与色调",
+            "en": "Monochrome & Toning"
+          },
+          "composedOf": [
+            "pstruct-mono",
+            "wcb-warm",
+            "sat-low"
+          ],
+          "occupiesDimensions": [
+            "palette_structure",
+            "palette_warm_cool_balance"
+          ]
+        },
+        {
+          "id": "pal-teal-orange",
+          "zh": "青橙色彩分级",
+          "en": "Teal and orange color grading",
+          "concept": "好莱坞经典互补影视分级方案，将阴影与环境压向冷青蓝，同时把人物肤色与暖光推向橙金区间。",
+          "visualEffect": "利用最强冷暖互补差将温暖人物从深邃冷背景中立体剥离，立竿见影呈现商业大片银幕张力。",
+          "hierarchyGroup": {
+            "zh": "影视分级",
+            "en": "Filmic Grading"
+          },
+          "composedOf": [
+            "pstruct-complementary",
+            "ccont-warm-cool"
+          ],
+          "occupiesDimensions": [
+            "palette_structure"
+          ]
+        },
+        {
+          "id": "pal-bleach-bypass",
+          "zh": "漂白旁路色调",
+          "en": "Bleach bypass look",
+          "concept": "源自跳过胶片漂白工序保留金属银粒的洗印工艺，形成极低饱和度、极高反差与粗粝高光质感。",
+          "visualEffect": "赋予画面冷硬钢灰色泽、暗部深沉且高光凌厉的粗砺临场感，常见于战争、犯罪与硬核惊悚片。",
+          "hierarchyGroup": {
+            "zh": "影视分级",
+            "en": "Filmic Grading"
+          },
+          "composedOf": [
+            "sat-low",
+            "cont-high"
+          ],
+          "occupiesDimensions": [
+            "color_saturation",
+            "overall_contrast"
+          ]
+        },
+        {
+          "id": "pal-filmic-grading",
+          "zh": "胶片色彩分级",
+          "en": "Filmic color grading",
+          "concept": "遵循电影胶片S形密度曲线、柔和滚降高光、阴影微染与自然肤色保护法则的综合银幕调色语言。",
+          "visualEffect": "消除数码直出的生硬锐利与廉价鲜艳感，呈现温润厚实、层次绵密且富有情感纵深的银幕质感。",
+          "hierarchyGroup": {
+            "zh": "影视分级",
+            "en": "Filmic Grading"
+          },
+          "granularity": "high_level"
+        },
+        {
+          "id": "pal-desaturated-cinematic",
+          "zh": "低饱和电影色调",
+          "en": "Desaturated cinematic palette",
+          "concept": "整体大幅收敛全画幅彩度并精简杂色相，仅保留克制冷灰或大地微色倾向的当代写实电影色调。",
+          "visualEffect": "营造冷静克制、沉重肃杀或深邃现实主义的叙事气场，使观者沉浸于写实厚重的情绪暗流中。",
+          "hierarchyGroup": {
+            "zh": "影视分级",
+            "en": "Filmic Grading"
+          },
+          "composedOf": [
+            "sat-low",
+            "ccnt-limited"
+          ],
+          "occupiesDimensions": [
+            "color_saturation",
+            "color_count_tendency"
+          ]
+        }
+      ]
+    }
+  ]
+}

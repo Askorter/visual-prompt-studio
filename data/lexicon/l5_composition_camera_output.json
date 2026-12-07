@@ -1,0 +1,1955 @@
+{
+  "$schema": "./lexicon-module.schema.json",
+  "module": "l5_composition_camera_output",
+  "version": "2.0.0",
+  "dimensions": [
+    {
+      "id": "subject_placement",
+      "name": {
+        "zh": "主体位置",
+        "en": "Subject Placement"
+      },
+      "layer": "composition_presentation",
+      "categoryId": "l5-composition",
+      "type": "R",
+      "secondaryTypes": [
+        "N"
+      ],
+      "exclusiveInScope": true,
+      "description": "主要视觉对象在画幅内的平面落位",
+      "entries": [
+        {
+          "id": "place-centered",
+          "zh": "居中放置",
+          "en": "Centered subject placement",
+          "promptEn": "centered",
+          "concept": "将核心主体置于画幅几何中心或中轴线上，使四周边缘距保持均等，形成绝对锚点。",
+          "visualEffect": "视线第一时间锁定画面中央，营造庄重、稳定且极具仪式感与直接冲击力的视觉焦点。",
+          "tier": "quick"
+        },
+        {
+          "id": "place-left",
+          "zh": "左侧放置",
+          "en": "Left placement",
+          "concept": "将主体安置于画幅左侧区域，把右侧大片空间留作视线延伸、动作方向或环境交代。",
+          "visualEffect": "顺应从左至右的阅读习惯，先确立主体再自然展开背景叙事，赋予画面从容呼吸感。"
+        },
+        {
+          "id": "place-right",
+          "zh": "右侧放置",
+          "en": "Right placement",
+          "concept": "将主体落在画幅右侧区域，左侧则以环境元素或留白作为视线进入画面的铺垫走廊。",
+          "visualEffect": "形成先境后人的阅读节奏，制造收束停顿感，常用于人物回望或逆向行进的张力。"
+        },
+        {
+          "id": "place-upper",
+          "zh": "上部放置",
+          "en": "Upper placement",
+          "concept": "将核心主体抬升至画幅上半区域，下方保留大面积地面、水面、建筑纵深或悬空空间。",
+          "visualEffect": "凸显主体的高悬、孤立或居高临下之势，下方开阔空间放大了高度落差与压迫氛围。"
+        },
+        {
+          "id": "place-lower",
+          "zh": "下部放置",
+          "en": "Lower placement",
+          "concept": "将主体压低至画幅下半区域，上方释放广阔天空、穹顶或高耸背景以衬托环境体量。",
+          "visualEffect": "以大面积上部空间压低主体比例，营造苍茫辽阔、渺小静谧或宏大世界观的史诗感。"
+        },
+        {
+          "id": "place-thirds",
+          "zh": "三分线位置",
+          "en": "Thirds placement",
+          "concept": "将画面横纵各三等分，把主体或视觉重心置于三分线及其四个交点附近的偏心位置。",
+          "visualEffect": "打破呆板的中心静止状态，在稳定与灵动间取得自然平衡，令视线在主客间流转。",
+          "tier": "quick"
+        }
+      ]
+    },
+    {
+      "id": "composition_balance",
+      "name": {
+        "zh": "构图均衡方式",
+        "en": "Composition Balance"
+      },
+      "layer": "composition_presentation",
+      "categoryId": "l5-composition",
+      "type": "S",
+      "secondaryTypes": [
+        "M"
+      ],
+      "description": "画面视觉重量在空间中的均衡组织法则",
+      "entries": [
+        {
+          "id": "bal-symmetrical",
+          "zh": "对称均衡",
+          "en": "Symmetrical balance",
+          "concept": "沿垂直、水平或对角中轴镜像排布两侧的形体、明暗与体量，使左右视觉重量对等。",
+          "visualEffect": "呈现出高度理性、威严秩序与静止永恒的仪式美感，常见于建筑摄影与古典肖像。",
+          "tier": "quick"
+        },
+        {
+          "id": "bal-asymmetrical",
+          "zh": "非对称均衡",
+          "en": "Asymmetrical balance",
+          "concept": "不依赖镜像复制，而是借大面积留白、色彩饱和度或明暗对比配平另一侧实体重量。",
+          "visualEffect": "画面既稳妥不倾倒又充满现代动态韵律，使观者视线在主次元素间形成愉悦往返。",
+          "tier": "quick"
+        },
+        {
+          "id": "bal-radial",
+          "zh": "放射均衡",
+          "en": "Radial balance",
+          "concept": "以画面某一核心为原点，将所有元素呈同心圆或星芒状向四周均匀展开并维持平衡。",
+          "visualEffect": "产生强烈的汇聚与爆发双重力场，瞬间牢牢吸住眼球并营造眩晕或神圣中心张力。"
+        },
+        {
+          "id": "bal-imbalance",
+          "zh": "有意失衡",
+          "en": "Intentional imbalance",
+          "concept": "刻意将绝大部分视觉重量堆积于画幅一隅，打破常规平衡法则且不用对侧元素抵消。",
+          "visualEffect": "诱发观者心理上的倾斜、不安与悬念感，极适合表达危机四伏、孤立或爆发前夕。"
+        }
+      ]
+    },
+    {
+      "id": "composition_structure",
+      "name": {
+        "zh": "构图结构",
+        "en": "Composition Structure"
+      },
+      "layer": "composition_presentation",
+      "categoryId": "l5-composition",
+      "type": "M",
+      "description": "画面主要几何骨架与轴线排布结构",
+      "entries": [
+        {
+          "id": "cstruct-horizontal",
+          "zh": "水平构图",
+          "en": "Horizontal composition",
+          "concept": "以地平线、海平面、建筑檐口等横向线条作为主骨架，层层叠放宽广的水平带状结构。",
+          "visualEffect": "引导视线左右平缓舒展，传递宁静、辽阔、安稳与时间缓缓流淌的沉静气息。"
+        },
+        {
+          "id": "cstruct-vertical",
+          "zh": "垂直构图",
+          "en": "Vertical composition",
+          "concept": "以树木、廊柱、摩天楼或人物站姿等纵向线条主导画面，强化上下方向的视觉延伸。",
+          "visualEffect": "拉升画面的挺拔高度与崇高纵势，带来庄严肃穆、向上生长或狭长幽深的压迫感。"
+        },
+        {
+          "id": "cstruct-diagonal",
+          "zh": "对角线构图",
+          "en": "Diagonal composition",
+          "concept": "将主体轴线、运动轨迹或光影分割沿画幅对角方向斜向贯通，打破横平竖直框限。",
+          "visualEffect": "注入强劲动势、速度感与不稳定张力，让画面充满冲刺、对抗或跌宕起伏的活力。",
+          "tier": "quick"
+        },
+        {
+          "id": "cstruct-triangular",
+          "zh": "三角构图",
+          "en": "Triangular composition",
+          "concept": "由三个视觉锚点或斜边轮廓围合出正三角或倒三角几何骨架，统领群像或静物群组。",
+          "visualEffect": "正三角呈现磐石般的稳重与崇高感，倒三角暗藏倾覆危机，使多元素井然有序。",
+          "tier": "quick"
+        },
+        {
+          "id": "cstruct-s-curve",
+          "zh": "S形构图",
+          "en": "S-curve composition",
+          "concept": "借助蜿蜒河流、盘山公路、衣袂褶皱或人体姿态构建连续反弯的S形曲线贯穿纵深。",
+          "visualEffect": "如丝带般温柔牵引视线迂回深入远景，赋予画面优美流畅的韵律感与悠长进深。"
+        },
+        {
+          "id": "cstruct-circular",
+          "zh": "圆形构图",
+          "en": "Circular composition",
+          "concept": "利用拱门、花环、圆桌或人物环抱形成闭合或半闭合环形轮廓，将焦点包裹其中。",
+          "visualEffect": "视线在环形路径内循环回转而不外逸，营造圆满和谐、亲密聚合或围困聚焦感。"
+        },
+        {
+          "id": "cstruct-radial",
+          "zh": "放射构图",
+          "en": "Radial composition",
+          "concept": "让建筑线条、光束、速度线或透视走廊由一点向画幅边缘呈扇形或星状急剧发散。",
+          "visualEffect": "形成极强的视觉冲击与速度爆发感，将注意力如激光般精准导向放射源头核心。"
+        },
+        {
+          "id": "cstruct-grid",
+          "zh": "网格构图",
+          "en": "Grid composition",
+          "concept": "以水平与垂直线将画幅规律切分为若干模块单元，在整齐行列坐标内排布重复元素。",
+          "visualEffect": "展现冷静克制的工业秩序与平面设计感，便于并置多个信息切片并强化节奏对比。"
+        }
+      ]
+    },
+    {
+      "id": "visual_flow",
+      "name": {
+        "zh": "视觉动线",
+        "en": "Visual Flow"
+      },
+      "layer": "composition_presentation",
+      "categoryId": "l5-composition",
+      "type": "M",
+      "description": "引导观众视线在画面中移动的路径与节奏机制",
+      "entries": [
+        {
+          "id": "flow-leading-lines",
+          "zh": "引导线",
+          "en": "Leading lines",
+          "concept": "利用道路、栏杆、走廊、光线边缘或手臂指向等显性线条，为视线铺设直达主体通路。",
+          "visualEffect": "像无形路标般接管观者目光，迅速穿越前景直抵核心焦点并大幅拉伸画面纵深。",
+          "tier": "quick"
+        },
+        {
+          "id": "flow-spiral",
+          "zh": "螺旋动线",
+          "en": "Spiral visual flow",
+          "concept": "依循斐波那契黄金螺线的收束曲率排布主体与次级细节，形成由外向内盘旋路径。",
+          "visualEffect": "目光沿自然优雅的旋涡轨迹层层深入焦点，在精密数学秩序中流露浑然天成美感。"
+        },
+        {
+          "id": "flow-curved",
+          "zh": "曲线动线",
+          "en": "Curved visual flow",
+          "concept": "运用单弧、波浪或C形柔和曲线串联画面各处元素，避开生硬折角以舒缓视线转折。",
+          "visualEffect": "令目光游走如水流般丝滑连贯，削弱尖锐对抗感，赋予画面温婉舒展的抒情节奏。"
+        },
+        {
+          "id": "flow-converging",
+          "zh": "汇聚动线",
+          "en": "Converging lines",
+          "concept": "安排两条或多条透视斜线从画幅边缘向远方灭点或核心主体收拢，形成箭头般指向。",
+          "visualEffect": "制造强烈的空间吸力与纵深透视感，把观者视线迅速压缩并牢牢钉在交汇处主体。"
+        },
+        {
+          "id": "flow-repetition",
+          "zh": "重复节奏",
+          "en": "Rhythmic repetition",
+          "concept": "通过等距或渐变的柱廊、台阶、剪影等相似形态连续排布，借助间距变化谱写节拍。",
+          "visualEffect": "形成富有音乐感的律动扫视体验，一旦在序列末端打破重复便能引爆强力焦点。"
+        }
+      ]
+    },
+    {
+      "id": "negative_space_ratio",
+      "name": {
+        "zh": "负空间比例",
+        "en": "Negative Space Ratio"
+      },
+      "layer": "composition_presentation",
+      "categoryId": "l5-composition",
+      "type": "O",
+      "description": "画面中留白或低信息密度区域的占比等级",
+      "entries": [
+        {
+          "id": "negsp-tight",
+          "zh": "紧密填充",
+          "en": "Tightly filled composition",
+          "concept": "用密集的主体细节、材质纹理与环境物件填满绝大部分画幅，几乎不留喘息空白。",
+          "visualEffect": "营造满溢的视觉信息量、喧嚣繁复感或幽闭压迫氛围，令观者沉浸于细节探索。"
+        },
+        {
+          "id": "negsp-limited",
+          "zh": "少量留白",
+          "en": "Limited negative space",
+          "concept": "主体占据画幅主导比例，仅在边缘、角落或头顶保留少量低信息背景作轮廓缓冲。",
+          "visualEffect": "主体饱满突出且临场感强烈，既维持紧凑叙事密度，又避免形体被画框切得局促。"
+        },
+        {
+          "id": "negsp-balanced",
+          "zh": "适度留白",
+          "en": "Balanced negative space",
+          "concept": "实体形态与空旷背景在画幅面积中大体各占一半，实处精刻与虚处简括相互衬托。",
+          "visualEffect": "画面疏密得当、张弛有度，既有清晰环境交代又保持视觉通透，耐看而舒展。"
+        },
+        {
+          "id": "negsp-generous",
+          "zh": "大量留白",
+          "en": "Generous negative space",
+          "concept": "大幅缩减实体占比，以辽阔天空、纯色墙面、雾气或暗部虚空占据三分之二以上画幅。",
+          "visualEffect": "极度放大主体的孤寂、静谧或诗意气场，留出充裕想象余地，也天然适合排布文案。",
+          "tier": "quick"
+        },
+        {
+          "id": "negsp-expansive",
+          "zh": "极简留白",
+          "en": "Expansive negative space",
+          "concept": "将主体缩微至画幅一隅的极小比例，其余绝大部分空间化为近乎纯净单一的虚空色块。",
+          "visualEffect": "以极致反差营造空灵禅意与苍茫渺小感，微小主体在浩瀚负空间中反而极具引力。"
+        }
+      ]
+    },
+    {
+      "id": "framing_relation",
+      "name": {
+        "zh": "框景与边界关系",
+        "en": "Framing Relation"
+      },
+      "layer": "composition_presentation",
+      "categoryId": "l5-composition",
+      "type": "M",
+      "description": "画框边缘及画内元素对主体的框定或裁切方式",
+      "entries": [
+        {
+          "id": "frame-within-frame",
+          "zh": "框中框",
+          "en": "Frame within a frame",
+          "concept": "利用门窗、拱廊、树枝缝隙或镜框等画内实体套叠出第二重取景框来框定核心主体。",
+          "visualEffect": "大幅强化纵深层次与窥视般的叙事聚焦，过滤四周杂乱信息，赋予画面剧场精致感。",
+          "tier": "quick"
+        },
+        {
+          "id": "frame-foreground",
+          "zh": "前景遮挡",
+          "en": "Foreground framing",
+          "concept": "在镜头贴近处刻意置入虚化的枝叶、人群肩背、墙角或器物局部，部分遮挡画幅边缘。",
+          "visualEffect": "立刻建立强烈的临场窥视感与前中后景距离差，让观者仿佛身处现场隔物观望。"
+        },
+        {
+          "id": "frame-cropped",
+          "zh": "边缘裁切",
+          "en": "Cropped composition",
+          "concept": "刻意让画框边界切过主体局部（如半张脸、截断肢体或建筑一角），保留残缺形态。",
+          "visualEffect": "打破画框封闭感，激发大脑自动补全画外空间，显著增强亲密贴近与抓拍张力。"
+        },
+        {
+          "id": "frame-open",
+          "zh": "开放边界",
+          "en": "Open composition",
+          "concept": "允许主体动势、景物轮廓或视线自然延伸出画框之外，不刻意用边界将内容收拢在内。",
+          "visualEffect": "让画幅宛如一扇随手截下的真实窗口，暗示画外仍存在广袤延续的世界与未完动作。"
+        }
+      ]
+    },
+    {
+      "id": "focal_point_count",
+      "name": {
+        "zh": "视觉焦点数量",
+        "en": "Focal Point Count"
+      },
+      "layer": "composition_presentation",
+      "categoryId": "l5-composition",
+      "type": "O",
+      "description": "画面视觉注意力的锚点数量",
+      "entries": [
+        {
+          "id": "focal-single",
+          "zh": "单一视觉焦点",
+          "en": "Single focal point",
+          "concept": "将全画的明暗反差、锐度与构图指向集中服务于唯一核心主体，其余元素皆作退让。",
+          "visualEffect": "主题一目了然、凝练纯粹，观者目光毫不迟疑地落定于主视觉点，冲击力极强。"
+        },
+        {
+          "id": "focal-dual",
+          "zh": "双视觉焦点",
+          "en": "Dual focal points",
+          "concept": "在画幅中建立两个体量相当或主次呼应的锚点（如对峙二人、人与目标），构成对话。",
+          "visualEffect": "引导视线在两点之间来回跳动，天然孕育出对比、冲突、羁绊或呼应的戏剧张力。"
+        },
+        {
+          "id": "focal-multiple",
+          "zh": "多个视觉焦点",
+          "en": "Multiple focal points",
+          "concept": "在画幅不同景深与分区散布三个及以上可供细读的兴趣点，以群像或长卷逻辑组织。",
+          "visualEffect": "营造热闹宏大的叙事全景，吸引目光持续漫游探索，逐步拼凑丰富的群体故事。"
+        }
+      ]
+    },
+    {
+      "id": "spatial_organization",
+      "name": {
+        "zh": "空间组织与纵深",
+        "en": "Spatial Organization"
+      },
+      "layer": "composition_presentation",
+      "categoryId": "l5-composition",
+      "type": "M",
+      "description": "在二维画幅上建立三维景深与纵深层次的视觉手法",
+      "entries": [
+        {
+          "id": "space-layered",
+          "zh": "前中后景分层",
+          "en": "Layered foreground, middle ground and background",
+          "concept": "按由近及远距离明确划分前景、中景与背景三层景物，并借明暗与虚实拉开层间间距。",
+          "visualEffect": "在二维平面上搭建出舞台布景般的立体纵深感，使画面层次井然、空间通透耐看。",
+          "tier": "quick"
+        },
+        {
+          "id": "space-overlapping",
+          "zh": "形体重叠",
+          "en": "Overlapping forms",
+          "concept": "让前方物体轮廓局部遮盖后方物体，通过清晰的遮挡关系直接标定彼此的前后次序。",
+          "visualEffect": "即便在平光或平面风格下也能瞬间确立可信前后深度，增强群组形体的紧凑连贯。"
+        },
+        {
+          "id": "space-atmospheric",
+          "zh": "空气透视",
+          "en": "Atmospheric perspective",
+          "concept": "模拟大气散射与微粒衰减效应，令越远景物明暗对比越低、边缘越柔且色相偏冷偏灰。",
+          "visualEffect": "生动还原公里级宏大空间距离，为山峦、城景与奇幻场景注入空气湿度与深邃史诗感。",
+          "tier": "quick"
+        },
+        {
+          "id": "space-texture-gradient",
+          "zh": "纹理梯度",
+          "en": "Texture gradient",
+          "concept": "依据透视规律呈现地砖、草叶或水面波纹由近处粗大清晰向远处细密模糊的连续衰减。",
+          "visualEffect": "无需明显线条即可让大脑精准感知地面的延伸倾斜与距离尺度，显著增强空间实感。"
+        },
+        {
+          "id": "space-repoussoir",
+          "zh": "前景衬景",
+          "en": "Repoussoir",
+          "concept": "源自古典绘画的推移手法：在画幅左右或底角布置暗调大型前景物体（如大树、巨石）。",
+          "visualEffect": "利用暗前景将视线强力推向明亮开阔的中远景主体，极大反衬出后方空间的深远辽阔。"
+        }
+      ]
+    },
+    {
+      "id": "composition_rule_preset",
+      "name": {
+        "zh": "常用构图规则",
+        "en": "Composition Rules"
+      },
+      "layer": "composition_presentation",
+      "categoryId": "l5-composition",
+      "type": "C",
+      "description": "经典构图法则快捷入口，可展开为主体落位与均衡方式",
+      "entries": [
+        {
+          "id": "crule-thirds",
+          "zh": "三分法构图",
+          "en": "Rule of thirds",
+          "concept": "经典井字格构图法则，将主体锚定于三分交点，配合非对称留白与地平线三分切分。",
+          "visualEffect": "轻松规避死板居中，带来自然舒展、富有呼吸感与专业审美的视觉平衡，泛用极广。",
+          "composedOf": [
+            "place-thirds",
+            "bal-asymmetrical"
+          ],
+          "occupiesDimensions": [
+            "subject_placement",
+            "composition_balance"
+          ]
+        },
+        {
+          "id": "crule-golden",
+          "zh": "黄金比例构图",
+          "en": "Golden ratio",
+          "concept": "基于 1:1.618 黄金分割与斐波那契螺线布置主次节点与比例区块，暗合自然几何律。",
+          "visualEffect": "比三分法更微妙紧致，引导视线沿优雅弧线自然滑入焦点，散发古典绘画和谐美感。",
+          "composedOf": [
+            "flow-spiral",
+            "bal-asymmetrical"
+          ],
+          "occupiesDimensions": [
+            "composition_balance"
+          ]
+        },
+        {
+          "id": "crule-center",
+          "zh": "中心构图",
+          "en": "Center composition",
+          "concept": "将单一主体置于画幅正中并辅以对称均衡框架，最大化消除周围干扰以凸显核心形态。",
+          "visualEffect": "传递直击人心的视觉权威、端庄仪式感与聚焦凝视力，在静帧与肖像中极富威力。",
+          "composedOf": [
+            "place-centered",
+            "bal-symmetrical",
+            "focal-single"
+          ],
+          "occupiesDimensions": [
+            "subject_placement",
+            "composition_balance",
+            "focal_point_count"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "spatial_projection",
+      "name": {
+        "zh": "空间投影方式",
+        "en": "Spatial Projection"
+      },
+      "layer": "composition_presentation",
+      "categoryId": "l5-camera-view",
+      "type": "S",
+      "applicableScopes": [
+        "global"
+      ],
+      "description": "三维空间映射到二维平面的几何投影体系",
+      "entries": [
+        {
+          "id": "proj-perspective",
+          "zh": "透视投影",
+          "en": "Perspective projection",
+          "concept": "模拟人眼与真实镜头的小孔成像几何，令平行线随距离向灭点收拢并呈现近大远小。",
+          "visualEffect": "还原最符合人类日常视觉经验的立体空间深度，带来身临其境的写实临场与纵深张力。",
+          "tier": "quick"
+        },
+        {
+          "id": "proj-orthographic",
+          "zh": "正交投影",
+          "en": "Orthographic projection",
+          "concept": "所有投影光线彼此平行且垂直于成像面，彻底消除近大远小的透视变形与灭点汇聚。",
+          "visualEffect": "物体无论远近皆保持精确物理比例与平行边，呈现理性平面的工程制图与设定美感。",
+          "aliases": [
+            "平行投影",
+            "无透视变形"
+          ],
+          "relations": {
+            "conflictsWith": [
+              "persp-one-point",
+              "persp-two-point",
+              "persp-three-point",
+              "flen-14mm",
+              "flen-24mm",
+              "flen-35mm",
+              "flen-50mm",
+              "flen-85mm",
+              "flen-200mm"
+            ]
+          }
+        },
+        {
+          "id": "proj-oblique",
+          "zh": "斜投影",
+          "en": "Oblique projection",
+          "concept": "采用平行斜向投射线（含轴测与等距视角），无灭点缩放而同时显露正、顶与侧面。",
+          "visualEffect": "兼具立体感与统一几何尺度，营造精致微缩模型或策略游戏地图般规整通透的俯瞰感。",
+          "aliases": [
+            "轴测投影",
+            "isometric"
+          ]
+        },
+        {
+          "id": "proj-fisheye",
+          "zh": "鱼眼投影",
+          "en": "Fisheye projection",
+          "concept": "将接近或超过 180 度的半球空间非线性映射至平面，使偏心直线发生剧烈桶形弯曲。",
+          "visualEffect": "边缘弧形扭曲与中心夸张膨胀并存，营造强烈眩晕、街头潮流感或超现实球面冲击。"
+        }
+      ]
+    },
+    {
+      "id": "perspective_structure",
+      "name": {
+        "zh": "透视结构",
+        "en": "Perspective Structure"
+      },
+      "layer": "composition_presentation",
+      "categoryId": "l5-camera-view",
+      "type": "S",
+      "applicableScopes": [
+        "global"
+      ],
+      "description": "透视投影下的灭点数量与视点结构",
+      "entries": [
+        {
+          "id": "persp-one-point",
+          "zh": "一点透视",
+          "en": "One-point perspective",
+          "concept": "物体正面与画面平行，横竖线保持平直，唯有纵深方向平行线汇聚于视平线单一灭点。",
+          "visualEffect": "如长廊隧道般产生极强轴向吸入感与庄严对称秩序，常用于聚焦走廊尽头的主体。",
+          "relations": {
+            "conflictsWith": [
+              "proj-orthographic"
+            ]
+          }
+        },
+        {
+          "id": "persp-two-point",
+          "zh": "两点透视",
+          "en": "Two-point perspective",
+          "concept": "物体相对画面成角度偏转，垂直线依然竖直，左右水平纵深边线分别汇向两侧灭点。",
+          "visualEffect": "自然展现建筑与器物的两个侧面转折，体块立体感与日常写实度远超单点透视。",
+          "relations": {
+            "conflictsWith": [
+              "proj-orthographic"
+            ]
+          }
+        },
+        {
+          "id": "persp-three-point",
+          "zh": "三点透视",
+          "en": "Three-point perspective",
+          "concept": "在左右水平灭点外引入高空或地底第三灭点，使原本垂直的建筑立面线条也倾斜汇聚。",
+          "visualEffect": "极端夸大高楼仰望的雄伟压迫或高空俯瞰的眩晕跌落感，极具史诗漫画与大片张力。",
+          "relations": {
+            "conflictsWith": [
+              "proj-orthographic"
+            ]
+          }
+        },
+        {
+          "id": "persp-multi-viewpoint",
+          "zh": "多视点透视",
+          "en": "Multiple-viewpoint perspective",
+          "concept": "突破固定单眼视点束缚，在同一画幅内融合多个移动视点（如东方散点透视与拼贴）。",
+          "visualEffect": "如移步换景的山水长卷般容纳跨时空宏阔景观，展现自由灵动、超脱物理的叙事空间。",
+          "aliases": [
+            "散点透视"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "camera_horizontal_view",
+      "name": {
+        "zh": "水平观察方位",
+        "en": "Horizontal Viewpoint"
+      },
+      "layer": "composition_presentation",
+      "categoryId": "l5-camera-view",
+      "type": "S",
+      "secondaryTypes": [
+        "N"
+      ],
+      "description": "观察者或镜头围绕主体的水平观察方位",
+      "entries": [
+        {
+          "id": "view-front",
+          "zh": "正面视角",
+          "en": "Front view",
+          "concept": "镜头轴线正对主体正面中轴，左右特征完全展开且无侧转遮挡，直面主体面部或立面。",
+          "visualEffect": "带来最直接坦诚的目光对视与对称气场，极具仪式感与存在感，最利于交代正面设计。",
+          "tier": "quick"
+        },
+        {
+          "id": "view-left-three-quarter",
+          "zh": "左前四分之三视角",
+          "en": "Left three-quarter view",
+          "concept": "机位处于主体左前方约 45 度角，同时呈现大面积正面特征与清晰可辨的左侧转折面。",
+          "visualEffect": "兼顾正面亲和力与侧脸立体轮廓，比纯正面更生动富于纵深，是最经典的黄金角度。",
+          "tier": "quick"
+        },
+        {
+          "id": "view-left-side",
+          "zh": "左侧视角",
+          "en": "Left side view",
+          "concept": "镜头与主体中轴成 90 度垂直，精准捕捉其朝向左方或从左侧观测的纯侧面剪影进深。",
+          "visualEffect": "将鼻梁、脊背与步伐轮廓化为利落平面剪影，散发冷静抽离的叙事感与雕塑线条美。"
+        },
+        {
+          "id": "view-left-rear-three-quarter",
+          "zh": "左后四分之三视角",
+          "en": "Left rear three-quarter view",
+          "concept": "机位绕至主体左后方约 135 度处，以背脊肩线为主并微露左侧脸颊轮廓与前方场景。",
+          "visualEffect": "营造尾随同行或回眸窥探的沉浸代入感，引导观者顺着主体视野望向未知前方。"
+        },
+        {
+          "id": "view-rear",
+          "zh": "背面视角",
+          "en": "Rear view",
+          "concept": "镜头正对主体后背，完全隐藏其面部表情，将视线引向背影轮廓及其面对的宏大环境。",
+          "visualEffect": "激发强烈好奇心、孤独感与诗意留白，促使观者代入主体视角凝望前方的世界。"
+        },
+        {
+          "id": "view-right-rear-three-quarter",
+          "zh": "右后四分之三视角",
+          "en": "Right rear three-quarter view",
+          "concept": "机位处于主体右后方约 135 度处，聚焦右肩背轮廓与微转右侧面边缘，兼顾远方目标。",
+          "visualEffect": "建立贴身追随的电影叙事语境，既保留背影神秘悬念，又借微露侧颜暗示情绪动向。"
+        },
+        {
+          "id": "view-right-side",
+          "zh": "右侧视角",
+          "en": "Right side view",
+          "concept": "镜头垂直对准主体右侧面，完整展示其右向侧影轮廓、前后身体厚度及水平位移态势。",
+          "visualEffect": "剪影辨识度极高且富平面节奏感，常用于表现行进轨迹、双人对峙或精致侧脸光影。"
+        },
+        {
+          "id": "view-right-three-quarter",
+          "zh": "右前四分之三视角",
+          "en": "Right three-quarter view",
+          "concept": "机位位于主体右前方约 45 度处，同时展露主体正面主要细节与右侧体块明暗转折。",
+          "visualEffect": "立体雕塑感与自然生动度俱佳，轻松避免正面的呆板对称与纯侧面的面部信息缺失。"
+        }
+      ]
+    },
+    {
+      "id": "camera_elevation",
+      "name": {
+        "zh": "镜头俯仰角度",
+        "en": "Camera Elevation"
+      },
+      "layer": "composition_presentation",
+      "categoryId": "l5-camera-view",
+      "type": "O",
+      "secondaryTypes": [
+        "N"
+      ],
+      "description": "观察视角在垂直平面上的仰视、平视或俯视等级",
+      "entries": [
+        {
+          "id": "cam-worms-eye",
+          "zh": "正下方仰视",
+          "en": "Worm's-eye view",
+          "concept": "将机位贴近地面甚至置于主体正下方近乎垂直仰拍，极大压缩垂直透视并抬高天空占比。",
+          "visualEffect": "令主体与建筑化作遮天蔽日的庞然巨物，爆发出震撼、敬畏与近乎窒息的仰望压迫感。"
+        },
+        {
+          "id": "cam-low-angle",
+          "zh": "低角度仰视",
+          "en": "Low-angle view",
+          "concept": "机位低于主体视线高度斜向上取景，以天空或高处建筑为背景衬托主体高挑挺拔身姿。",
+          "visualEffect": "赋予角色英勇、威严、不可撼动的力量感与英雄气概，同时拉长身形比例并增强气场。",
+          "tier": "quick"
+        },
+        {
+          "id": "cam-eye-level",
+          "zh": "平视视角",
+          "en": "Level view",
+          "promptEn": "eye-level view",
+          "concept": "镜头高度与主体双眼或视觉中心处于同一水平线，不带俯仰倾斜地客观记录眼前景象。",
+          "visualEffect": "建立平等真诚、毫无居高临下或仰慕滤镜的亲切共情，呈现自然克制的纪实对话感。",
+          "tier": "quick"
+        },
+        {
+          "id": "cam-high-angle",
+          "zh": "高角度俯视",
+          "en": "High-angle view",
+          "concept": "机位高于主体斜向下俯拍，以地面或周边环境作衬底，清晰交代人物与环境的相对位置。",
+          "visualEffect": "视觉上弱化主体体量，常用于传递脆弱、孤立、被审视感，或客观俯览场景空间格局。",
+          "tier": "quick"
+        },
+        {
+          "id": "cam-top-down",
+          "zh": "正上方俯视",
+          "en": "Top-down view",
+          "concept": "镜头置于主体正上方 90 度垂直向下拍摄，彻底压缩高度维度并将空间化为平面图谱。",
+          "visualEffect": "呈现出抽离尘世的上帝视角与强烈平面构成美感，极适合展示阵列图案与战场局势。",
+          "aliases": [
+            "上帝视角",
+            "bird-eye"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "camera_roll",
+      "name": {
+        "zh": "画面横滚倾斜",
+        "en": "Camera Roll"
+      },
+      "layer": "composition_presentation",
+      "categoryId": "l5-camera-view",
+      "type": "O",
+      "secondaryTypes": [
+        "N"
+      ],
+      "description": "地平线与画框水平轴线的倾斜角度等级",
+      "entries": [
+        {
+          "id": "roll-level",
+          "zh": "水平地平线",
+          "en": "Level framing",
+          "concept": "保持感光面水平轴与真实地平线严格平行，建筑与人体垂直线与画框左右边缘垂直对齐。",
+          "visualEffect": "提供稳固踏实的物理重力锚点，画面端正舒展、毫无眩晕干扰，适合常态叙事与风光。"
+        },
+        {
+          "id": "roll-slight",
+          "zh": "轻微倾斜",
+          "en": "Slight camera roll",
+          "concept": "将机位绕光轴轻度旋转约 5 至 12 度，使地平线出现细微而不颠覆空间认知的斜度。",
+          "visualEffect": "暗中注入一丝灵动俏皮、微妙不安或抓拍随性感，在克制范围内打破僵硬构图节奏。"
+        },
+        {
+          "id": "roll-pronounced",
+          "zh": "明显倾斜",
+          "en": "Pronounced camera roll",
+          "concept": "让地平线相对画框产生约 15 至 30 度的显著倾角，主动破坏水平垂直的视觉安全基准。",
+          "visualEffect": "瞬间激发强烈的不稳定、心理失衡、紧张对峙或疾速动感，是悬疑与动作片利器。"
+        },
+        {
+          "id": "roll-extreme",
+          "zh": "极端倾斜",
+          "en": "Extreme camera roll",
+          "concept": "将画面大幅横滚超过 35 度乃至逼近倒置，彻底颠覆观者对上下重力与地平线的认知。",
+          "visualEffect": "制造剧烈的天旋地转、失重坠落与精神错乱体验，适合表现梦魇、失控翻滚或超现实。"
+        }
+      ]
+    },
+    {
+      "id": "shot_scale",
+      "name": {
+        "zh": "景别",
+        "en": "Shot Scale"
+      },
+      "layer": "composition_presentation",
+      "categoryId": "l5-camera-view",
+      "type": "O",
+      "description": "主体在画幅中所占的取景尺度与裁切范围",
+      "entries": [
+        {
+          "id": "shot-extreme-long",
+          "zh": "大远景",
+          "en": "Extreme long shot",
+          "concept": "超远距离宏观取景，宏阔地貌或建筑群占据绝对主导，人物缩微为画面中极小比例点缀。",
+          "visualEffect": "确立宏大世界观与地理时空坐标，以苍茫天地反衬个体渺小，常作电影开篇定场空镜。"
+        },
+        {
+          "id": "shot-long",
+          "zh": "远景",
+          "en": "Long shot",
+          "concept": "拉开足够距离完整容纳主体全貌及大片周边环境，使人物活动与场景结构清晰互动。",
+          "visualEffect": "充分交代时代、气候与舞台关系，营造开阔从容、注重群体调度与氛围的叙事视野。"
+        },
+        {
+          "id": "shot-full",
+          "zh": "全身景",
+          "en": "Full shot",
+          "concept": "从头顶至脚底完整框入主体全身，上下边缘仅留适度呼吸空间，兼顾姿态与整体造型。",
+          "visualEffect": "完整展示服装剪裁、身形比例与肢体动作语言，既突出人物又不失地面环境的立足实感。",
+          "tier": "quick"
+        },
+        {
+          "id": "shot-medium-long",
+          "zh": "中远景",
+          "en": "Medium long shot",
+          "concept": "大约裁切至人物膝盖上下（经典牛仔景别），在保留大幅动作的同时兼顾近身环境交代。",
+          "visualEffect": "平衡人物气场与环境互动，既清晰展现手部持械与步态走势，又比全身景更具聚焦感。"
+        },
+        {
+          "id": "shot-medium",
+          "zh": "中景",
+          "en": "Medium shot",
+          "concept": "通常自腰部以上取景，涵盖人物上半身姿态、手势动作、神情变化以及周围局部环境。",
+          "visualEffect": "最契合日常交谈的社交视距，既可清晰读取手势与微表情，又能维持自然对话叙事节奏。",
+          "tier": "quick"
+        },
+        {
+          "id": "shot-medium-close-up",
+          "zh": "中近景",
+          "en": "Medium close-up",
+          "concept": "从胸口或肩部上方切入取景，大幅压缩背景干扰，将视觉重心收拢于头部与面部神态。",
+          "visualEffect": "拉近观者与角色的心理距离，精准放大眉眼情绪起伏与亲密倾诉感，适合内心戏刻画。",
+          "tier": "quick"
+        },
+        {
+          "id": "shot-close-up",
+          "zh": "特写",
+          "en": "Close-up",
+          "concept": "以面部全貌或单件关键器物充满绝大部分画幅，几乎剥离环境，直抵核心纹理与情感。",
+          "visualEffect": "带来无处躲藏的情绪爆发力与心理冲击，放大眼神流转与细微表情，牢牢攥住注意力。",
+          "tier": "quick"
+        },
+        {
+          "id": "shot-extreme-close-up",
+          "zh": "大特写",
+          "en": "Extreme close-up",
+          "concept": "极度逼近局部微观细节，仅取一双眼睛、指尖、唇角或机械齿轮一隅填满整幅画面。",
+          "visualEffect": "将寻常细节放大为具象的视觉奇观与心理重音，制造屏息悬念张力或强烈感官触觉。"
+        }
+      ]
+    },
+    {
+      "id": "focal_length_equiv",
+      "name": {
+        "zh": "等效焦距 (35mm)",
+        "en": "35mm Equivalent Focal Length"
+      },
+      "layer": "composition_presentation",
+      "categoryId": "l5-camera-view",
+      "type": "O",
+      "secondaryTypes": [
+        "N"
+      ],
+      "description": "以 35mm 全画幅为基准的镜头等效焦距（与正交投影互斥）",
+      "entries": [
+        {
+          "id": "flen-14mm",
+          "zh": "14mm 超广角",
+          "en": "14mm ultra-wide lens",
+          "concept": "全画幅 14mm 极短焦距，水平视角逾百余度，强烈夸大近大远小反差并伴随边缘拉伸。",
+          "visualEffect": "近景极具扑面而来的扩张冲力，远景急速退缩，营造壮阔建筑穹顶或超现实空间张力。",
+          "relations": {
+            "conflictsWith": [
+              "proj-orthographic"
+            ]
+          }
+        },
+        {
+          "id": "flen-24mm",
+          "zh": "24mm 广角",
+          "en": "24mm wide-angle lens",
+          "concept": "经典广角焦段，在容纳广阔环境背景的同时保持相对克制的边角畸变，空间纵深鲜明。",
+          "visualEffect": "让主体与宏大环境紧密交织，极具身临其境的现场代入感，广受风光与环境人像青睐。",
+          "relations": {
+            "conflictsWith": [
+              "proj-orthographic"
+            ]
+          }
+        },
+        {
+          "id": "flen-35mm",
+          "zh": "35mm 人文广角",
+          "en": "35mm lens",
+          "concept": "略宽于单眼自然视角的经典纪实焦段，微带近景透视张力而不夸张变形，景深过渡自然。",
+          "visualEffect": "进可贴近人物捕捉情绪，退可交代街头故事环境，散发真实松弛的经典电影呼吸感。",
+          "tier": "quick",
+          "relations": {
+            "conflictsWith": [
+              "proj-orthographic"
+            ]
+          }
+        },
+        {
+          "id": "flen-50mm",
+          "zh": "50mm 标准镜头",
+          "en": "50mm standard lens",
+          "concept": "透视比例与空间压缩感最贴近人眼自然凝视状态，几乎无广角拉伸亦无长焦剧烈压缩。",
+          "visualEffect": "画面忠实、朴素、耐看，毫无炫技镜头感，令观者专注于光影、构图与主体真实质感。",
+          "tier": "quick",
+          "relations": {
+            "conflictsWith": [
+              "proj-orthographic"
+            ]
+          }
+        },
+        {
+          "id": "flen-85mm",
+          "zh": "85mm 人像中长焦",
+          "en": "85mm portrait lens",
+          "concept": "黄金人像中长焦段，温和收窄视野并适度压缩前后景距离，有效避免近拍五官放大变形。",
+          "visualEffect": "面部轮廓显得端庄柔和，背景轻松化作柔美散景，将人物立体优雅地从环境中抽离。",
+          "tier": "quick",
+          "relations": {
+            "conflictsWith": [
+              "proj-orthographic"
+            ]
+          }
+        },
+        {
+          "id": "flen-200mm",
+          "zh": "200mm 超长焦",
+          "en": "200mm telephoto lens",
+          "concept": "极窄视角的超长焦光学，产生强烈空间透视压缩效应，令相距甚远的前后景仿佛紧贴。",
+          "visualEffect": "背景被急剧放大且彻底虚化，呈现舞台叠纸般的紧凑层次与极具距离感的偷窥美学。",
+          "relations": {
+            "conflictsWith": [
+              "proj-orthographic"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "field_of_view",
+      "name": {
+        "zh": "视野宽度",
+        "en": "Field of View"
+      },
+      "layer": "composition_presentation",
+      "categoryId": "l5-camera-view",
+      "type": "O",
+      "description": "画面涵盖的水平视场角宽窄等级",
+      "entries": [
+        {
+          "id": "fov-ultra-wide",
+          "zh": "超广视野",
+          "en": "Ultra-wide field of view",
+          "concept": "覆盖逾 100 度的极宽水平视场角，一次性囊括从脚下前景到头顶天际的庞大空间信息。",
+          "visualEffect": "赋予画面极致的宏大包容度与夸张透视冲力，边缘景物向四周急剧延展，包裹感极强。"
+        },
+        {
+          "id": "fov-wide",
+          "zh": "广视野",
+          "en": "Wide field of view",
+          "concept": "提供约 70 至 95 度的宽敞视场角，在充分交代空间布局的同时维持易于辨识的主体形态。",
+          "visualEffect": "空间显得通透舒展、纵深明晰，适合同时刻画人物行动与广阔场景之间的动态互动。"
+        },
+        {
+          "id": "fov-normal",
+          "zh": "标准视野",
+          "en": "Normal field of view",
+          "concept": "约 40 至 55 度的平实视场角，空间纵深与景物比例最吻合人类专注观察时的自然感受。",
+          "visualEffect": "画面比例协调稳重、不显刻意夸张，给观者以亲切可信、仿佛亲临平视所见的直觉感。"
+        },
+        {
+          "id": "fov-narrow",
+          "zh": "窄视野",
+          "en": "Narrow field of view",
+          "concept": "将水平视场角收紧至 20 至 35 度区间，主动裁除外围环境杂景，只截取远方特定区域。",
+          "visualEffect": "背景元素被提纯简化且空间显著拉近压缩，使观者注意力高度集中于局部主体与神态。"
+        },
+        {
+          "id": "fov-extremely-narrow",
+          "zh": "极窄视野",
+          "en": "Extremely narrow field of view",
+          "concept": "视场角压缩至不足 15 度的望远窥视范围，如透过长筒镜头般只截取极远处的微小切片。",
+          "visualEffect": "前中后景被强力压扁贴合，巨大背景紧压主体身后，营造屏息聚焦的压迫与遥远距离感。"
+        }
+      ]
+    },
+    {
+      "id": "foreshortening",
+      "name": {
+        "zh": "透视缩短程度",
+        "en": "Foreshortening"
+      },
+      "layer": "composition_presentation",
+      "categoryId": "l5-camera-view",
+      "type": "O",
+      "description": "近大远小透视压缩对形体纵深造成的缩短程度",
+      "entries": [
+        {
+          "id": "fshort-slight",
+          "zh": "轻微透视缩短",
+          "en": "Slight foreshortening",
+          "concept": "形体轴线仅微斜向镜头纵深延伸，沿视线方向的视觉长度出现轻度缩减，比例接近平展。",
+          "visualEffect": "在保持清晰可辨的解剖与结构比例的同时，赋予肢体或器物恰到好处的微弱三维进深。"
+        },
+        {
+          "id": "fshort-pronounced",
+          "zh": "明显透视缩短",
+          "en": "Pronounced foreshortening",
+          "concept": "手臂、武器或车身以较大倾角指向镜头，近端横截面显著放大而纵深段长明显压缩重叠。",
+          "visualEffect": "产生强劲的破屏而出感与鲜明立体体量，令动作姿态充满冲锋、指向或迎面压来的活力。"
+        },
+        {
+          "id": "fshort-dramatic",
+          "zh": "戏剧性透视缩短",
+          "en": "Dramatic foreshortening",
+          "concept": "极度贴近镜头施展极限纵深压缩，近端拳头或鞋底占据巨幅面积，远处躯干急剧缩小。",
+          "visualEffect": "爆发出极具动画张力与漫画魄力的夸张空间冲击，仿佛主体正猛烈击穿画框直扑面门。"
+        }
+      ]
+    },
+    {
+      "id": "depth_of_field",
+      "name": {
+        "zh": "景深",
+        "en": "Depth of Field"
+      },
+      "layer": "composition_presentation",
+      "categoryId": "l5-camera-view",
+      "type": "O",
+      "description": "焦点前后清晰成像纵深范围的宽窄等级",
+      "entries": [
+        {
+          "id": "dof-extremely-shallow",
+          "zh": "极浅景深",
+          "en": "Extremely shallow depth of field",
+          "concept": "采用超大光圈或微距超近合焦，将清晰焦平面压薄至毫米至厘米级，焦外瞬间高度弥散。",
+          "visualEffect": "仅一双瞳孔或花蕊锐利如刀，其余世界化为梦幻柔滑光斑色块，营造极致浪漫聚焦魔力。"
+        },
+        {
+          "id": "dof-shallow",
+          "zh": "浅景深",
+          "en": "Shallow depth of field",
+          "concept": "清晰成像区仅覆盖主体本身厚度，前后景自然落出焦外并形成柔和虚化与圆润散景光斑。",
+          "visualEffect": "干脆利落地将主体从繁杂环境中剥离凸显，赋予画面高级电影质感、立体感与视觉引导。",
+          "aliases": [
+            "背景虚化",
+            "bokeh"
+          ],
+          "tier": "quick"
+        },
+        {
+          "id": "dof-moderate",
+          "zh": "中等景深",
+          "en": "Moderate depth of field",
+          "concept": "将清晰范围延伸至主体与临近中景元素，仅对极近前景和较远背景施加轻度柔化过渡。",
+          "visualEffect": "既保证主体焦点突出，又保留可辨识的环境质感与空间语境，兼顾主角强调与场景交代。"
+        },
+        {
+          "id": "dof-deep",
+          "zh": "大景深",
+          "en": "Deep depth of field",
+          "concept": "利用小光圈、短焦距或超焦距合焦，使从近处前景直至遥远地平线的全部纵深皆锐利。",
+          "visualEffect": "全画纤毫毕现、信息通透，允许观者自由在前后景巡视对比，适合宏大风光与调度叙事。",
+          "aliases": [
+            "全景深"
+          ],
+          "tier": "quick"
+        }
+      ]
+    },
+    {
+      "id": "focus_target",
+      "name": {
+        "zh": "焦点对象",
+        "en": "Focus Target"
+      },
+      "layer": "composition_presentation",
+      "categoryId": "l5-camera-view",
+      "type": "R",
+      "exclusiveInScope": true,
+      "description": "镜头合焦的最清晰区域锚点",
+      "entries": [
+        {
+          "id": "focus-character",
+          "zh": "对焦角色",
+          "en": "Focus on character",
+          "concept": "将镜头合焦平面精准锚定于核心人物主体所在纵深层，确保其整体轮廓与姿态最锐利。",
+          "visualEffect": "人物在环境中获得绝对清晰优先权，无论背景如何虚实流动，视线始终牢牢追随角色。"
+        },
+        {
+          "id": "focus-face",
+          "zh": "对焦面部",
+          "en": "Focus on face",
+          "concept": "把最锐利的成像焦面收束在人物脸部区域，令眉宇、鼻梁、唇形与肌肤微表情清晰毕现。",
+          "visualEffect": "直接引导观者解读角色的喜怒哀乐与情绪微妙转折，大幅提升肖像画面的情感穿透力。"
+        },
+        {
+          "id": "focus-eyes",
+          "zh": "对焦眼睛",
+          "en": "Sharp focus on eyes",
+          "concept": "遵循人像黄金铁律将精确焦面锁定于较近一侧瞳孔，使睫毛细节与眼神光纤毫锐利。",
+          "visualEffect": "赋予角色鲜活的灵魂感与直击人心的目光交流，即便在极浅景深下也能稳稳抓住心神。",
+          "tier": "quick"
+        },
+        {
+          "id": "focus-outfit",
+          "zh": "对焦服装",
+          "en": "Focus on garment",
+          "concept": "将清晰焦面主动落于服饰主体，精细展现面料织纹、刺绣工艺、剪裁结构与衣褶垂坠。",
+          "visualEffect": "削弱面部喧宾夺主，把视觉注意力精准导向穿搭美学、材质触感与时装设计细节之上。"
+        },
+        {
+          "id": "focus-props",
+          "zh": "对焦道具",
+          "en": "Focus on prop",
+          "concept": "把合焦锚点刻意置于人物手持或桌面摆放的关键器物上，令周围人物与环境退入焦外。",
+          "visualEffect": "无声宣告该道具的叙事线索价值，制造悬念暗示、特写强调或充满匠心质感的器物凝视。"
+        },
+        {
+          "id": "focus-foreground",
+          "zh": "对焦前景",
+          "en": "Focus on foreground",
+          "concept": "将焦点拉近锁定于画幅最前端的近景元素（如雨滴窗玻璃、枝叶），令中后景主体模糊。",
+          "visualEffect": "颠覆常规观看重心，借清晰前景与朦胧主体的反差营造含蓄诗意、窥视感或时间停顿感。"
+        },
+        {
+          "id": "focus-background",
+          "zh": "对焦背景",
+          "en": "Focus on background",
+          "concept": "越过虚化的近景遮挡物与近处人物，将锐利焦点直接推向远方建筑、风景或远处角色。",
+          "visualEffect": "借模糊前景作画框衬托清晰远景，暗示人物所望之境或隐藏在后方的关键命运走向。"
+        }
+      ]
+    },
+    {
+      "id": "subject_motion_blur",
+      "name": {
+        "zh": "主体运动模糊",
+        "en": "Subject Motion Blur"
+      },
+      "layer": "composition_presentation",
+      "categoryId": "l5-camera-view",
+      "type": "O",
+      "description": "运动主体因快门速度产生的动态模糊程度",
+      "entries": [
+        {
+          "id": "smblur-none",
+          "zh": "主体无模糊（凝固）",
+          "en": "Frozen subject motion",
+          "concept": "运用极高快门速度或高速闪光定格瞬间，令飞溅水珠、跃动发丝与奔跑身姿锐利凝固。",
+          "visualEffect": "呈现超越肉眼捕捉极限的清晰瞬间雕塑感，将剧烈动能冻结在屏息凝神的静态切片中。"
+        },
+        {
+          "id": "smblur-subtle",
+          "zh": "主体轻微模糊",
+          "en": "Subtle subject motion blur",
+          "concept": "以适中快门记录运动，主体核心躯干保持清晰，仅在挥动指尖、衣摆或羽翼末端留柔和拖影。",
+          "visualEffect": "打破死板的塑像停滞感，赋予动作自然可信的电影帧流动气息与鲜活生命律动。"
+        },
+        {
+          "id": "smblur-pronounced",
+          "zh": "主体明显模糊",
+          "en": "Pronounced subject motion blur",
+          "concept": "放慢快门令移动主体在感光面上拉出显著方向性虚影，形体边缘融化于运动轨迹之中。",
+          "visualEffect": "强烈传递奔袭速度、慌乱穿梭或时光流逝感，在静止环境反衬下凸显主体的动态能量。"
+        },
+        {
+          "id": "smblur-extreme",
+          "zh": "主体强烈拖影",
+          "en": "Extreme subject motion blur",
+          "concept": "采用慢门长曝光，使高速运动的主体化作拉长的半透明光带、残像流云或抽象动态笔触。",
+          "visualEffect": "消解实体界限而放大纯粹的速度轨迹与幽灵般的时空流变，营造迷幻写意的动态美学。"
+        }
+      ]
+    },
+    {
+      "id": "background_motion_blur",
+      "name": {
+        "zh": "背景运动模糊",
+        "en": "Background Motion Blur"
+      },
+      "layer": "composition_presentation",
+      "categoryId": "l5-camera-view",
+      "type": "O",
+      "description": "追焦或机位运动导致的背景拖影模糊程度",
+      "entries": [
+        {
+          "id": "bmblur-none",
+          "zh": "背景无动态模糊",
+          "en": "Sharp background",
+          "concept": "机位保持静止稳定且快门足够利落，背景静态景物不产生由镜头移位引起的方向拖尾。",
+          "visualEffect": "背景结构沉稳安定，为画面提供坚实可靠的静态参照系，令观者清晰阅读场景信息。"
+        },
+        {
+          "id": "bmblur-subtle",
+          "zh": "轻微背景拖影",
+          "en": "Subtle background motion blur",
+          "concept": "随主体缓速跟拍或轻微横移机位，使后方景物沿运动反方向浮现克制的丝状动态拉丝。",
+          "visualEffect": "在保留背景轮廓可辨度的同时注入轻快行进感，让画面显得随行跟拍般鲜活不呆板。"
+        },
+        {
+          "id": "bmblur-pronounced",
+          "zh": "明显背景拖影",
+          "en": "Pronounced background motion blur",
+          "concept": "高速追焦摇摄或车载疾驰慢门拍摄，将背景街景、林木与灯火彻底拉扯为平行速度线。",
+          "visualEffect": "爆发出风驰电掣的极致速度冲力，将清晰主体如箭矢般牢牢钉在飞速倒退的世界中央。"
+        }
+      ]
+    },
+    {
+      "id": "special_camera_technique",
+      "name": {
+        "zh": "特殊视角与镜头技法",
+        "en": "Special Camera Techniques"
+      },
+      "layer": "composition_presentation",
+      "categoryId": "l5-camera-view",
+      "type": "C",
+      "secondaryTypes": [
+        "M"
+      ],
+      "description": "具有独特光学或叙事效果的复合镜头与机位技法",
+      "entries": [
+        {
+          "id": "camtech-macro",
+          "zh": "微距拍摄",
+          "en": "Macro photography",
+          "concept": "使用微距镜头以接近 1:1 或更高放大倍率贴近微小物体，伴随毫米级极浅景深记录微观。",
+          "visualEffect": "将露珠、虫翼或织物纤维化作奇异宏大的微观宇宙，释放惊人纹理细节与梦幻虚化。",
+          "composedOf": [
+            "shot-extreme-close-up",
+            "dof-extremely-shallow"
+          ],
+          "occupiesDimensions": [
+            "shot_scale",
+            "depth_of_field"
+          ]
+        },
+        {
+          "id": "camtech-fisheye",
+          "zh": "鱼眼镜头",
+          "en": "Fisheye lens",
+          "concept": "采用极短焦距球面鱼眼光学，摄取近 180 度超广视场并放任画幅四周呈现剧烈弧形桶变。",
+          "visualEffect": "画面中央夸张凸起而边缘环状包裹，洋溢滑板街头文化、狂放幽默或狭小空间张力。",
+          "composedOf": [
+            "proj-fisheye",
+            "fov-ultra-wide"
+          ],
+          "occupiesDimensions": [
+            "spatial_projection",
+            "field_of_view"
+          ]
+        },
+        {
+          "id": "camtech-tilt-shift",
+          "zh": "移轴镜头",
+          "en": "Tilt-shift lens",
+          "concept": "借光轴倾角调节打破焦平面平行关系（沙姆定律），在高俯角下人为制造窄带状极浅景深。",
+          "visualEffect": "欺骗人脑尺度知觉，令真实高楼街区与车流瞬间化作精致可爱的微缩沙盘模型玩具世界。",
+          "composedOf": [
+            "dof-extremely-shallow",
+            "cam-high-angle"
+          ],
+          "occupiesDimensions": [
+            "depth_of_field"
+          ]
+        },
+        {
+          "id": "camtech-panning",
+          "zh": "追随摇摄",
+          "en": "Panning shot",
+          "concept": "使用中慢速快门并让相机以与主体一致角速度水平追随转动，实现主体相对静止而背景疾驰。",
+          "visualEffect": "主体锐利清晰而背景拉出满屏凌厉横扫速度线，以静态单帧凝聚震撼的冲刺动感。",
+          "composedOf": [
+            "smblur-none",
+            "bmblur-pronounced"
+          ],
+          "occupiesDimensions": [
+            "subject_motion_blur",
+            "background_motion_blur"
+          ]
+        },
+        {
+          "id": "camtech-fpv",
+          "zh": "第一人称视角",
+          "en": "First-person view",
+          "concept": "将镜头直接置换为角色双眼机位，常在画幅底缘带入自身双手、持握物件或头盔边框锚点。",
+          "visualEffect": "彻底消除旁观距离，把观者直接拉入角色身体之中，获得身临其境的极致沉浸与紧张感。",
+          "granularity": "high_level"
+        },
+        {
+          "id": "camtech-ots",
+          "zh": "过肩镜头",
+          "en": "Over-the-shoulder shot",
+          "concept": "机位架设于前景人物肩颈斜后方，以虚化肩背与后脑作前景框，清晰对焦对面交谈对象。",
+          "visualEffect": "在对话双方间建立清晰空间轴线与视线关联，兼具窥视临场感与情绪交锋立体景深。",
+          "granularity": "high_level"
+        },
+        {
+          "id": "camtech-dutch-angle",
+          "zh": "荷兰角倾斜构图",
+          "en": "Dutch angle",
+          "concept": "源自德国表现主义电影的斜轴机位技法，刻意将相机显著横滚使地平线与垂线整体倾斜。",
+          "visualEffect": "直接触发心理层面的不安、诡谲、紧张失控或疯狂情绪，为悬疑对峙与动作高潮增色。",
+          "composedOf": [
+            "roll-pronounced"
+          ],
+          "occupiesDimensions": [
+            "camera_roll"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "post_fx",
+      "name": {
+        "zh": "后期视觉效果",
+        "en": "Post-Processing Effects"
+      },
+      "layer": "composition_presentation",
+      "categoryId": "l5-post-fx",
+      "type": "M",
+      "description": "成片阶段叠加的视觉后期特效（光学色差/暗角/光晕/颗粒/色阶分离由第四层单一实体跨类复用）",
+      "entries": [
+        {
+          "id": "pfx-bloom",
+          "zh": "辉光",
+          "en": "Bloom",
+          "concept": "提取超出亮度阈值的高光像素并向外柔化溢出叠加，模拟强光在镜头与人眼中产生的散射。",
+          "visualEffect": "令光源、霓虹与金属反光泛起温润迷离的发光光晕，赋予画面梦幻仙气或赛博霓虹氛围。",
+          "tier": "quick"
+        },
+        {
+          "id": "pfx-lens-flare",
+          "zh": "镜头光斑",
+          "en": "Lens flare",
+          "concept": "强光直射或斜射镜头多层镜片引发的非成像杂散反射，在画面浮现多边形光斑与星芒拉丝。",
+          "visualEffect": "瞬间强化刺眼烈日、舞台聚光或科幻飞船的真实光学感，注入浪漫耀眼或宏大电影气息。",
+          "tier": "quick"
+        },
+        {
+          "id": "pfx-diffusion",
+          "zh": "柔光扩散",
+          "en": "Diffusion",
+          "concept": "模拟黑柔滤镜或轻纱柔焦效应，将高光向暗部柔和渗散并轻微柔化锐度，同时保留轮廓。",
+          "visualEffect": "抚平数码影像的干涩锐利感，使肌肤细腻、阴影泛温润雾气，洋溢复古胶片诗意氛围。"
+        },
+        {
+          "id": "pfx-duotone",
+          "zh": "双色调",
+          "en": "Duotone",
+          "concept": "舍弃自然全彩信息，将整幅画面的明暗灰阶精准映射到高光与暗部两种主色构成的梯度。",
+          "visualEffect": "呈现出极具现代平面设计与潮流海报风格的强烈色彩辨识度，氛围提纯且冲击力十足。"
+        },
+        {
+          "id": "pfx-double-exposure",
+          "zh": "双重曝光",
+          "en": "Double exposure",
+          "concept": "模拟胶片未过片两次曝光的叠印机制，将人物剪影与风光或第二层影像按明暗混合融于一帧。",
+          "visualEffect": "让外在形态与内在意象虚实交织、诗意共生，创造超现实心理隐喻与艺术海报层次。"
+        },
+        {
+          "id": "pfx-afterimage",
+          "zh": "残影",
+          "en": "Afterimage",
+          "concept": "沿主体高速移动轨迹逐帧保留数个递减透明度的叠影轮廓，具象化视觉暂留与高速位移。",
+          "visualEffect": "直观爆发超越常速的瞬移疾影、连击残像或恍惚晕眩感，在动作与超能力题材极具张力。"
+        },
+        {
+          "id": "pfx-glitch",
+          "zh": "故障效果",
+          "en": "Glitch effects",
+          "concept": "刻意引入数字信号传输错位、RGB通道分离、扫描线撕裂与像素块崩坏等电子故障特征。",
+          "visualEffect": "瞬间制造虚拟崩塌、系统入侵、记忆篡改或赛博朋克的前卫冲击力与躁动科技疏离感。"
+        }
+      ]
+    },
+    {
+      "id": "post_fx_intensity",
+      "name": {
+        "zh": "后期效果强度",
+        "en": "Post-FX Intensity"
+      },
+      "layer": "composition_presentation",
+      "categoryId": "l5-post-fx",
+      "type": "O",
+      "description": "画面后期特效的整体显眼程度",
+      "entries": [
+        {
+          "id": "pfxint-subtle",
+          "zh": "轻微后期",
+          "en": "Subtle post-processing",
+          "concept": "将特效混合透明度与覆盖半径压低至微不可察的克制水平，仅在极亮高光或边缘轻度润饰。",
+          "visualEffect": "悄悄润泽影像质感与光影呼吸而不喧宾夺主，保留画面自然通透的原生真实感。"
+        },
+        {
+          "id": "pfxint-moderate",
+          "zh": "中等后期",
+          "en": "Moderate post-processing",
+          "concept": "使后期光效、柔化或叠印处于清晰可辨的常规电影调色区间，与原生光影维持平衡协作。",
+          "visualEffect": "明显提升成片的氛围感染力与精致工业完成度，兼具风格辨识度且无损主体细节阅读。"
+        },
+        {
+          "id": "pfxint-strong",
+          "zh": "明显后期",
+          "en": "Strong post-processing",
+          "concept": "大幅提高特效增益、光晕扩散范围或失真幅度，令后期视觉语言主动跃升为风格主导要素。",
+          "visualEffect": "赋予影像浓烈张扬的MV质感、先锋时尚气息或戏剧化超现实视觉刺激，记忆点鲜明。"
+        },
+        {
+          "id": "pfxint-extreme",
+          "zh": "极端后期",
+          "en": "Extreme post-processing",
+          "concept": "将特效推向突破常规审美边界的过载状态，让强烈光瀑、重度畸变或故障撕裂重构原画。",
+          "visualEffect": "带来震撼实验性的感官过载与迷幻冲击，主体半隐于狂暴特效之中，极具先锋爆发力。"
+        }
+      ]
+    },
+    {
+      "id": "creative_purpose",
+      "name": {
+        "zh": "创作用途",
+        "en": "Creative Purpose"
+      },
+      "layer": "composition_presentation",
+      "categoryId": "l5-purpose-format",
+      "type": "H",
+      "secondaryTypes": [
+        "M"
+      ],
+      "applicableScopes": [
+        "global"
+      ],
+      "description": "作品的应用领域与生产定位（与艺术流派和成像媒介解耦）",
+      "entries": [
+        {
+          "id": "purp-char-concept",
+          "zh": "角色概念设计",
+          "en": "Character concept art",
+          "concept": "面向影视、动画或游戏前期研发，以清晰剪影、服装结构与材质指示将人设化为视觉蓝图。",
+          "visualEffect": "造型语言辨识度高、性格气质一目了然，兼具艺术感染力与供下游三维建模参考价值。",
+          "hierarchyGroup": {
+            "zh": "娱乐概念设计",
+            "en": "Concept Design"
+          },
+          "tier": "quick"
+        },
+        {
+          "id": "purp-env-concept",
+          "zh": "环境概念设计",
+          "en": "Environment concept art",
+          "concept": "为虚构世界搭建宏观地理、建筑风貌、生态植被与光影气氛，服务前期场景定调与关卡规划。",
+          "visualEffect": "空间尺度宏阔、氛围沉浸感极强，一图即可确立世界观基调、光色情绪与地标层次。",
+          "hierarchyGroup": {
+            "zh": "娱乐概念设计",
+            "en": "Concept Design"
+          },
+          "tier": "quick"
+        },
+        {
+          "id": "purp-prop-concept",
+          "zh": "道具概念设计",
+          "en": "Prop concept art",
+          "concept": "聚焦武器、器皿、机关等单个物件的外观造型、功能逻辑与材质做旧细节，用于资产生产指导。",
+          "visualEffect": "器物结构合理严谨、材质触感逼真可信，小物件中亦能折射所属文明的工艺与背景故事。",
+          "hierarchyGroup": {
+            "zh": "娱乐概念设计",
+            "en": "Concept Design"
+          }
+        },
+        {
+          "id": "purp-vehicle-concept",
+          "zh": "载具概念设计",
+          "en": "Vehicle concept art",
+          "concept": "融合工业设计美学与空气动力、机械传动逻辑，探索战机、机甲、船舰或未来座驾造型方案。",
+          "visualEffect": "体块扎实凌厉、机械咬合精密可信，兼顾流线速度感、工业体量感与硬核科技实用美感。",
+          "hierarchyGroup": {
+            "zh": "娱乐概念设计",
+            "en": "Concept Design"
+          }
+        },
+        {
+          "id": "purp-visdev",
+          "zh": "动画视觉开发",
+          "en": "Visual development",
+          "concept": "在动画前期统筹确立色彩脚本、造型语言、光影情绪与材质风格，串联角色与环境统一基调。",
+          "visualEffect": "画面洋溢温暖叙事感与高度统一的风格化魅力，为整部动画片定下动人的情感美学灵魂。",
+          "hierarchyGroup": {
+            "zh": "娱乐概念设计",
+            "en": "Concept Design"
+          }
+        },
+        {
+          "id": "purp-game-asset",
+          "zh": "游戏美术资产",
+          "en": "Game art asset",
+          "concept": "面向实时渲染引擎与玩法交互需求，产出遵循视角、轮廓读性、贴图规范与复用的美术成品。",
+          "visualEffect": "剪影清晰利落、色彩明度分级明确，确保在复杂场景与动态游玩视角下仍具极高辨识度。",
+          "hierarchyGroup": {
+            "zh": "娱乐概念设计",
+            "en": "Concept Design"
+          }
+        },
+        {
+          "id": "purp-editorial",
+          "zh": "编辑插画",
+          "en": "Editorial illustration",
+          "concept": "为报刊、杂志与深度评论创作的观念视觉配图，以凝练隐喻、巧思符号与立场提炼文本主旨。",
+          "visualEffect": "构图机智锐利、寓意发人深省，无需冗长文字即可一眼抓住社会议题或文章核心张力。",
+          "hierarchyGroup": {
+            "zh": "出版与科普",
+            "en": "Editorial & Science"
+          }
+        },
+        {
+          "id": "purp-picture-book",
+          "zh": "绘本插画",
+          "en": "Picture book illustration",
+          "concept": "面向童书与图文读物，注重跨页版式节奏、温馨角色亲和力、文字留白区及童趣手绘质感。",
+          "visualEffect": "笔触温润亲切、叙事细节耐读可爱，在连续翻页间自然流淌出富有想象力的童话剧场感。",
+          "hierarchyGroup": {
+            "zh": "出版与科普",
+            "en": "Editorial & Science"
+          }
+        },
+        {
+          "id": "purp-scientific",
+          "zh": "科学插图",
+          "en": "Scientific illustration",
+          "concept": "以严谨实证解剖、自然博物观察或科学原理为基础，准确刻画生物形态、天文或微观机理。",
+          "visualEffect": "信息精准清晰、去芜存菁，既具客观学术公信力又保留细腻典雅的博物学图鉴视觉美感。",
+          "hierarchyGroup": {
+            "zh": "出版与科普",
+            "en": "Editorial & Science"
+          }
+        },
+        {
+          "id": "purp-technical",
+          "zh": "技术图解",
+          "en": "Technical illustration",
+          "concept": "借助清晰线条、规范投影、编号指引与分层剖示，直观传达复杂机械装配、流程或系统原理。",
+          "visualEffect": "结构逻辑纤毫毕现、零歧义易理解，散发冷静精确的现代工程信息可视化与说明书美感。",
+          "hierarchyGroup": {
+            "zh": "出版与科普",
+            "en": "Editorial & Science"
+          }
+        },
+        {
+          "id": "purp-fashion-design",
+          "zh": "时装设计",
+          "en": "Fashion design illustration",
+          "concept": "以略微修长优雅的人体比例展现成衣廓形、剪裁线条、面料垂坠律动与搭配气场，服务研发。",
+          "visualEffect": "笔触洒脱灵动、轮廓时髦鲜明，精准传达衣料轻盈挺括质感与高定秀场般的先锋风范。",
+          "hierarchyGroup": {
+            "zh": "商业与建筑",
+            "en": "Commercial & Arch"
+          }
+        },
+        {
+          "id": "purp-product-vis",
+          "zh": "产品展示",
+          "en": "Product visualization",
+          "concept": "模拟专业棚拍布光与精细工业材质渲染，无死角呈现消费电子、香氛包装或家具的工艺曲面。",
+          "visualEffect": "表面高光丝滑克制、材质考究，散发令人心动的商业高级感与触手可及的品质信赖感。",
+          "hierarchyGroup": {
+            "zh": "商业与建筑",
+            "en": "Commercial & Arch"
+          },
+          "tier": "quick"
+        },
+        {
+          "id": "purp-arch-vis",
+          "zh": "建筑效果展示",
+          "en": "Architectural visualization",
+          "concept": "将未落成建筑图纸转化为逼真空间影像，重点呈现建筑体量、幕墙材质、景观与日光时刻。",
+          "visualEffect": "空间透视端庄大气、光影通透宜人，令观者直观预见未来建筑融入城市与自然的落成气象。",
+          "hierarchyGroup": {
+            "zh": "商业与建筑",
+            "en": "Commercial & Arch"
+          }
+        },
+        {
+          "id": "purp-advertising",
+          "zh": "广告插画",
+          "en": "Advertising illustration",
+          "concept": "围绕品牌主张与营销目标打造强视觉记忆点，注重产品聚焦、情绪诱惑力与版面文案留白。",
+          "visualEffect": "配色吸睛明快、信息焦点直击痛点，能在数秒一瞥间瞬间唤醒消费向往与深刻品牌联想。",
+          "hierarchyGroup": {
+            "zh": "商业与建筑",
+            "en": "Commercial & Arch"
+          }
+        }
+      ]
+    },
+    {
+      "id": "presentation_format",
+      "name": {
+        "zh": "呈现形式",
+        "en": "Presentation Format"
+      },
+      "layer": "composition_presentation",
+      "categoryId": "l5-purpose-format",
+      "type": "H",
+      "secondaryTypes": [
+        "M"
+      ],
+      "applicableScopes": [
+        "global"
+      ],
+      "description": "画面载体版式与视觉陈列形式",
+      "entries": [
+        {
+          "id": "fmt-standing-char",
+          "zh": "角色立绘",
+          "en": "Standing character illustration",
+          "concept": "常用于视觉小说与游戏界面的角色全身或大半身直立展示，背景简洁或透明以便叠加场景。",
+          "visualEffect": "人物姿态舒展耀眼、服饰细节完整呈现，轮廓干净独立，像精致人物橱窗般凸显魅力。",
+          "hierarchyGroup": {
+            "zh": "角色展示",
+            "en": "Character"
+          },
+          "tier": "quick"
+        },
+        {
+          "id": "fmt-portrait",
+          "zh": "人物肖像",
+          "en": "Portrait",
+          "concept": "以人物面部、神态与肩胸姿态为核心的经典画幅形式，通过布光与微表情深入刻画个体气质。",
+          "visualEffect": "凝练而极具情感温度，将观者注意力引向人物内心世界、眼神故事与历久弥新的肖像格调。",
+          "hierarchyGroup": {
+            "zh": "角色展示",
+            "en": "Character"
+          },
+          "tier": "quick"
+        },
+        {
+          "id": "fmt-char-sheet",
+          "zh": "角色设定图",
+          "en": "Character design sheet",
+          "concept": "在同一版面内统筹编排主立绘、多角度视图、局部配件放大与色卡标注的综合角色生产档案。",
+          "visualEffect": "版面信息密度高且条理清晰，一眼即可掌握角色全身造型、比例规范与细节拆解全貌。",
+          "hierarchyGroup": {
+            "zh": "设定与视图",
+            "en": "Design Sheets"
+          },
+          "tier": "quick"
+        },
+        {
+          "id": "fmt-expr-sheet",
+          "zh": "表情设定图",
+          "en": "Expression sheet",
+          "concept": "围绕同一角色头部绘制喜怒哀乐、惊恐羞赧等多组微表情矩阵，用以规范动画表演与性格。",
+          "visualEffect": "生动直观地展现角色鲜活灵气，确保跨镜头演出中五官变形与性格神韵高度统一连贯。",
+          "hierarchyGroup": {
+            "zh": "设定与视图",
+            "en": "Design Sheets"
+          }
+        },
+        {
+          "id": "fmt-pose-sheet",
+          "zh": "动作设定图",
+          "en": "Pose sheet",
+          "concept": "汇集同一角色的奔跑、战斗、施法或待机等多组关键动态剪影，探索其体态语言与重心规律。",
+          "visualEffect": "满纸跃动着灵巧张力与节奏韵律，鲜明揭示角色的运动习惯、力量感与独特肢体性格。",
+          "hierarchyGroup": {
+            "zh": "设定与视图",
+            "en": "Design Sheets"
+          }
+        },
+        {
+          "id": "fmt-costume-sheet",
+          "zh": "服装设定图",
+          "en": "Costume design sheet",
+          "concept": "专项拆解角色的服饰穿搭体系，常并置内外多层穿脱状态、纹样展开图与扣件饰品细节标注。",
+          "visualEffect": "清晰展现服装层叠逻辑、材质拼搭与剪裁巧思，为服装制作、三维绑定提供精准视觉指引。",
+          "hierarchyGroup": {
+            "zh": "设定与视图",
+            "en": "Design Sheets"
+          }
+        },
+        {
+          "id": "fmt-turnaround",
+          "zh": "角色三视图",
+          "en": "Character turnaround sheet",
+          "concept": "以统一身高辅助线横向对齐排列角色正面、纯侧面与背面（常含四分之三面）的平展标准站姿。",
+          "visualEffect": "彻底消除透视遮挡盲区，令角色各方位轮廓、对称关系与比例高度一目了然，便于建模。",
+          "hierarchyGroup": {
+            "zh": "设定与视图",
+            "en": "Design Sheets"
+          }
+        },
+        {
+          "id": "fmt-ortho-views",
+          "zh": "正交多视图",
+          "en": "Orthographic views",
+          "concept": "基于正交投影规范并排呈现物体的正视、侧视与俯视等无透视变形工程视图，尺寸严格对齐。",
+          "visualEffect": "画面精准冷静、毫无透视误差，便于直接量取几何比例与装配位置，兼具硬核蓝图秩序美。",
+          "hierarchyGroup": {
+            "zh": "设定与视图",
+            "en": "Design Sheets"
+          },
+          "relations": {
+            "related": [
+              "proj-orthographic"
+            ]
+          }
+        },
+        {
+          "id": "fmt-concept-sketch",
+          "zh": "概念草图",
+          "en": "Concept sketch",
+          "concept": "创作探索初期保留奔放线条、结构辅助线、快速块面铺色与手写批注的未抛光创意推演手稿。",
+          "visualEffect": "散发鲜活蓬勃的灵感火花与原始笔触生命力，展现设计师捕捉构想一瞬的敏锐直觉痕迹。",
+          "hierarchyGroup": {
+            "zh": "设定与视图",
+            "en": "Design Sheets"
+          }
+        },
+        {
+          "id": "fmt-film-still",
+          "zh": "电影剧照",
+          "en": "Film still",
+          "concept": "模拟院线胶片或数字电影成片的宽银幕单帧画面，融合电影级场面调度、戏剧布光与调色。",
+          "visualEffect": "自带未完待续的宏大故事感与银幕沉浸气场，令单张静图宛如史诗大片截下的高潮瞬间。",
+          "hierarchyGroup": {
+            "zh": "影视与出版",
+            "en": "Film & Print"
+          },
+          "tier": "quick"
+        },
+        {
+          "id": "fmt-storyboard",
+          "zh": "分镜图",
+          "en": "Storyboard",
+          "concept": "按时间序列排布多格连续画框，以简练构图、景别切换与运动箭头预演镜头语言和剧情节奏。",
+          "visualEffect": "将静态画面赋予时间流动感与剪辑张力，清晰呈现运镜轨迹与关键戏剧动作的起承转合。",
+          "hierarchyGroup": {
+            "zh": "影视与出版",
+            "en": "Film & Print"
+          }
+        },
+        {
+          "id": "fmt-art-poster",
+          "zh": "艺术海报",
+          "en": "Art poster",
+          "concept": "面向展览、电影或演出宣传的竖向主视觉版式，讲究中心符号提炼、强对比构图与文案留白。",
+          "visualEffect": "远距一眼抓人眼球、近看细节耐人寻味，凝聚强烈主题象征力与极具收藏价值的装饰美感。",
+          "hierarchyGroup": {
+            "zh": "影视与出版",
+            "en": "Film & Print"
+          },
+          "tier": "quick"
+        },
+        {
+          "id": "fmt-magazine-cover",
+          "zh": "杂志封面",
+          "en": "Magazine cover",
+          "concept": "专为期刊首屏设计的竖向肖像或专题版式，顶部预留刊头压叠区，四周留出导语栏呼吸位。",
+          "visualEffect": "主体气场耀眼且与观者直视互动，散发出精致摩登的出版潮流感、权威质感与高吸引力。",
+          "hierarchyGroup": {
+            "zh": "影视与出版",
+            "en": "Film & Print"
+          }
+        },
+        {
+          "id": "fmt-game-key-art",
+          "zh": "游戏宣传图",
+          "en": "Game key art",
+          "concept": "代表游戏核心卖点的旗舰级主视觉插画，将主角、标志反派、世界地标与光效高密度融汇一图。",
+          "visualEffect": "气势恢宏、史诗张力拉满，以极高完成度与冲击构图瞬间点燃玩家对游戏世界的探索渴望。",
+          "hierarchyGroup": {
+            "zh": "游戏与研究",
+            "en": "Game & Study"
+          }
+        },
+        {
+          "id": "fmt-game-sprite",
+          "zh": "游戏精灵图",
+          "en": "Game sprite",
+          "concept": "适用于 2D 游戏实机运行的独立透明底角色或物件单帧图像，强调清晰轮廓与小尺寸高可读性。",
+          "visualEffect": "造型凝练可爱、轮廓分明不糊边，即便缩小置于复杂地图中依然鲜活醒目且带复古街机韵味。",
+          "hierarchyGroup": {
+            "zh": "游戏与研究",
+            "en": "Game & Study"
+          }
+        },
+        {
+          "id": "fmt-sprite-sheet",
+          "zh": "精灵图集",
+          "en": "Sprite sheet",
+          "concept": "将 2D 角色行走、跳跃、攻击等连续动画序列帧按等宽网格整齐排布于同一纹理图的资产表。",
+          "visualEffect": "呈现出电影胶片定格分解般的机械韵律感，一图即可完整审阅动画动作的起承转合与流畅度。",
+          "hierarchyGroup": {
+            "zh": "游戏与研究",
+            "en": "Game & Study"
+          }
+        },
+        {
+          "id": "fmt-material-study",
+          "zh": "材质研究图",
+          "en": "Material study",
+          "concept": "以标准几何球体、立方体或切片为载体，专项剖析金属、玉石、布料等材质的反光与散射规律。",
+          "visualEffect": "纯粹聚焦物理光学与表面肌理的细腻表现，呈现实验室标本般严谨迷人的质感光泽控制力。",
+          "hierarchyGroup": {
+            "zh": "游戏与研究",
+            "en": "Game & Study"
+          }
+        },
+        {
+          "id": "fmt-product-catalog",
+          "zh": "产品图录",
+          "en": "Product catalog image",
+          "concept": "面向电商画册与商业选品目录的标准化展示版式，常配纯净无干扰背景、均匀柔光与规整陈列。",
+          "visualEffect": "画面明净利落、色彩还原真实准确，最大限度消除环境干扰，让产品外观细节一目了然。",
+          "hierarchyGroup": {
+            "zh": "技术展示",
+            "en": "Technical"
+          }
+        },
+        {
+          "id": "fmt-exploded-view",
+          "zh": "爆炸图",
+          "en": "Exploded view diagram",
+          "concept": "将复杂机械或产品的所有零部件沿真实装配轴线依序向外等距悬浮拉开，保留彼此组装对应。",
+          "visualEffect": "如施展时间静止魔术般将内部精密零件凌空展开，震撼展示工业造物的层级结构与机械美学。",
+          "hierarchyGroup": {
+            "zh": "技术展示",
+            "en": "Technical"
+          }
+        },
+        {
+          "id": "fmt-cutaway",
+          "zh": "剖面图",
+          "en": "Cutaway diagram",
+          "concept": "保持建筑、舰船或机械主体外观基本完整，仅在关键一侧整齐切开外壳墙体暴露内部舱室构造。",
+          "visualEffect": "兼得宏观外形辨识与微观内部透视乐趣，像打开精巧玩偶屋般令复杂空间与运作机理一览无余。",
+          "hierarchyGroup": {
+            "zh": "技术展示",
+            "en": "Technical"
+          }
+        }
+      ]
+    },
+    {
+      "id": "aspect_ratio",
+      "name": {
+        "zh": "画幅比例",
+        "en": "Aspect Ratio"
+      },
+      "layer": "composition_presentation",
+      "categoryId": "l5-purpose-format",
+      "type": "S",
+      "secondaryTypes": [
+        "N"
+      ],
+      "applicableScopes": [
+        "global"
+      ],
+      "description": "画面宽高比与横竖方向规范",
+      "entries": [
+        {
+          "id": "ar-1-1",
+          "zh": "1:1 方幅",
+          "en": "1:1 square aspect ratio",
+          "promptZh": "1:1方幅构图",
+          "promptEn": "1:1 aspect ratio",
+          "concept": "宽高完全相等的正方形画幅，源自中画幅双反胶片与现代社交平台，消除横纵方向偏向性。",
+          "visualEffect": "天然向中心收敛聚焦，呈现沉稳、克制、精致平衡的经典韵味，极适合对称构图与静物肖像。",
+          "tier": "quick"
+        },
+        {
+          "id": "ar-2-3",
+          "zh": "2:3 经典竖幅",
+          "en": "2:3 portrait aspect ratio",
+          "promptZh": "2:3竖幅构图",
+          "promptEn": "2:3 aspect ratio",
+          "concept": "承袭 35mm 全画幅相机竖拍的黄金比例，纵向舒展而宽度适中，完美契合站立身姿与杂志版式。",
+          "visualEffect": "修长挺拔却不显局促，既能优雅容纳人物全身与高耸建筑，又保持舒适从容的四周环境空间。",
+          "tier": "quick"
+        },
+        {
+          "id": "ar-3-2",
+          "zh": "3:2 经典横幅",
+          "en": "3:2 landscape aspect ratio",
+          "promptZh": "3:2横幅构图",
+          "promptEn": "3:2 aspect ratio",
+          "concept": "135 胶片与现代全画幅单反的原生横向比例，长宽关系和谐自然，兼顾横向延展与垂直余量。",
+          "visualEffect": "视野从容舒展、亲和耐看，在人文纪实、自然风光与环境人像中展现最经典均衡的叙事比例。",
+          "tier": "quick"
+        },
+        {
+          "id": "ar-3-4",
+          "zh": "3:4 竖幅",
+          "en": "3:4 portrait aspect ratio",
+          "promptZh": "3:4竖幅构图",
+          "promptEn": "3:4 aspect ratio",
+          "concept": "源自中画幅 645 胶片与传统画框的经典竖构图比例，相较 2:3 更显宽厚稳重，横向缓冲充裕。",
+          "visualEffect": "半身肖像与立绘显得饱满端庄，既有纵向气势又不切掉肩部与周围环境，复古画意浓厚。"
+        },
+        {
+          "id": "ar-4-3",
+          "zh": "4:3 横幅",
+          "en": "4:3 landscape aspect ratio",
+          "promptZh": "4:3横幅构图",
+          "promptEn": "4:3 aspect ratio",
+          "concept": "经典复古电影学院比与中画幅横向比例，纵向空间较宽屏更充裕，视觉中心更紧凑集中。",
+          "visualEffect": "散发醇厚怀旧的文艺胶片气息，强化主体存在感与上下空间纵深，适合细腻的人物内心戏。"
+        },
+        {
+          "id": "ar-4-5",
+          "zh": "4:5 肖像竖幅",
+          "en": "4:5 portrait aspect ratio",
+          "promptZh": "4:5竖幅构图",
+          "promptEn": "4:5 aspect ratio",
+          "concept": "源自大画幅 8x10 印相与当代社交媒体竖图规格，略高于方幅以最大化移动端竖屏占位效率。",
+          "visualEffect": "在饱满宽阔与微纵挺拔间取得精妙平衡，令肖像极具端庄亲和的画廊质感与屏显冲击力。"
+        },
+        {
+          "id": "ar-5-4",
+          "zh": "5:4 大画幅横幅",
+          "en": "5:4 landscape aspect ratio",
+          "promptZh": "5:4横幅构图",
+          "promptEn": "5:4 aspect ratio",
+          "concept": "对应 4x5 与 8x10 大画幅相机的经典横向规格，比 3:2 更接近方形，上下天地视野格外厚实。",
+          "visualEffect": "构图凝练沉稳、庄严厚重，毫无宽屏的松散飘忽感，极具美术馆大画幅摄影的雕塑仪式感。"
+        },
+        {
+          "id": "ar-9-16",
+          "zh": "9:16 竖屏",
+          "en": "9:16 vertical aspect ratio",
+          "promptZh": "9:16竖屏画幅",
+          "promptEn": "9:16 aspect ratio",
+          "concept": "适配智能手机全屏观看的修长竖向画幅，大幅收窄左右边缘并将视觉动线集中于上下纵轴。",
+          "visualEffect": "营造强烈的贴身直面感与高耸仰望张力，极适合表现摩天建筑、全身时装与沉浸式竖屏视觉。",
+          "tier": "quick"
+        },
+        {
+          "id": "ar-16-9",
+          "zh": "16:9 宽银幕",
+          "en": "16:9 widescreen aspect ratio",
+          "promptZh": "16:9宽银幕画幅",
+          "concept": "当代高清电视、显示器与数字影视主流标准宽屏比例，视野宽广且契合双眼自然水平余光。",
+          "visualEffect": "天然自带现代电影与游戏CG叙事临场感，利于左右调度多人物关系并铺陈开阔横向景观。",
+          "tier": "quick"
+        },
+        {
+          "id": "ar-21-9",
+          "zh": "21:9 超宽银幕",
+          "en": "21:9 ultrawide aspect ratio",
+          "promptZh": "21:9超宽银幕画幅",
+          "concept": "对应 2.39:1 变形宽银幕（Cinemascope）院线电影规格，极致拉宽水平视野并压低上下边界。",
+          "visualEffect": "瞬间拉满史诗大片气场与冷峻孤独感，极度强化横贯天际的苍茫地貌、对峙与银幕沉浸力。"
+        }
+      ]
+    }
+  ]
+}

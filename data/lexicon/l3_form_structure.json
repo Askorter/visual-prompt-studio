@@ -1,0 +1,1503 @@
+{
+  "$schema": "./lexicon-module.schema.json",
+  "module": "l3_form_structure",
+  "version": "2.0.0",
+  "dimensions": [
+    {
+      "id": "representation_level",
+      "name": {
+        "zh": "造型再现程度",
+        "en": "Representation Level"
+      },
+      "layer": "form_structure",
+      "categoryId": "l3-representation-level",
+      "type": "O",
+      "applicableScopes": [
+        "global",
+        "subject",
+        "character",
+        "props",
+        "environment"
+      ],
+      "defaultScope": "subject",
+      "tier": "quick",
+      "description": "自然主义造型不等于照片级成像；写实造型与非写实渲染可合法共存。",
+      "entries": [
+        {
+          "id": "rep-naturalistic",
+          "zh": "自然主义造型",
+          "en": "Naturalistic representation",
+          "ambiguityNote": "自然主义造型仅指解剖与几何比例忠于现实，不等同于照片级成像（可与水彩、木刻或赛璐璐共存）。",
+          "concept": "遵循真实世界的解剖结构、透视规律与物理比例来塑造形体，不依赖特定写实渲染媒介。",
+          "visualEffect": "形体可信度与空间体量感极高，无论搭配水彩或赛璐璐都能稳固真实骨架。"
+        },
+        {
+          "id": "rep-slightly-stylized",
+          "zh": "轻度风格化造型",
+          "en": "Slightly stylized representation",
+          "concept": "以真实解剖与结构比例为基底，仅对局部轮廓、五官或体块转折作克制的美化与提炼。",
+          "visualEffect": "保留真实世界说服力的同时消除琐碎杂感，使主体更耐看且具辨识度。"
+        },
+        {
+          "id": "rep-stylized",
+          "zh": "风格化具象造型",
+          "en": "Stylized representation",
+          "concept": "在可识别具象对象的前提下，主动重组比例、曲直对比与体块韵律以服务统一审美语言。",
+          "visualEffect": "轮廓符号性强且表现张力鲜明，观者能迅速捕捉设计师的主观造型取向。"
+        },
+        {
+          "id": "rep-highly-simplified",
+          "zh": "高度概括造型",
+          "en": "Highly simplified representation",
+          "concept": "剥离次要解剖转折与表面起伏，将对象浓缩为少数高辨识度的基本形状与主轮廓。",
+          "visualEffect": "远距剪影极易识别，画面干净明快，视觉重心瞬间锁定于核心形体特征。"
+        },
+        {
+          "id": "rep-semi-abstract",
+          "zh": "半抽象造型",
+          "en": "Semi-abstraction",
+          "concept": "打破自然比例与完整物象边界，仅保留对象的关键形态线索并以构成法则重新拼合。",
+          "visualEffect": "在可辨识与陌生化之间制造张力，引导视线从物象本身转向点线面节奏。"
+        },
+        {
+          "id": "rep-non-objective",
+          "zh": "非具象造型",
+          "en": "Non-objective representation",
+          "concept": "完全脱离现实物象指涉，纯粹通过几何体、有机块面、方向与疏密关系构建独立形态。",
+          "visualEffect": "消除叙事识别惯性，直接以体块重量、张力与秩序激发纯粹的形式感知。"
+        }
+      ]
+    },
+    {
+      "id": "exaggeration_level",
+      "name": {
+        "zh": "造型夸张程度",
+        "en": "Exaggeration Level"
+      },
+      "layer": "form_structure",
+      "categoryId": "l3-representation-level",
+      "type": "O",
+      "applicableScopes": [
+        "global",
+        "subject",
+        "character",
+        "face",
+        "body"
+      ],
+      "defaultScope": "subject",
+      "entries": [
+        {
+          "id": "exag-none",
+          "zh": "无明显夸张",
+          "en": "No deliberate exaggeration",
+          "concept": "严格约束各部位尺度和形态起伏在自然常态区间内，不对特征作刻意放大或压抑。",
+          "visualEffect": "造型气质沉稳克制、比例平和耐看，避免情绪化变形分散画面注意力。"
+        },
+        {
+          "id": "exag-slight",
+          "zh": "轻度夸张",
+          "en": "Slight exaggeration",
+          "concept": "在自然比例框架内微调关键体块大小或曲线弧度，以含蓄手法点出角色或物象个性。",
+          "visualEffect": "在不破坏真实感的前提下提升剪影活力，让主体特征比实拍更具记忆点。"
+        },
+        {
+          "id": "exag-moderate",
+          "zh": "中度夸张",
+          "en": "Moderate exaggeration",
+          "concept": "有意识地拉大主次体块的尺度反差，强化头肩、肢体或道具最具表现力的结构特征。",
+          "visualEffect": "造型性格鲜明突出，动态势能与剪影辨识度显著增强，兼具稳固结构感。"
+        },
+        {
+          "id": "exag-strong",
+          "zh": "高度夸张",
+          "en": "Strong exaggeration",
+          "concept": "大幅突破常规解剖或物理比例，以强烈的大小对比与倾斜角度将核心特质推向极致。",
+          "visualEffect": "带来极具冲击力的戏剧张力与动势，角色性格或器物属性一眼即可读懂。"
+        },
+        {
+          "id": "exag-extreme",
+          "zh": "极端夸张",
+          "en": "Extreme exaggeration",
+          "concept": "以近乎漫画讽刺或超现实的倍率拉扯、挤压形体，将某项局部特征放大为主导视觉符号。",
+          "visualEffect": "制造强烈的幽默感、压迫感或荒诞张力，使轮廓呈现极高辨识度的图形化奇观。"
+        }
+      ]
+    },
+    {
+      "id": "form_simplification",
+      "name": {
+        "zh": "形体概括程度",
+        "en": "Form Simplification"
+      },
+      "layer": "form_structure",
+      "categoryId": "l3-representation-level",
+      "type": "O",
+      "applicableScopes": [
+        "global",
+        "subject",
+        "character",
+        "props",
+        "environment"
+      ],
+      "defaultScope": "subject",
+      "entries": [
+        {
+          "id": "simp-highly-articulated",
+          "zh": "高度细分形体",
+          "en": "Highly articulated forms",
+          "concept": "将大形体进一步拆分为丰富且清晰的次级块面、转折坡面与细微结构起伏。",
+          "visualEffect": "近看层次缜密、体量信息饱满，光影沿细腻转折流动而显出厚重实感。"
+        },
+        {
+          "id": "simp-moderate",
+          "zh": "适度概括形体",
+          "en": "Moderately simplified forms",
+          "concept": "保留主干大结构与关键次级转折，同时合并琐碎凹凸面以维持清晰的块面层级。",
+          "visualEffect": "在细节说服力与整体可读性间取得平衡，体块明暗分明且不易显杂乱。"
+        },
+        {
+          "id": "simp-high",
+          "zh": "高度概括形体",
+          "en": "Highly simplified forms",
+          "concept": "省略绝大多数次级起伏与局部解剖细节，用整洁连贯的大体块直接界定物象形态。",
+          "visualEffect": "大块面利落纯净，远观与缩略图下仍具极强整体感与鲜明图形韵律。"
+        },
+        {
+          "id": "simp-geometric-reduction",
+          "zh": "基本几何概括",
+          "en": "Geometric reduction",
+          "concept": "仿照塞尚或现代主义造型法则，将复杂自然形体直接归约为球、柱、锥、方等基础几何体。",
+          "visualEffect": "空间朝向与体块逻辑一目了然，画面显出雕塑般的硬朗秩序与建构美感。"
+        }
+      ]
+    },
+    {
+      "id": "form_generation_tendency",
+      "name": {
+        "zh": "形体生成倾向",
+        "en": "Form Generation Tendency"
+      },
+      "layer": "form_structure",
+      "categoryId": "l3-shape-language",
+      "type": "M",
+      "applicableScopes": [
+        "subject",
+        "character",
+        "props",
+        "environment",
+        "global"
+      ],
+      "defaultScope": "subject",
+      "tier": "quick",
+      "entries": [
+        {
+          "id": "form-geometric",
+          "zh": "几何形体",
+          "en": "Geometric forms",
+          "concept": "依据数学规则、标准曲率与精确对称轴生成的理性形体，边界清晰且角度可控。",
+          "visualEffect": "传达秩序、稳定与人工精密感，使主体轮廓干净利落、结构边界毫不拖泥带水。"
+        },
+        {
+          "id": "form-organic",
+          "zh": "有机形体",
+          "en": "Organic forms",
+          "concept": "受自然生长、侵蚀或重力流动支配的不规则形态，曲线自由舒展且少有绝对直线。",
+          "visualEffect": "赋予形体松弛自然的呼吸感与亲和力，打破机械呆板并柔化轮廓过渡。"
+        },
+        {
+          "id": "form-biomorphic",
+          "zh": "生物形态",
+          "en": "Biomorphic forms",
+          "concept": "虽非具象动植物，却借用骨骼、肌腱、细胞或外壳的张力与对称逻辑构造器物或抽象形态。",
+          "visualEffect": "令器物或建筑散发隐秘的生命脉动与肌肉张力，兼具异质美感与有机说服力。"
+        },
+        {
+          "id": "form-mechanical",
+          "zh": "机械结构形体",
+          "en": "Mechanical forms",
+          "concept": "围绕传动、承重、咬合与装配逻辑设计的工程化形体，由刚性构件与功能接口组合而成。",
+          "visualEffect": "轮廓硬朗精确、零件咬合逻辑可信，传递浓烈的工业力量感与功能主义美学。"
+        }
+      ]
+    },
+    {
+      "id": "line_plane_tendency",
+      "name": {
+        "zh": "线面倾向",
+        "en": "Line & Plane Tendency"
+      },
+      "layer": "form_structure",
+      "categoryId": "l3-shape-language",
+      "type": "M",
+      "applicableScopes": [
+        "subject",
+        "props",
+        "environment",
+        "global"
+      ],
+      "defaultScope": "subject",
+      "entries": [
+        {
+          "id": "plane-rectilinear",
+          "zh": "直线主导",
+          "en": "Rectilinear forms",
+          "concept": "以水平、垂直及斜向直线界定形体边界与平面交线，刻意抑制圆弧与柔性曲线。",
+          "visualEffect": "营造刚毅、端正与理性克制的视觉气质，强化空间轴线方向与稳定支撑感。"
+        },
+        {
+          "id": "plane-curvilinear",
+          "zh": "曲线主导",
+          "en": "Curvilinear forms",
+          "concept": "通过S形、C形等流动弧线串联形体轮廓与内部结构线，弱化生硬折角与直边。",
+          "visualEffect": "牵引视线顺滑游走，赋予画面优雅、灵动与富于律动的柔和形态韵味。"
+        },
+        {
+          "id": "plane-angular",
+          "zh": "棱角主导",
+          "en": "Angular forms",
+          "concept": "强调锐角与急促折线构成的尖锐转折，使形体边缘呈现明显的切削感与攻击性指向。",
+          "visualEffect": "制造紧绷、凌厉与不安分的动态张力，使剪影充满速度感或威慑气息。"
+        },
+        {
+          "id": "plane-continuous-curved",
+          "zh": "连续曲面",
+          "en": "Continuous curved surfaces",
+          "concept": "表面由无断层的高阶平滑曲面延展而成，曲率渐变连贯，不存在突兀的折痕或棱线。",
+          "visualEffect": "高光如水流般顺畅滑过表面，展现出流线型未来感与无缝一体的高级雕塑感。"
+        },
+        {
+          "id": "plane-faceted",
+          "zh": "切面主导",
+          "en": "Faceted surfaces",
+          "concept": "将连续体量拆解为彼此夹角明确的多边形平面，以刚性棱线清晰切分受光与背光区。",
+          "visualEffect": "明暗交界如晶体切割般干脆利落，体积朝向极易辨识并自带雕塑块面感。"
+        }
+      ]
+    },
+    {
+      "id": "geometric_primitives",
+      "name": {
+        "zh": "基础几何体",
+        "en": "Geometric Primitives"
+      },
+      "layer": "form_structure",
+      "categoryId": "l3-shape-language",
+      "type": "M",
+      "secondaryTypes": [
+        "H"
+      ],
+      "applicableScopes": [
+        "subject",
+        "props",
+        "environment",
+        "background"
+      ],
+      "defaultScope": "subject",
+      "entries": [
+        {
+          "id": "prim-circle",
+          "zh": "圆形",
+          "en": "Circle",
+          "hierarchyGroup": {
+            "zh": "二维几何",
+            "en": "2D"
+          },
+          "concept": "平面上到中心等距的封闭等曲率图形，无起点亦无棱角，是造型语言中最具向心力的符号。",
+          "visualEffect": "传递圆满、友善与温和的安全感，天然聚拢视线并缓和构图中的锐利冲突。"
+        },
+        {
+          "id": "prim-ellipse",
+          "zh": "椭圆",
+          "en": "Ellipse",
+          "hierarchyGroup": {
+            "zh": "二维几何",
+            "en": "2D"
+          },
+          "concept": "沿单一轴向拉长的闭合曲线图形，兼具圆的柔和连续性与明确的长短轴方向倾向。",
+          "visualEffect": "比正圆更具流动感与优雅延展性，能暗示透视压缩或轻盈的倾斜动势。"
+        },
+        {
+          "id": "prim-triangle",
+          "zh": "三角形",
+          "en": "Triangle",
+          "hierarchyGroup": {
+            "zh": "二维几何",
+            "en": "2D"
+          },
+          "concept": "由三条直边和三个锐利顶点围合的稳定最小多边形，具备强烈的方向指向与尖端能量。",
+          "visualEffect": "正置时稳如磐石，倒置或斜置时则迸发锋利、危险与迅疾推进的动态张力。"
+        },
+        {
+          "id": "prim-rectangle",
+          "zh": "矩形",
+          "en": "Rectangle",
+          "hierarchyGroup": {
+            "zh": "二维几何",
+            "en": "2D"
+          },
+          "concept": "由垂直与水平四边围合的直角四边形，强调清晰边界、轴向秩序与规整的面积分割。",
+          "visualEffect": "传达沉稳、可靠与严谨的建筑秩序感，为构图奠定扎实端正的视觉基准。"
+        },
+        {
+          "id": "prim-polygon",
+          "zh": "多边形",
+          "en": "Polygon",
+          "hierarchyGroup": {
+            "zh": "二维几何",
+            "en": "2D"
+          },
+          "concept": "由五条及以上直线段闭合而成的平面形态，在几何理性之外增添丰富的转角节奏。",
+          "visualEffect": "呈现晶体般的多面秩序与科技装饰感，比常规矩形更具辨识度与结构变化。"
+        },
+        {
+          "id": "prim-sphere",
+          "zh": "球体",
+          "en": "Sphere",
+          "hierarchyGroup": {
+            "zh": "三维几何",
+            "en": "3D"
+          },
+          "concept": "三维空间中各向均等的完全圆润体量，表面曲率处处一致，是表现饱满体积的原型。",
+          "visualEffect": "明暗过渡极其匀称柔和，赋予主体亲和、轻盈或丰盈饱满的立体存在感。"
+        },
+        {
+          "id": "prim-ellipsoid",
+          "zh": "椭球体",
+          "en": "Ellipsoid",
+          "hierarchyGroup": {
+            "zh": "三维几何",
+            "en": "3D"
+          },
+          "concept": "沿三轴不等比例缩放形成的流线型立体，如卵形般兼具柔和曲面与轴向拉伸势能。",
+          "visualEffect": "相比正球更富有机生命感与方向引导，常令头部、躯干或飞行器显得修长流畅。"
+        },
+        {
+          "id": "prim-cube",
+          "zh": "立方体",
+          "en": "Cube",
+          "hierarchyGroup": {
+            "zh": "三维几何",
+            "en": "3D"
+          },
+          "concept": "六个等大正方形面以直角相交的三维基准体，最直观地表达长宽高三轴空间透视。",
+          "visualEffect": "体量厚重方正、面朝向极其清晰，带来坚不可摧的稳定感与硬朗体块秩序。"
+        },
+        {
+          "id": "prim-cuboid",
+          "zh": "长方体",
+          "en": "Cuboid",
+          "hierarchyGroup": {
+            "zh": "三维几何",
+            "en": "3D"
+          },
+          "concept": "长宽高不等的直角六面体，通过各边比例变化在方正体量中引入明确的延伸方向。",
+          "visualEffect": "兼具方体的沉稳可靠与轴向节奏，灵活塑造高耸、扁平或修长的刚性结构。"
+        },
+        {
+          "id": "prim-cylinder",
+          "zh": "圆柱体",
+          "en": "Cylinder",
+          "hierarchyGroup": {
+            "zh": "三维几何",
+            "en": "3D"
+          },
+          "concept": "以圆形断面沿轴线延伸而成的柱状立体，结合了曲面的柔和转折与端面的平面截断。",
+          "visualEffect": "兼具支撑力度与圆润手感，是概括四肢、柱廊与工业管件时最直观的体量骨架。"
+        },
+        {
+          "id": "prim-cone",
+          "zh": "圆锥体",
+          "en": "Cone",
+          "hierarchyGroup": {
+            "zh": "三维几何",
+            "en": "3D"
+          },
+          "concept": "由圆形底面平滑收拢至单一顶点的三维立体，集中体现体积渐缩与尖锐指向的结合。",
+          "visualEffect": "既有底部的稳固锚定又有顶端的锐利穿透力，引导视线沿斜面迅速聚焦于尖端。"
+        },
+        {
+          "id": "prim-prism",
+          "zh": "棱柱体",
+          "en": "Prism",
+          "hierarchyGroup": {
+            "zh": "三维几何",
+            "en": "3D"
+          },
+          "concept": "多边形断面沿平行轴线拉伸而成的立体，侧面由多块平直长面通过清晰棱线围合。",
+          "visualEffect": "在竖向挺拔感中形成多道干脆利落的明暗分界，显出矿物晶体般的冷峻硬朗。"
+        },
+        {
+          "id": "prim-torus",
+          "zh": "环面",
+          "en": "Torus",
+          "hierarchyGroup": {
+            "zh": "三维几何",
+            "en": "3D"
+          },
+          "concept": "圆形断面绕外部中心轴旋转一周形成的带孔环形曲面，同时包含正负曲率过渡。",
+          "visualEffect": "以贯通中空制造内外空间穿插感，柔和循环的轮廓赋予造型奇特的韵律与通透感。"
+        }
+      ]
+    },
+    {
+      "id": "form_deformation",
+      "name": {
+        "zh": "形体变形",
+        "en": "Form Deformation"
+      },
+      "layer": "form_structure",
+      "categoryId": "l3-shape-language",
+      "type": "M",
+      "applicableScopes": [
+        "subject",
+        "props",
+        "body",
+        "outfit"
+      ],
+      "defaultScope": "subject",
+      "entries": [
+        {
+          "id": "def-elongation",
+          "zh": "拉伸变形",
+          "en": "Elongation",
+          "concept": "沿单一主轴方向拉长形体尺度而收窄横截面，打破原有长宽比以凸显纵深或高度。",
+          "visualEffect": "令主体显得修长优雅、轻盈挺拔，亦可制造诡异瘦削的非现实悬念感。"
+        },
+        {
+          "id": "def-compression",
+          "zh": "压缩变形",
+          "en": "Compression",
+          "concept": "沿主轴方向压扁形体并令横向略微外扩，模拟受重压或蓄力瞬间的体积挤缩状态。",
+          "visualEffect": "增强重心下沉的敦实感与弹性蓄势，赋予角色或器物憨厚可爱或沉重受压的张力。"
+        },
+        {
+          "id": "def-tapering",
+          "zh": "渐缩变形",
+          "en": "Tapering",
+          "concept": "令形体横截面积沿轴线方向持续由宽变窄，使体量向末端自然收拢成尖细形态。",
+          "visualEffect": "赋予轮廓利落的速度指向与轻巧收尾，消除呆板柱状感并显著提升线条优雅度。"
+        },
+        {
+          "id": "def-inflation",
+          "zh": "膨胀变形",
+          "en": "Inflation",
+          "concept": "模拟内部充气或增压使形体表面向外鼓凸扩张，各处凹陷被撑平而呈丰满张力态。",
+          "visualEffect": "轮廓圆鼓饱满、富有弹性与蓬松趣味，传递轻快俏皮或即将迸裂的饱满压迫感。"
+        },
+        {
+          "id": "def-twisting",
+          "zh": "扭曲变形",
+          "en": "Twisting",
+          "concept": "使形体不同横截面绕同一中轴线发生渐进角位移，在体表形成斜向缠绕的螺旋势能。",
+          "visualEffect": "注入强烈的旋转动感与对抗张力，让静态造型呈现如拧绞、跃动般的雕塑动态。"
+        },
+        {
+          "id": "def-bending",
+          "zh": "弯曲变形",
+          "en": "Bending",
+          "concept": "令原本平直的形体中轴发生弧形偏转，一侧受拉伸展而另一侧受压内收并生出弧度。",
+          "visualEffect": "打破僵直对称，赋予形体柔韧弹性、重力垂坠感或迎风偏斜的生动势态。"
+        },
+        {
+          "id": "def-shearing",
+          "zh": "剪切变形",
+          "en": "Shearing",
+          "concept": "使形体各平行层面沿侧向发生错位滑移，直角转为斜角而保持原平行边相互平行。",
+          "visualEffect": "强烈暗示前冲速度、惯性倾斜或失衡危机，令原本静态的方块瞬间充满动势。"
+        },
+        {
+          "id": "def-folding",
+          "zh": "折叠变形",
+          "en": "Folding",
+          "concept": "将连续片状或体块沿清晰折痕反复弯折反转，通过正反面交替构建自支撑立体空间。",
+          "visualEffect": "制造折纸般干脆锐利的明暗交替与节奏折线，以轻薄材料呈现立体雕塑层次。"
+        }
+      ]
+    },
+    {
+      "id": "volume_fullness",
+      "name": {
+        "zh": "体量饱满程度",
+        "en": "Volume Fullness"
+      },
+      "layer": "form_structure",
+      "categoryId": "l3-shape-language",
+      "type": "O",
+      "applicableScopes": [
+        "subject",
+        "body",
+        "outfit",
+        "props"
+      ],
+      "defaultScope": "subject",
+      "entries": [
+        {
+          "id": "vol-slender",
+          "zh": "纤薄体量",
+          "en": "Slender forms",
+          "concept": "形体横截面窄细、厚度轻薄，留白面积占比大，强调修长轮廓线而非厚重内部体积。",
+          "visualEffect": "呈现轻盈、脆弱或高挑敏锐的气质，剪影舒展通透且富于细腻线条美感。"
+        },
+        {
+          "id": "vol-moderate",
+          "zh": "适中体量",
+          "en": "Moderate volume",
+          "concept": "形体厚薄与宽窄保持匀称常态，既无刻意瘦削亦不显臃肿，体积分布平和均衡。",
+          "visualEffect": "重心稳健、视觉重量恰到好处，为细节刻画与姿态变化提供自然可靠的体量基底。"
+        },
+        {
+          "id": "vol-full",
+          "zh": "饱满体量",
+          "en": "Full forms",
+          "concept": "形体内部充实、曲面外扩丰盈，转折圆润厚实，呈现出充沛的重量感与空间占据力。",
+          "visualEffect": "给人扎实可靠、温暖丰饶的体积满足感，大块面在光影下显得圆厚耐看。"
+        },
+        {
+          "id": "vol-bulging",
+          "zh": "鼓胀体量",
+          "en": "Bulging forms",
+          "concept": "局部或整体体量超出常态边界强烈外凸，呈现出近乎撑满表皮的过度膨胀势态。",
+          "visualEffect": "带来强烈的重量压迫、肌肉威慑或喜剧夸张感，令外轮廓极具爆发力与存在感。"
+        }
+      ]
+    },
+    {
+      "id": "structural_composition",
+      "name": {
+        "zh": "结构构成",
+        "en": "Structural Composition"
+      },
+      "layer": "form_structure",
+      "categoryId": "l3-shape-language",
+      "type": "M",
+      "applicableScopes": [
+        "subject",
+        "props",
+        "environment",
+        "outfit"
+      ],
+      "defaultScope": "subject",
+      "entries": [
+        {
+          "id": "struct-monolithic",
+          "zh": "整体式结构",
+          "en": "Monolithic structure",
+          "concept": "由单一连续的庞大体块一体成型，缺乏明显拼接缝隙或可拆卸构件划分。",
+          "visualEffect": "展现纪念碑般的沉雄体量与不可撼动的整体感，轮廓浑厚庄重、气场极强。"
+        },
+        {
+          "id": "struct-segmented",
+          "zh": "分段式结构",
+          "en": "Segmented structure",
+          "concept": "沿主轴划分为多个依次衔接的节段，节段间以凹槽、关节或活动缝清晰隔断。",
+          "visualEffect": "赋予形体如甲壳虫或装甲般的机械节律感，暗示可弯曲活动性并丰富轮廓切分。"
+        },
+        {
+          "id": "struct-modular",
+          "zh": "模块化结构",
+          "en": "Modular structure",
+          "concept": "由若干标准化、可互换的功能单元按接口规则拼装组合而成，单元边界明确有序。",
+          "visualEffect": "展现精密系统化与可扩展的工业逻辑，重复单元间的微差构建出理性秩序美。"
+        },
+        {
+          "id": "struct-layered",
+          "zh": "层叠式结构",
+          "en": "Layered structure",
+          "concept": "通过多层片状、板状或织物体块由内向外逐级覆叠，形成错落有致的厚度与遮挡关系。",
+          "visualEffect": "极大增强纵深层次与边缘剪影丰富度，光影在层缝间投下细腻阴影而显厚重。"
+        },
+        {
+          "id": "struct-skeletal",
+          "zh": "骨架式结构",
+          "en": "Skeletal structure",
+          "concept": "剥离封闭外皮，直接暴露起承重与连接作用的细长杆件、桁架或骨骼支撑框架。",
+          "visualEffect": "轮廓通透轻巧却充满力学张力，负空间穿插令结构传力路径清晰可见。"
+        },
+        {
+          "id": "struct-shell",
+          "zh": "薄壳式结构",
+          "en": "Shell structure",
+          "concept": "以轻薄却具曲面刚度的外壳包覆内部空腔，依靠几何拱曲而非厚实填充维持形态。",
+          "visualEffect": "兼具宏大包覆体量与轻盈利落的边缘厚度，呈现蛋壳或流线机甲般的精巧感。"
+        },
+        {
+          "id": "struct-lattice",
+          "zh": "网格式结构",
+          "en": "Lattice structure",
+          "concept": "由规则交织的纵横或斜向细杆构成镂空网格阵列，以周期性空隙与节点承载结构。",
+          "visualEffect": "形成精致繁复的几何通透纹理，光影穿过孔隙产生独特节奏并大幅减轻视觉重量。"
+        },
+        {
+          "id": "struct-branching",
+          "zh": "分枝式结构",
+          "en": "Branching structure",
+          "concept": "自单一主干逐级分叉延展为次级与末梢支脉，遵循树冠、血管或闪电般的分形逻辑。",
+          "visualEffect": "轮廓向四周有机扩散且由粗渐细，极具自然生长的生命韵律与向外扩张的张力。"
+        },
+        {
+          "id": "struct-helical",
+          "zh": "螺旋式结构",
+          "en": "Helical structure",
+          "concept": "构件沿中心轴一面旋转一面轴向攀升，形成连续缠绕的螺线轨迹与立体盘旋形态。",
+          "visualEffect": "强烈牵引视线沿螺旋曲线循环上行，为静态形体注入源源不断的旋转动感。"
+        }
+      ]
+    },
+    {
+      "id": "form_symmetry",
+      "name": {
+        "zh": "形体对称关系",
+        "en": "Form Symmetry"
+      },
+      "layer": "form_structure",
+      "categoryId": "l3-shape-language",
+      "type": "S",
+      "applicableScopes": [
+        "subject",
+        "outfit",
+        "accessories",
+        "props",
+        "environment"
+      ],
+      "defaultScope": "subject",
+      "entries": [
+        {
+          "id": "sym-bilateral",
+          "zh": "双侧对称",
+          "en": "Bilateral symmetry",
+          "concept": "以中轴线为镜面令左右两侧形体呈镜像对应，是高等生物与经典建筑的核心组织法则。",
+          "visualEffect": "传达庄严、平衡、权威与稳定秩序，令观者一眼建立稳固的正面凝视重心。"
+        },
+        {
+          "id": "sym-radial",
+          "zh": "放射对称",
+          "en": "Radial symmetry",
+          "concept": "围绕单一中心点向四周呈等角周期性发散排布，各方向形态均等而无左右主次之分。",
+          "visualEffect": "具有强烈的向心凝聚力与仪式感，营造如花瓣、曼陀罗或星芒般的宏伟装饰秩序。"
+        },
+        {
+          "id": "sym-asymmetry",
+          "zh": "非对称",
+          "en": "Asymmetry",
+          "concept": "刻意打破左右镜像对应，通过大小、高低、疏密各异的体块在视觉重量上达成动态平衡。",
+          "visualEffect": "注入活跃动势、个性反差与叙事趣味，避免呆板工整并让剪影更具记忆点。"
+        }
+      ]
+    },
+    {
+      "id": "edge_transition",
+      "name": {
+        "zh": "棱边过渡",
+        "en": "Edge Transition"
+      },
+      "layer": "form_structure",
+      "categoryId": "l3-shape-language",
+      "type": "S",
+      "applicableScopes": [
+        "subject",
+        "props",
+        "accessories",
+        "environment"
+      ],
+      "defaultScope": "subject",
+      "entries": [
+        {
+          "id": "edge-sharp",
+          "zh": "锐利边缘",
+          "en": "Sharp edges",
+          "concept": "相邻表面以极小曲率半径直接相交成锋利棱线，面与面之间无过渡缓冲区。",
+          "visualEffect": "明暗瞬间切分、高光呈细锐亮线，赋予形体冷峻精准、锋芒毕露的硬核质感。"
+        },
+        {
+          "id": "edge-chamfered",
+          "zh": "平倒角边缘",
+          "en": "Chamfered edges",
+          "concept": "在两面交界处以固定角度削切出一道窄平斜面，用三段清晰折线替代单一尖锐棱角。",
+          "visualEffect": "工业精密感极强，斜倒角精准捕捉一道利落带状高光，兼顾硬朗气质与精致工艺感。"
+        },
+        {
+          "id": "edge-rounded",
+          "zh": "圆角边缘",
+          "en": "Rounded edges",
+          "concept": "以明确半径的圆弧曲面连接相邻平面，消去尖刺棱角同时保留清晰的大面转折边界。",
+          "visualEffect": "呈现温润友好且具现代工业手感的高光过渡，消除生硬攻击性而不失结构利落。"
+        },
+        {
+          "id": "edge-blended",
+          "zh": "平滑融合过渡",
+          "en": "Blended transitions",
+          "concept": "相邻体块间通过大跨度连续渐变曲面无缝衔接，彻底模糊部件与面域的明确分界线。",
+          "visualEffect": "整体浑然一体如熔融或有机生长，光影渐变丝滑连绵，营造流线或生物一体感。"
+        }
+      ]
+    },
+    {
+      "id": "silhouette_openness",
+      "name": {
+        "zh": "轮廓开放程度",
+        "en": "Silhouette Openness"
+      },
+      "layer": "form_structure",
+      "categoryId": "l3-shape-language",
+      "type": "O",
+      "applicableScopes": [
+        "subject",
+        "character",
+        "outfit",
+        "props"
+      ],
+      "defaultScope": "subject",
+      "entries": [
+        {
+          "id": "sil-open-closed",
+          "zh": "封闭轮廓",
+          "en": "Closed silhouette",
+          "concept": "主体外缘紧收为完整闭合的块状边界，肢体与附件紧贴躯干，内部几乎不透出背景负空间。",
+          "visualEffect": "体量感凝实厚重、剪影如巨石般稳固防卫，传达内敛、沉稳或严密包裹的气质。"
+        },
+        {
+          "id": "sil-open-compact",
+          "zh": "紧凑轮廓",
+          "en": "Compact silhouette",
+          "concept": "各组成部件围绕核心重心紧密排布，仅有少量小幅凹凸与局部负空间缝隙。",
+          "visualEffect": "外形干练集中、无多余累赘枝节，在复杂背景中依然能快速凝聚视觉焦点。"
+        },
+        {
+          "id": "sil-open-open",
+          "zh": "开放轮廓",
+          "en": "Open silhouette",
+          "concept": "肢体、衣袂或构件向外适度伸展分离，令背景空间清晰穿插于主体各部分之间。",
+          "visualEffect": "剪影透气舒展、姿态动作一目了然，显著提升角色互动感与画面呼吸空间。"
+        },
+        {
+          "id": "sil-open-expansive",
+          "zh": "高度展开轮廓",
+          "en": "Expansive silhouette",
+          "concept": "主体借由翼展、披风、武器或延展枝杈向四周大幅铺开，占据远超核心体量的空间范围。",
+          "visualEffect": "气势磅礴张扬、极具统治力与戏剧冲击，剪影瞬间铺满画幅并成为绝对视觉焦点。"
+        }
+      ]
+    },
+    {
+      "id": "silhouette_continuity",
+      "name": {
+        "zh": "轮廓连续性",
+        "en": "Silhouette Continuity"
+      },
+      "layer": "form_structure",
+      "categoryId": "l3-shape-language",
+      "type": "S",
+      "applicableScopes": [
+        "subject",
+        "character",
+        "outfit",
+        "props"
+      ],
+      "defaultScope": "subject",
+      "entries": [
+        {
+          "id": "sil-cont-smooth",
+          "zh": "平滑轮廓",
+          "en": "Smooth silhouette",
+          "concept": "外轮廓线沿连续流畅的大弧线或长直线推进，极少出现突兀折点、缺口或碎小凸起。",
+          "visualEffect": "一眼即可完整扫视主体大形，呈现优雅、迅捷或纯净高级的视觉整体感。"
+        },
+        {
+          "id": "sil-cont-segmented",
+          "zh": "分段轮廓",
+          "en": "Segmented silhouette",
+          "concept": "轮廓被明确的内凹转折或束口拆分为若干清晰节段，各段边界界定出独立功能部位。",
+          "visualEffect": "视觉节奏清晰明快，观者可顺着分段节点轻松读出主体的装配层次或穿戴结构。"
+        },
+        {
+          "id": "sil-cont-stepped",
+          "zh": "阶梯轮廓",
+          "en": "Stepped silhouette",
+          "concept": "外缘呈逐级错落的直角台阶级差变化，轮廓在水平与垂直方向交替推进或收窄。",
+          "visualEffect": "自带建筑纪念碑般的庄重秩序与节奏递进，凸显层级分明、稳固抬升的体量威严。"
+        },
+        {
+          "id": "sil-cont-serrated",
+          "zh": "锯齿轮廓",
+          "en": "Serrated silhouette",
+          "concept": "外边缘密集分布连续的尖刺、缺口或锐角齿状凹凸，打破轮廓线的平顺延续。",
+          "visualEffect": "散发强烈的不安、危险与野性攻击性，高频尖锐节奏令轮廓极具视觉刺痛感与辨识度。"
+        }
+      ]
+    },
+    {
+      "id": "subject_silhouette_shape",
+      "name": {
+        "zh": "主体轮廓形状",
+        "en": "Subject Silhouette Shape"
+      },
+      "layer": "form_structure",
+      "categoryId": "l3-shape-language",
+      "type": "M",
+      "applicableScopes": [
+        "subject",
+        "character",
+        "outfit",
+        "props"
+      ],
+      "defaultScope": "subject",
+      "entries": [
+        {
+          "id": "sil-shape-columnar",
+          "zh": "柱形轮廓",
+          "en": "Columnar silhouette",
+          "concept": "整体外轮廓上下宽度接近、呈垂直修长的筒状或矩形走向，横向起伏克制平稳。",
+          "visualEffect": "塑造端庄挺拔、冷静肃穆的雕塑气质，凸显纵向高度感与典雅的仪式风范。"
+        },
+        {
+          "id": "sil-shape-conical",
+          "zh": "锥形轮廓",
+          "en": "Conical silhouette",
+          "concept": "剪影呈上窄下宽的三角形或钟罩势态，体积重心稳稳落于宽阔底缘而顶端收尖。",
+          "visualEffect": "赋予主体沉稳厚重的接地感与华丽礼服般的端庄气场，视觉重心极其安稳。"
+        },
+        {
+          "id": "sil-shape-spherical",
+          "zh": "球形轮廓",
+          "en": "Spherical silhouette",
+          "concept": "整体轮廓概括为饱满圆润的团块状，各方向边界向外圆弧鼓展且重心居中。",
+          "visualEffect": "传递可爱友善、敦厚无害或充沛丰盈的视觉印象，在群像中极易因圆润外形脱颖而出。"
+        },
+        {
+          "id": "sil-shape-hourglass",
+          "zh": "沙漏形轮廓",
+          "en": "Hourglass silhouette",
+          "concept": "上下两端宽展饱满而中段腰部显著收窄，在对称弧线收缩间形成剧烈宽窄反差。",
+          "visualEffect": "勾勒极具韵律感的S形曲线魅力，视线自然汇聚于收束中段并强化优雅张力。"
+        },
+        {
+          "id": "sil-shape-inverted-tri",
+          "zh": "倒三角形轮廓",
+          "en": "Inverted triangular silhouette",
+          "concept": "上端肩部或顶部宽阔厚重，向下逐级收窄至纤细底部，形成上宽下尖的倒置锐角势态。",
+          "visualEffect": "极具英雄气概、力量威严与凌厉动势，令主体呈现蓄势待发的强势压迫感。"
+        }
+      ]
+    },
+    {
+      "id": "head_to_body_ratio",
+      "name": {
+        "zh": "头身比",
+        "en": "Head-to-Body Ratio"
+      },
+      "layer": "form_structure",
+      "categoryId": "l3-human-anatomy",
+      "type": "O",
+      "secondaryTypes": [
+        "N"
+      ],
+      "applicableScopes": [
+        "character",
+        "body",
+        "subject"
+      ],
+      "defaultScope": "character",
+      "tier": "quick",
+      "entries": [
+        {
+          "id": "htb-large-head",
+          "zh": "大头比例",
+          "en": "Large head-to-body proportion",
+          "aliases": [
+            "Q版",
+            "二头身",
+            "三头身"
+          ],
+          "concept": "显著放大头部在全身高度中的占比（常见二至四头身），大幅压缩躯干与四肢长度。",
+          "visualEffect": "强烈凸显幼态亲和力与Q版萌感，令视觉焦点高度集中于头部神态与五官表情。"
+        },
+        {
+          "id": "htb-naturalistic",
+          "zh": "自然头身比例",
+          "en": "Naturalistic head-to-body proportion",
+          "aliases": [
+            "标准比例",
+            "八头身"
+          ],
+          "concept": "遵循真实成年人体常态比例（约六点五至八头身），头、躯干与四肢尺度彼此协调。",
+          "visualEffect": "身形自然可信、日常代入感强，兼顾面部刻画空间与写实动作舒展度。"
+        },
+        {
+          "id": "htb-small-head",
+          "zh": "小头比例",
+          "en": "Small head-to-body proportion",
+          "aliases": [
+            "九头身",
+            "修长头身比"
+          ],
+          "concept": "刻意缩小头部占比并拉长全身（常见九头身及以上），遵循时装插画或理想化英雄比例。",
+          "visualEffect": "赋予角色修长高挑、优雅超凡的气场与雕塑威严，全身剪影显得格外挺拔摩登。"
+        }
+      ]
+    },
+    {
+      "id": "body_aspect_build",
+      "name": {
+        "zh": "身体纵横比例",
+        "en": "Body Aspect Build"
+      },
+      "layer": "form_structure",
+      "categoryId": "l3-human-anatomy",
+      "type": "O",
+      "applicableScopes": [
+        "character",
+        "body",
+        "subject"
+      ],
+      "defaultScope": "body",
+      "entries": [
+        {
+          "id": "build-compact",
+          "zh": "敦实纵横比",
+          "en": "Compact build",
+          "concept": "身体横向宽度相对身高占比较大，骨架粗壮厚实、躯干短实紧凑，重心偏低。",
+          "visualEffect": "传递沉稳强悍、接地气或憨厚有力的体格印象，剪影扎实稳固且抗冲击感强。"
+        },
+        {
+          "id": "build-balanced",
+          "zh": "均衡纵横比",
+          "en": "Balanced build",
+          "concept": "身高与肩宽、躯干厚度保持自然匀称的长宽关系，既不显宽厚敦实亦不显瘦长。",
+          "visualEffect": "体态协调舒展、普适性强，便于通过服装剪裁与动作姿态灵活调整角色气质。"
+        },
+        {
+          "id": "build-elongated",
+          "zh": "修长纵横比",
+          "en": "Elongated build",
+          "concept": "纵向高度远大于横向体宽，骨骼细长、颈部与四肢延展，整体呈纤细高挑的纵长构型。",
+          "visualEffect": "呈现轻盈飘逸、优雅高冷或敏捷纤弱的视觉气质，动作舒展时极具线条延展美感。"
+        }
+      ]
+    },
+    {
+      "id": "leg_to_torso_ratio",
+      "name": {
+        "zh": "腿身比例",
+        "en": "Leg-to-Torso Ratio"
+      },
+      "layer": "form_structure",
+      "categoryId": "l3-human-anatomy",
+      "type": "O",
+      "applicableScopes": [
+        "character",
+        "body",
+        "subject"
+      ],
+      "defaultScope": "body",
+      "entries": [
+        {
+          "id": "leg-ratio-short",
+          "zh": "短腿比例",
+          "en": "Short-legged proportions",
+          "concept": "躯干占全身高度比例偏大而下肢相对偏短，身体中点下移，多见于幼童、矮壮或Q版体型。",
+          "visualEffect": "强化重心低稳的憨态与亲近感，动作显得俏皮灵巧或如重装战士般下盘扎实。"
+        },
+        {
+          "id": "leg-ratio-natural",
+          "zh": "自然腿身比例",
+          "en": "Naturalistic leg-to-torso proportions",
+          "concept": "耻骨联合大致位于全身中点附近，上下身长度符合真实人体解剖统计均值。",
+          "visualEffect": "站姿与步态真实自然，重心分布平衡，不因下肢比例异常而引发违和或刻意感。"
+        },
+        {
+          "id": "leg-ratio-long",
+          "zh": "长腿比例",
+          "en": "Long-legged proportions",
+          "concept": "将腰线与骨盆位置显著抬高，令下肢长度远超躯干占比，常见于日漫、时装画与超模体型。",
+          "visualEffect": "显著拔高视觉重心并拉长全身线条，赋予角色轻盈迈步感、摩登气场与飒爽英姿。"
+        }
+      ]
+    },
+    {
+      "id": "shoulder_hip_ratio",
+      "name": {
+        "zh": "肩髋宽度比",
+        "en": "Shoulder-to-Hip Width Ratio"
+      },
+      "layer": "form_structure",
+      "categoryId": "l3-human-anatomy",
+      "type": "O",
+      "applicableScopes": [
+        "character",
+        "body",
+        "subject"
+      ],
+      "defaultScope": "body",
+      "entries": [
+        {
+          "id": "sh-narrow",
+          "zh": "肩窄于髋",
+          "en": "Shoulders narrower than hips",
+          "concept": "肩峰间距明显窄于骨盆与胯部宽度，躯干呈上窄下宽的梨形或正梯形结构分布。",
+          "visualEffect": "将体量重心柔和下沉至下盘，削弱上身侵略性，凸显温婉曲线与丰润下身轮廓。"
+        },
+        {
+          "id": "sh-equal",
+          "zh": "肩髋等宽",
+          "en": "Equal shoulder and hip width",
+          "concept": "肩宽与髋宽在水平投影上大致相当，躯干外缘呈均衡的直筒形或对称沙漏基底。",
+          "visualEffect": "上下体量平衡和谐，中性干练或典雅匀称，易于适配各类廓形服装而不失重心。"
+        },
+        {
+          "id": "sh-wide",
+          "zh": "肩宽于髋",
+          "en": "Shoulders wider than hips",
+          "concept": "锁骨与三角肌向两侧宽展，使肩宽显著大于胯宽，构成强健的倒梯形上身骨架。",
+          "visualEffect": "塑造挺拔伟岸、富有力量感与保护欲的上身剪影，自带运动健美或领袖气势。"
+        }
+      ]
+    },
+    {
+      "id": "waist_taper",
+      "name": {
+        "zh": "腰部收束程度",
+        "en": "Waist Taper"
+      },
+      "layer": "form_structure",
+      "categoryId": "l3-human-anatomy",
+      "type": "O",
+      "applicableScopes": [
+        "character",
+        "body",
+        "subject"
+      ],
+      "defaultScope": "body",
+      "entries": [
+        {
+          "id": "waist-taper-slight",
+          "zh": "弱腰部收束",
+          "en": "Slight waist taper",
+          "concept": "胸廓至骨盆间的侧腰线条近乎直顺过渡，腰围与胸臀宽度差异微小，少有内凹折角。",
+          "visualEffect": "呈现直率少年感、厚实力量感或自然松弛的日常体态，轮廓质朴利落不刻意强调曲线。"
+        },
+        {
+          "id": "waist-taper-moderate",
+          "zh": "中等腰部收束",
+          "en": "Moderate waist taper",
+          "concept": "肋弓下方至髂嵴之间形成清晰却自然的向内弧度收窄，勾勒出健康匀称的腰腹转折。",
+          "visualEffect": "清晰区分上下身视觉比例，使躯干剪影富于弹性起伏与协调舒展的人体韵律。"
+        },
+        {
+          "id": "waist-taper-pronounced",
+          "zh": "明显腰部收束",
+          "en": "Pronounced waist taper",
+          "concept": "腰部相对肩胸与胯部大幅向内紧收，形成高反差的急剧内凹曲线与鲜明细腰转折。",
+          "visualEffect": "剧烈放大胸肩与髋部的体量对比，令沙漏或倒三角剪影产生极强的风格化视觉张力。"
+        }
+      ]
+    },
+    {
+      "id": "body_fat_appearance",
+      "name": {
+        "zh": "脂肪体量表现",
+        "en": "Body-Fat Appearance"
+      },
+      "layer": "form_structure",
+      "categoryId": "l3-human-anatomy",
+      "type": "O",
+      "applicableScopes": [
+        "character",
+        "body",
+        "subject"
+      ],
+      "defaultScope": "body",
+      "entries": [
+        {
+          "id": "fat-low",
+          "zh": "低体脂外观",
+          "en": "Low body-fat appearance",
+          "concept": "皮下脂肪层极薄，表皮紧贴底层骨骼、肌腱与关节轮廓，体表转折清晰瘦削。",
+          "visualEffect": "轮廓干练锐利、骨点与筋膜起伏分明，传递敏捷精悍、清冷纤瘦或严苛自律的气质。"
+        },
+        {
+          "id": "fat-moderate",
+          "zh": "中等体脂外观",
+          "en": "Moderate body-fat appearance",
+          "concept": "皮下脂肪分布匀称适度，既柔和包覆骨骼尖角又保留清晰的肌肉大形与自然体态曲线。",
+          "visualEffect": "体表过渡温润健康、富有自然生命弹性，呈现贴近日常审美的舒适亲和体态。"
+        },
+        {
+          "id": "fat-full",
+          "zh": "丰腴体态",
+          "en": "Full-bodied appearance",
+          "concept": "皮下脂肪充盈厚实，骨骼与肌缝隐于丰满曲面之下，躯干与四肢呈现柔和饱满的圆弧叠褶。",
+          "visualEffect": "展现丰润富态、温暖松弛或古典油画般的厚重体量感，外轮廓柔和连绵且亲和力强。"
+        }
+      ]
+    },
+    {
+      "id": "musculature_level",
+      "name": {
+        "zh": "肌肉发达程度",
+        "en": "Musculature Level"
+      },
+      "layer": "form_structure",
+      "categoryId": "l3-human-anatomy",
+      "type": "O",
+      "applicableScopes": [
+        "character",
+        "body",
+        "subject"
+      ],
+      "defaultScope": "body",
+      "entries": [
+        {
+          "id": "musc-slight",
+          "zh": "纤弱肌肉量",
+          "en": "Slight musculature",
+          "concept": "骨骼肌群横截面积较小、隆起幅度平缓，四肢与躯干轮廓主要由骨架走向与柔缓曲线决定。",
+          "visualEffect": "呈现纤细轻盈、文弱秀气或少年感体格，避免力量压迫感而凸显柔和优雅线条。"
+        },
+        {
+          "id": "musc-natural",
+          "zh": "自然肌肉量",
+          "en": "Natural musculature",
+          "concept": "全身肌群发育处于健康日常水平，肩背、臂腿具备支撑动作的自然隆起而不显夸大。",
+          "visualEffect": "体格真实匀称、行动充满健康活力，兼具实用力学说服力与自然耐看的轮廓起伏。"
+        },
+        {
+          "id": "musc-developed",
+          "zh": "发达肌肉",
+          "en": "Developed musculature",
+          "concept": "胸背、肩臂与腿部核心肌群明显增厚隆起，赋予身体超越常人的宽阔维度与健硕体块。",
+          "visualEffect": "外轮廓波峰饱满有力，强烈传达充沛的体能、运动爆发力与令人信赖的强健体魄。"
+        },
+        {
+          "id": "musc-highly",
+          "zh": "高度发达肌肉",
+          "en": "Highly muscular build",
+          "concept": "各部位肌腹极度肥大外凸，接近健美或超级英雄体格标准，肌肉体块成为绝对主导形态。",
+          "visualEffect": "制造极具视觉冲击力的庞大体量与威慑压迫感，轮廓呈连绵起伏的雕塑般力量奇观。"
+        }
+      ]
+    },
+    {
+      "id": "muscle_definition",
+      "name": {
+        "zh": "肌肉可辨识程度",
+        "en": "Muscle Definition"
+      },
+      "layer": "form_structure",
+      "categoryId": "l3-human-anatomy",
+      "type": "O",
+      "applicableScopes": [
+        "character",
+        "body",
+        "subject"
+      ],
+      "defaultScope": "body",
+      "entries": [
+        {
+          "id": "musc-def-soft",
+          "zh": "柔和肌肉轮廓",
+          "en": "Soft muscle definition",
+          "concept": "肌群之间过渡平缓弥散，肌沟与肌腱起止点隐约含蓄，体表以连贯大曲面统一包裹。",
+          "visualEffect": "明暗渐变圆润柔美、少见生硬切线，在保留力量体量的同时维持温润流畅的造型美感。"
+        },
+        {
+          "id": "musc-def-moderate",
+          "zh": "适度肌肉轮廓",
+          "en": "Moderate muscle definition",
+          "concept": "主要大肌群的边界与分块清晰可辨，但次级肌束与细微血管纹路保持克制不过度外露。",
+          "visualEffect": "形体健康紧实、体块转折明快利落，在写实解剖美感与画面整洁度之间取得理想平衡。"
+        },
+        {
+          "id": "musc-def-pronounced",
+          "zh": "清晰肌肉轮廓",
+          "en": "Pronounced muscle definition",
+          "concept": "肌群沟壑深邃分明，不仅大肌块边界锐利，连同肌纤维走向、肌腱与局部筋膜亦清晰浮现。",
+          "visualEffect": "体表在侧光下形成刀刻般明暗切割，传递高度紧绷的巅峰竞技与雕塑力量感。"
+        }
+      ]
+    },
+    {
+      "id": "structural_complexity",
+      "name": {
+        "zh": "结构复杂度",
+        "en": "Structural Complexity"
+      },
+      "layer": "form_structure",
+      "categoryId": "l3-complexity-detail",
+      "type": "O",
+      "applicableScopes": [
+        "global",
+        "subject",
+        "outfit",
+        "props",
+        "environment"
+      ],
+      "defaultScope": "subject",
+      "entries": [
+        {
+          "id": "comp-simple",
+          "zh": "简单结构",
+          "en": "Simple structure",
+          "concept": "仅由少数基础体块直接组合，部件数量极少且连接关系一目了然，无复杂嵌套层级。",
+          "visualEffect": "造型直白易记、视觉负担极低，一眼即可完整读取核心体量与轮廓标志。"
+        },
+        {
+          "id": "comp-moderate",
+          "zh": "中等复杂结构",
+          "en": "Moderately complex structure",
+          "concept": "在稳固主结构之上配置适量功能分件与次级层级，兼顾构造可信度与整体明晰度。",
+          "visualEffect": "远看大形清晰不散乱，近看亦有耐人寻味的分件逻辑与恰到好处的层次变化。"
+        },
+        {
+          "id": "comp-complex",
+          "zh": "复杂结构",
+          "en": "Complex structure",
+          "concept": "由众多形态各异的子结构、支撑件与穿插层叠紧密咬合构成，空间拓扑关系丰富多变。",
+          "visualEffect": "视觉信息丰沛厚重、极具工程或奇幻设计深度，吸引观者反复探索各部位衔接细节。"
+        },
+        {
+          "id": "comp-intricate",
+          "zh": "高度复杂结构",
+          "en": "Highly intricate structure",
+          "concept": "多层级精密构件极端密集地嵌套交织，内部机械、镂空雕饰或繁复分叉结构层层相扣。",
+          "visualEffect": "带来令人惊叹的工艺奇观与极高信息密度，需借由留白或光影分级方能稳住主次。"
+        }
+      ]
+    },
+    {
+      "id": "detail_density",
+      "name": {
+        "zh": "细节密度",
+        "en": "Detail Density"
+      },
+      "layer": "form_structure",
+      "categoryId": "l3-complexity-detail",
+      "type": "O",
+      "applicableScopes": [
+        "global",
+        "subject",
+        "outfit",
+        "accessories",
+        "props",
+        "environment"
+      ],
+      "defaultScope": "subject",
+      "tier": "quick",
+      "entries": [
+        {
+          "id": "detail-minimal",
+          "zh": "极简细节",
+          "en": "Minimal detailing",
+          "concept": "近乎彻底清除装饰纹样与表面刻画，仅保留界定基本形态与功能所必需的极少数线条。",
+          "visualEffect": "画面纯净克制、呼吸感极强，迫使观者将全部注意力聚焦于比例、轮廓与块面本身。"
+        },
+        {
+          "id": "detail-sparse",
+          "zh": "低细节密度",
+          "en": "Sparse detailing",
+          "concept": "主体表面以大面积平整留白为主，仅在关键转折或视觉焦点处点缀少量精选细节。",
+          "visualEffect": "疏密对比明快清爽，少量细节因周围留白衬托而显得格外精致且富有视觉引导力。"
+        },
+        {
+          "id": "detail-moderate",
+          "zh": "中等细节密度",
+          "en": "Moderate detailing",
+          "concept": "遵循主次疏密原则，在保留休止区域的同时于主体重点部位分布均衡适度的结构与装饰细节。",
+          "visualEffect": "视觉节奏松紧有度、耐看不累眼，兼顾整体剪影清晰度与近观时的细腻质感。"
+        },
+        {
+          "id": "detail-dense",
+          "zh": "高细节密度",
+          "en": "Dense detailing",
+          "concept": "在大部分表面密集排布缝线、铭文、铆钉、褶皱或花纹等次级元素，留白区大幅压缩。",
+          "visualEffect": "呈现华丽丰饶、信息量饱满的浓郁视觉体验，近距离细赏时层次极其丰富充实。"
+        },
+        {
+          "id": "detail-intricate",
+          "zh": "极高细节密度",
+          "en": "Intricate detailing",
+          "concept": "以近乎无缝隙的微雕式密度布满繁复纹饰、微小机关与精细肌理，覆盖几近全部可用表面。",
+          "visualEffect": "营造洛可可或精密机械般的震撼炫目感，视觉节奏高度紧凑，极具收藏级精工气韵。"
+        }
+      ]
+    },
+    {
+      "id": "detail_scale",
+      "name": {
+        "zh": "细节尺度",
+        "en": "Detail Scale"
+      },
+      "layer": "form_structure",
+      "categoryId": "l3-complexity-detail",
+      "type": "M",
+      "applicableScopes": [
+        "global",
+        "subject",
+        "skin",
+        "outfit",
+        "props",
+        "environment"
+      ],
+      "defaultScope": "subject",
+      "entries": [
+        {
+          "id": "dscale-large",
+          "zh": "大尺度细节",
+          "en": "Large-scale details",
+          "concept": "指占据主体显著比例的一级结构划分与大块面转折，如大衣领廓形、装甲主板块或建筑立柱。",
+          "visualEffect": "直接主导远距剪影识别与大节奏划分，奠定视觉第一印象与整体体量骨架。"
+        },
+        {
+          "id": "dscale-mid",
+          "zh": "中尺度细节",
+          "en": "Mid-scale details",
+          "concept": "依附于大结构之上的二级功能构件与中等起伏，如衣褶束带、扣具、面板分缝或建筑窗框。",
+          "visualEffect": "承上启下衔接大形与微观纹理，在中景距离赋予造型丰富的功能逻辑与节奏变化。"
+        },
+        {
+          "id": "dscale-micro",
+          "zh": "微观细节",
+          "en": "Micro-details",
+          "concept": "极小尺度的表层高频纹理与微小印记，如毛孔、织物经纬、细微划痕、螺丝钉或金丝暗纹。",
+          "visualEffect": "在近景与特写中激活触觉真实感与精工质感，远观则融为柔和丰富的表面肌理氛围。"
+        }
+      ]
+    },
+    {
+      "id": "facial_stylization_style",
+      "name": {
+        "zh": "面部造型风格",
+        "en": "Facial Stylization Style"
+      },
+      "layer": "form_structure",
+      "categoryId": "l3-human-anatomy",
+      "type": "S",
+      "applicableScopes": [
+        "face",
+        "character",
+        "subject"
+      ],
+      "defaultScope": "face",
+      "granularity": "high_level",
+      "tier": "quick",
+      "description": "独立于角色设定与绘画/渲染媒介的高阶面部造型原型（不强制拆解为散碎原子词）",
+      "entries": [
+        {
+          "id": "fstyle-naturalistic",
+          "zh": "自然写实面部造型",
+          "en": "Naturalistic facial structure",
+          "aliases": [
+            "写实脸",
+            "写实五官"
+          ],
+          "concept": "忠实遵循真实人体颅骨、眉弓、颧骨与鼻唇肌肉的解剖比例及三庭五眼结构，无卡通化夸大。",
+          "visualEffect": "五官立体真实且情绪表达含蓄微妙，无论何种渲染风格皆具高度现实人物说服力。"
+        },
+        {
+          "id": "fstyle-semi-real-anime",
+          "zh": "半写实动漫面部",
+          "en": "Semi-realistic anime facial styling",
+          "aliases": [
+            "剧场版日漫脸",
+            "半厚涂二次元脸",
+            "青年写实漫脸"
+          ],
+          "concept": "兼具真实头骨结构、立体鼻唇体积与东亚动漫精致美感的半写实面部造型。",
+          "visualEffect": "在二次元审美辨识度与真实立体光影间取得绝佳平衡，五官精致且不显扁平幼态。"
+        },
+        {
+          "id": "fstyle-contemporary-anime",
+          "zh": "现代标准日漫面部",
+          "en": "Contemporary anime facial styling",
+          "aliases": [
+            "现代日漫脸",
+            "标准二次元脸"
+          ],
+          "concept": "以放大灵动的眼部为视觉中心，搭配简洁流畅的鹅蛋或微尖下颌线与精炼概括的鼻唇轮廓。",
+          "visualEffect": "表情传达清晰直观、亲和力极高，呈现当下商业动画与插画最具通用性的清爽二次元美感。"
+        },
+        {
+          "id": "fstyle-moe-anime",
+          "zh": "萌系圆润动漫面部",
+          "en": "Soft moe anime facial styling",
+          "aliases": [
+            "萌系脸",
+            "幼态日漫脸",
+            "可爱动漫脸"
+          ],
+          "concept": "偏低眼位、饱满圆润面颊与极简点状鼻唇构成的柔和萌系面部造型。",
+          "visualEffect": "极力放大婴儿图式般的幼态无害感，轮廓柔和甜美，视线瞬间被水润大眼吸引。"
+        },
+        {
+          "id": "fstyle-shojo-anime",
+          "zh": "少女漫纤丽面部",
+          "en": "Shojo delicate facial styling",
+          "promptEn": "Shōjo delicate anime facial styling",
+          "aliases": [
+            "少女漫脸",
+            "唯美日漫脸"
+          ],
+          "concept": "以修长纤细的脸型、繁复星光感大眼、长翘睫毛与轻盈秀气的鼻唇线构建唯美抒情面部。",
+          "visualEffect": "散发梦幻优雅、纤弱浪漫的抒情气韵，眼部繁丽光彩成为极富感染力的情感窗口。"
+        },
+        {
+          "id": "fstyle-angular-anime",
+          "zh": "锐利棱角动漫面部",
+          "en": "Sharp angular anime facial styling",
+          "aliases": [
+            "少年漫硬朗脸",
+            "锐利画风脸",
+            "折线动漫脸"
+          ],
+          "concept": "运用挺直折线与明确棱角刻画下颌、颧骨与狭长眉眼，强调硬朗骨相与尖锐线条转折。",
+          "visualEffect": "赋予角色凌厉冷峻、果敢硬核或桀骜不驯的气场，侧面与半侧轮廓极具锋芒张力。"
+        },
+        {
+          "id": "fstyle-retro-anime",
+          "zh": "复古80–90年代动画面部",
+          "en": "Retro 80s-90s anime facial styling",
+          "promptZh": "复古80至90年代动画面部造型",
+          "aliases": [
+            "复古日漫脸",
+            "怀旧赛璐璐脸"
+          ],
+          "concept": "沿袭手绘赛璐璐时代的写实骨相比例，配以细长眉形、分明高鼻影、清晰唇线与蓬松刘海轮廓。",
+          "visualEffect": "自带胶片时代的成熟典雅与怀旧叙事质感，五官神韵既干练大气又富含经典动画风情。"
+        },
+        {
+          "id": "fstyle-chibi",
+          "zh": "Q版极简面部",
+          "en": "Chibi simplified facial styling",
+          "aliases": [
+            "Q版脸",
+            "二头身脸",
+            "SD娃娃脸"
+          ],
+          "concept": "将脸型高度概括为圆润扁球，用超大简笔眉眼与极小点线嘴部替换全部写实骨相与鼻梁结构。",
+          "visualEffect": "表情夸张直观、喜感与萌度拉满，极简符号化五官在极小画幅中依然一目了然。"
+        },
+        {
+          "id": "fstyle-western-cartoon",
+          "zh": "欧美风格化卡通面部",
+          "en": "Western stylized cartoon facial styling",
+          "aliases": [
+            "美式卡通脸",
+            "欧美动画脸"
+          ],
+          "concept": "受欧美动画造型传统启发，以鲜明几何块面、强动态眉眼、立体大鼻与夸张唇形塑造高表现力面部。",
+          "visualEffect": "角色性格标签极度鲜明、表情弹性与表演张力十足，兼具强烈立体体积与幽默辨识度。"
+        },
+        {
+          "id": "fstyle-classical-sculptural",
+          "zh": "古典雕塑感面部",
+          "en": "Classical sculptural facial structure",
+          "aliases": [
+            "雕塑脸",
+            "古典石膏像脸"
+          ],
+          "concept": "参照古希腊罗马雕像的理想化解剖范式，强调直挺鼻梁、深邃眼窝、饱满眉弓与端庄对称额颌。",
+          "visualEffect": "散发庄严圣洁、恒久典雅的石膏雕塑般神性美感，体块在光影下如浮雕般深邃清晰。"
+        }
+      ]
+    }
+  ]
+}

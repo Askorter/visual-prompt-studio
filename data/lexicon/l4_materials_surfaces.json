@@ -1,0 +1,2611 @@
+{
+  "$schema": "./lexicon-module.schema.json",
+  "module": "l4_materials_surfaces",
+  "version": "2.0.0",
+  "dimensions": [
+    {
+      "id": "base_material",
+      "name": {
+        "zh": "对象基础材质",
+        "en": "Base Material"
+      },
+      "layer": "visual_expression",
+      "categoryId": "l4-base-materials",
+      "type": "H",
+      "secondaryTypes": [
+        "S"
+      ],
+      "exclusiveInScope": true,
+      "applicableScopes": [
+        "subject",
+        "skin",
+        "face",
+        "body",
+        "outfit",
+        "accessories",
+        "props",
+        "environment",
+        "background"
+      ],
+      "defaultScope": "props",
+      "tier": "quick",
+      "description": "基础材料不默认绑定颜色、透明度、粗糙度、加工方式或表面光泽。",
+      "entries": [
+        {
+          "id": "mat-iron",
+          "zh": "铁",
+          "en": "Iron",
+          "hierarchyGroup": {
+            "zh": "金属 Metals",
+            "en": "Metals"
+          },
+          "concept": "高密度黑色金属基材，含铁量高且易与空气湿气发生氧化反应，多经铸造或锻打成型。",
+          "visualEffect": "呈深暗灰黑色调与沉重粗犷的金属质感，高光收敛且常带微弱氧化暗斑。"
+        },
+        {
+          "id": "mat-steel",
+          "zh": "钢",
+          "en": "Steel",
+          "hierarchyGroup": {
+            "zh": "金属 Metals",
+            "en": "Metals"
+          },
+          "concept": "铁与受控比例碳元素冶炼而成的合金，晶体致密、刚性与抗拉强度显著高于纯铁。",
+          "visualEffect": "呈现冷峻硬朗的灰银金属光泽，棱角切面锐利，明暗对比清晰干脆。"
+        },
+        {
+          "id": "mat-stainless-steel",
+          "zh": "不锈钢",
+          "en": "Stainless steel",
+          "hierarchyGroup": {
+            "zh": "金属 Metals",
+            "en": "Metals"
+          },
+          "concept": "添加铬、镍等元素形成致密钝化膜的耐蚀合金钢，长期暴露仍不易生锈失光。",
+          "visualEffect": "具有洁净偏冷的银白金属反光，表面均匀利落，高光锐度高且无锈蚀杂色。"
+        },
+        {
+          "id": "mat-aluminum",
+          "zh": "铝",
+          "en": "Aluminum",
+          "hierarchyGroup": {
+            "zh": "金属 Metals",
+            "en": "Metals"
+          },
+          "concept": "低密度轻质有色金属，延展性佳且表面自然生成微薄氧化铝层，广泛用于轻量化结构。",
+          "visualEffect": "呈偏浅的银白冷调与轻盈柔和的漫反光，高光较钢材发散、质感偏轻快。"
+        },
+        {
+          "id": "mat-copper",
+          "zh": "铜",
+          "en": "Copper",
+          "hierarchyGroup": {
+            "zh": "金属 Metals",
+            "en": "Metals"
+          },
+          "concept": "导电导热性极佳的纯红金属，质地较软易延展，暴露空气中会逐步氧化变暗或生绿锈。",
+          "visualEffect": "自带温润醒目的紫红至赤橙色金属高光，色彩饱和度高于黄铜与青铜。"
+        },
+        {
+          "id": "mat-brass",
+          "zh": "黄铜",
+          "en": "Brass",
+          "hierarchyGroup": {
+            "zh": "金属 Metals",
+            "en": "Metals"
+          },
+          "concept": "铜与锌配比熔炼的黄色合金，切削与压延性能优异，色泽较纯铜更浅亮且偏金黄。",
+          "visualEffect": "散发温暖明亮的浅金黄色金属反光，高光柔和复古，久置易显暗金包浆。"
+        },
+        {
+          "id": "mat-bronze",
+          "zh": "青铜",
+          "en": "Bronze",
+          "hierarchyGroup": {
+            "zh": "金属 Metals",
+            "en": "Metals"
+          },
+          "concept": "以铜为主并加入锡或铝的古老铸造合金，硬度与耐蚀性优于纯铜，色调较黄铜更深沉。",
+          "visualEffect": "呈深褐偏暗金的厚重色泽，反光低沉内敛，常伴随古朴暗褐或青绿氧化过渡。"
+        },
+        {
+          "id": "mat-titanium",
+          "zh": "钛",
+          "en": "Titanium",
+          "hierarchyGroup": {
+            "zh": "金属 Metals",
+            "en": "Metals"
+          },
+          "concept": "比强度极高、耐高温抗腐蚀的航空级轻金属，热处理或阳极化后可形成干涉氧化膜。",
+          "visualEffect": "呈微带暖灰或枪灰调的冷冽金属光泽，反光沉稳克制，极富精密工业感。"
+        },
+        {
+          "id": "mat-silver",
+          "zh": "银",
+          "en": "Silver",
+          "hierarchyGroup": {
+            "zh": "金属 Metals",
+            "en": "Metals"
+          },
+          "concept": "可见光反射率最高的白色贵金属，延展性强，接触含硫空气后表面易硫化变暗发黑。",
+          "visualEffect": "呈现极其明亮通透的纯白银色镜面反光，高光清冽耀眼，氧化处显深灰暗影。"
+        },
+        {
+          "id": "mat-gold",
+          "zh": "金",
+          "en": "Gold",
+          "hierarchyGroup": {
+            "zh": "金属 Metals",
+            "en": "Metals"
+          },
+          "concept": "化学性质极稳定、永不氧化的高密度贵金属，延展性居金属之首且色泽纯正持久。",
+          "visualEffect": "拥有浓郁饱满的暖黄色高反射光泽，高光华贵柔和且阴影处仍透出暖金反射。"
+        },
+        {
+          "id": "mat-chromium",
+          "zh": "铬",
+          "en": "Chromium",
+          "hierarchyGroup": {
+            "zh": "金属 Metals",
+            "en": "Metals"
+          },
+          "concept": "硬度极高、耐刮擦与耐腐蚀的银白色过渡金属，常作为电镀表层提供镜面防护。",
+          "visualEffect": "呈略带冷蓝调的极高亮度镜面银光，倒影锐利如镜，明暗过渡极具冲击力。"
+        },
+        {
+          "id": "mat-nickel",
+          "zh": "镍",
+          "en": "Nickel",
+          "hierarchyGroup": {
+            "zh": "金属 Metals",
+            "en": "Metals"
+          },
+          "concept": "耐碱抗氧化的银白色铁磁金属，常用于合金强化或电镀底层，色温较铬略偏暖黄。",
+          "visualEffect": "呈现柔和微带香槟暖调的银白金属光泽，反光比镀铬温润含蓄、不刺眼。"
+        },
+        {
+          "id": "mat-marble",
+          "zh": "大理石",
+          "en": "Marble",
+          "hierarchyGroup": {
+            "zh": "石材 Stone",
+            "en": "Stone"
+          },
+          "concept": "石灰岩经高温高压变质重结晶而成的碳酸盐石材，质地细腻并夹杂流动矿脉。",
+          "visualEffect": "呈温润半透的乳白或彩色石底，交织云雾状矿物脉纹，抛光后泛柔和蜡光。"
+        },
+        {
+          "id": "mat-granite",
+          "zh": "花岗岩",
+          "en": "Granite",
+          "hierarchyGroup": {
+            "zh": "石材 Stone",
+            "en": "Stone"
+          },
+          "concept": "由石英、长石与云母等粗晶矿物深成冷凝形成的火成岩，硬度高、抗风化且无明显层理。",
+          "visualEffect": "表面布满黑白灰或粉红交错的斑点状结晶颗粒，光线下闪现细碎矿物微光。"
+        },
+        {
+          "id": "mat-limestone",
+          "zh": "石灰岩",
+          "en": "Limestone",
+          "hierarchyGroup": {
+            "zh": "石材 Stone",
+            "en": "Stone"
+          },
+          "concept": "以方解石为主的沉积岩，常含贝壳化石碎屑与细微孔隙，质地较花岗岩松软易雕刻。",
+          "visualEffect": "呈米白、浅灰或淡黄的粉质哑光石面，肌理温和朴素，边缘易现柔化风化感。"
+        },
+        {
+          "id": "mat-sandstone",
+          "zh": "砂岩",
+          "en": "Sandstone",
+          "hierarchyGroup": {
+            "zh": "石材 Stone",
+            "en": "Stone"
+          },
+          "concept": "由石英砂粒经天然胶结物压实而成的碎屑沉积岩，颗粒感明显且常带水平沉积层纹。",
+          "visualEffect": "展现暖黄、赭红或灰褐的粗砺砂粒表面，吸光性强，逆光下颗粒阴影清晰。"
+        },
+        {
+          "id": "mat-slate",
+          "zh": "板岩",
+          "en": "Slate",
+          "hierarchyGroup": {
+            "zh": "石材 Stone",
+            "en": "Stone"
+          },
+          "concept": "泥岩或页岩经区域变质形成的细粒板状岩石，具有极佳解理，易沿平行面劈裂成薄片。",
+          "visualEffect": "呈深灰、青黑或墨绿的片层剥裂石面，带微弱丝绢哑光与锐利阶梯状断口。"
+        },
+        {
+          "id": "mat-basalt",
+          "zh": "玄武岩",
+          "en": "Basalt",
+          "hierarchyGroup": {
+            "zh": "石材 Stone",
+            "en": "Stone"
+          },
+          "concept": "火山熔岩快速冷却凝结而成的基性火成岩，质地极致密沉重，偶含冷却形成的气孔。",
+          "visualEffect": "呈深炭黑至暗青灰的凝重哑光色调，表面细腻硬朗，气孔处形成深邃暗点。"
+        },
+        {
+          "id": "mat-jade",
+          "zh": "玉石",
+          "en": "Jade",
+          "hierarchyGroup": {
+            "zh": "石材 Stone",
+            "en": "Stone"
+          },
+          "concept": "以硬玉或软玉为主的致密纤维交织状硅酸盐矿物集合体，韧性极高且具微弱透光性。",
+          "visualEffect": "散发凝脂般温润的油脂或玻璃光泽，边缘呈柔和青翠或羊脂白次表面透光。"
+        },
+        {
+          "id": "mat-obsidian",
+          "zh": "黑曜石",
+          "en": "Obsidian",
+          "hierarchyGroup": {
+            "zh": "石材 Stone",
+            "en": "Stone"
+          },
+          "concept": "富含二氧化硅的火山熔岩骤冷形成的天然火山玻璃，无晶体结构，断口呈锋利贝壳状。",
+          "visualEffect": "呈深邃漆黑的玻璃态强镜面反光，弧形断口锋利冷峻，强光下偶泛微弱彩虹晕。"
+        },
+        {
+          "id": "mat-earthenware",
+          "zh": "陶器",
+          "en": "Earthenware",
+          "hierarchyGroup": {
+            "zh": "陶瓷 Ceramics",
+            "en": "Ceramics"
+          },
+          "concept": "低温（约900–1150°C）烧制的普通陶土器皿，坯体未完全玻化、多孔透气且较易吸水。",
+          "visualEffect": "呈质朴粗糙的哑光胎体与颗粒感，不上釉时吸光发干，施釉后釉面常偏厚润。"
+        },
+        {
+          "id": "mat-stoneware",
+          "zh": "炻器",
+          "en": "Stoneware",
+          "hierarchyGroup": {
+            "zh": "陶瓷 Ceramics",
+            "en": "Ceramics"
+          },
+          "concept": "中高温（约1200–1300°C）烧结的致密陶石质器物，坯体半玻化不透水但仍不透光。",
+          "visualEffect": "呈灰褐或深暖色的厚实坚硬胎质，带有天然铁斑与颗粒肌理，比陶器更沉稳细腻。"
+        },
+        {
+          "id": "mat-porcelain",
+          "zh": "瓷",
+          "en": "Porcelain",
+          "aliases": [
+            "陶瓷",
+            "瓷器"
+          ],
+          "hierarchyGroup": {
+            "zh": "陶瓷 Ceramics",
+            "en": "Ceramics"
+          },
+          "concept": "高岭土等精炼瓷泥经1300°C以上高温完全玻化烧成的致密白胎，质轻胎薄且敲击清脆。",
+          "visualEffect": "胎体洁白细腻如玉，薄壁处透出柔和暖白微光，釉面光洁温润、清雅通透。"
+        },
+        {
+          "id": "mat-terracotta",
+          "zh": "陶土制品",
+          "en": "Terracotta",
+          "aliases": [
+            "赤陶"
+          ],
+          "hierarchyGroup": {
+            "zh": "陶瓷 Ceramics",
+            "en": "Ceramics"
+          },
+          "concept": "含铁量高的红黏土经低温氧化烧制而成的传统红陶，不施釉以保留高孔隙透气特性。",
+          "visualEffect": "展现标志性的暖赤褐与砖橘红色哑光粗陶面，触感干爽粉润、富有手工泥土气息。"
+        },
+        {
+          "id": "mat-glass",
+          "zh": "普通玻璃",
+          "en": "Glass",
+          "hierarchyGroup": {
+            "zh": "玻璃 Glass",
+            "en": "Glass"
+          },
+          "concept": "以石英砂、纯碱与石灰石熔融急冷制成的常规钠钙硅酸盐玻璃，呈无定形透明固体。",
+          "visualEffect": "清澈透明并伴随清晰镜面高光与折射变形，切面与厚边缘处常透出淡青绿色调。"
+        },
+        {
+          "id": "mat-crystal-glass",
+          "zh": "晶质玻璃",
+          "en": "Crystal glass",
+          "hierarchyGroup": {
+            "zh": "玻璃 Glass",
+            "en": "Glass"
+          },
+          "concept": "添加氧化铅或氧化钡提高折射率与密度的光学装饰玻璃，透光率高且易于切割刻面。",
+          "visualEffect": "通体剔透无青色杂底，刻面边缘折射出耀眼璀璨的高对比彩虹色散火彩。"
+        },
+        {
+          "id": "mat-borosilicate-glass",
+          "zh": "硼硅玻璃",
+          "en": "Borosilicate glass",
+          "hierarchyGroup": {
+            "zh": "玻璃 Glass",
+            "en": "Glass"
+          },
+          "concept": "掺入三氧化二硼的高耐热低膨胀特种玻璃，抗骤冷骤热与化学腐蚀，常用于实验器皿。",
+          "visualEffect": "呈现极度纯净无偏色的轻薄通透感，管壁均匀利落，边缘反光清冷锐利。"
+        },
+        {
+          "id": "mat-quartz",
+          "zh": "石英",
+          "en": "Quartz",
+          "hierarchyGroup": {
+            "zh": "晶体与宝石",
+            "en": "Crystals & Gemstones"
+          },
+          "concept": "二氧化硅形成的六方晶系矿物，莫氏硬度较高，常发育规则柱状晶面与天然生长纹。",
+          "visualEffect": "呈清澈透明至乳白半透的玻璃光泽，内部偶含冰裂纹、絮状包裹体与微弱折射。"
+        },
+        {
+          "id": "mat-diamond",
+          "zh": "钻石",
+          "en": "Diamond",
+          "hierarchyGroup": {
+            "zh": "晶体与宝石",
+            "en": "Crystals & Gemstones"
+          },
+          "concept": "碳原子以正四面体共价键结合的自然界最硬晶体，拥有极高折射率与强烈色散能力。",
+          "visualEffect": "展现犀利耀眼的金刚光泽，切面内部爆发出高亮度白光闪烁与锐利七彩火彩。"
+        },
+        {
+          "id": "mat-ruby",
+          "zh": "红宝石",
+          "en": "Ruby",
+          "hierarchyGroup": {
+            "zh": "晶体与宝石",
+            "en": "Crystals & Gemstones"
+          },
+          "concept": "含微量铬元素致色的刚玉矿物晶体，硬度仅次于钻石，常具二色性与天然丝状金红石包裹体。",
+          "visualEffect": "呈深邃炙热的鸽血红至玫红通透光泽，强光下由内而外泛出鲜活红光与微弱荧光。"
+        },
+        {
+          "id": "mat-sapphire",
+          "zh": "蓝宝石",
+          "en": "Sapphire",
+          "hierarchyGroup": {
+            "zh": "晶体与宝石",
+            "en": "Crystals & Gemstones"
+          },
+          "concept": "由铁与钛离子共同致色的刚玉宝石晶体，晶体坚硬致密，多见浓郁蓝色及多种彩色变种。",
+          "visualEffect": "呈丝绒般深沉典雅的皇家蓝至矢车菊蓝透明质感，切面反光冷峻而富有深度。"
+        },
+        {
+          "id": "mat-emerald",
+          "zh": "祖母绿",
+          "en": "Emerald",
+          "hierarchyGroup": {
+            "zh": "晶体与宝石",
+            "en": "Crystals & Gemstones"
+          },
+          "concept": "含铬或钒元素的绿柱石家族晶体，天然晶体多含细微裂隙与气液包裹体，脆性较刚玉高。",
+          "visualEffect": "散发浓郁翠绿且略带朦胧花园感的玻璃光泽，透光鲜活明艳、深处富有层次感。"
+        },
+        {
+          "id": "mat-amethyst",
+          "zh": "紫水晶",
+          "en": "Amethyst",
+          "hierarchyGroup": {
+            "zh": "晶体与宝石",
+            "en": "Crystals & Gemstones"
+          },
+          "concept": "含铁离子并经天然辐射致色的紫色水晶变种，常呈簇状六方晶洞形态生长，色带分明。",
+          "visualEffect": "呈淡薰衣草紫至深葡萄紫的清澈透明质感，晶尖处色调更浓，反光晶莹优雅。"
+        },
+        {
+          "id": "mat-opal",
+          "zh": "蛋白石",
+          "en": "Opal",
+          "hierarchyGroup": {
+            "zh": "晶体与宝石",
+            "en": "Crystals & Gemstones"
+          },
+          "concept": "由纳米级二氧化硅微球规则排列而成的含水非晶质宝石，通过光栅衍射产生变彩效应。",
+          "visualEffect": "在乳白、透明或深黑底色上随视角游走绚丽斑斓的彩虹闪光，光影变幻灵动。"
+        },
+        {
+          "id": "mat-amber",
+          "zh": "琥珀",
+          "en": "Amber",
+          "hierarchyGroup": {
+            "zh": "晶体与宝石",
+            "en": "Crystals & Gemstones"
+          },
+          "concept": "远古针叶树树脂历经数千万年地质石化形成的有机宝石，质轻温热，常封存气泡或古生物。",
+          "visualEffect": "呈蜂蜜黄、琥珀橙至深酒红的温润树脂光泽，内部通透柔和，暗含金色暖意与悬浮杂质。"
+        },
+        {
+          "id": "mat-oak",
+          "zh": "橡木",
+          "en": "Oak",
+          "hierarchyGroup": {
+            "zh": "木材 Wood",
+            "en": "Wood"
+          },
+          "concept": "管孔粗大、髓射线宽阔的温带硬木，木质坚硬沉重、耐磨抗弯，经径切可见银光斑纹。",
+          "visualEffect": "呈浅黄褐至暖蜜色调，表面带有鲜明大气的山形木纹与清晰开孔导管肌理。"
+        },
+        {
+          "id": "mat-walnut",
+          "zh": "胡桃木",
+          "en": "Walnut",
+          "hierarchyGroup": {
+            "zh": "木材 Wood",
+            "en": "Wood"
+          },
+          "concept": "结构细密均匀的中重型阔叶硬木，心材天然呈巧克力深褐色，抗变形能力强、质感华贵。",
+          "visualEffect": "呈深棕带紫灰调的沉稳色泽，木纹流畅柔和如水波，打磨后泛温润丝绸哑光。"
+        },
+        {
+          "id": "mat-pine",
+          "zh": "松木",
+          "en": "Pine",
+          "hierarchyGroup": {
+            "zh": "木材 Wood",
+            "en": "Wood"
+          },
+          "concept": "生长迅速的轻质针叶软木，富含树脂，春材与秋材密度差异大，常保留明显圆形树节。",
+          "visualEffect": "呈浅乳黄至淡米白色，直纹清晰且夹杂深褐色木节，色调清新自然、质地轻软。"
+        },
+        {
+          "id": "mat-maple",
+          "zh": "枫木",
+          "en": "Maple",
+          "hierarchyGroup": {
+            "zh": "木材 Wood",
+            "en": "Wood"
+          },
+          "concept": "导管极细微的致密浅色硬木，硬度高且抗冲击，特殊纹理变种可形成虎斑或鸟眼效应。",
+          "visualEffect": "呈洁净温润的乳白至浅奶油色，纹理细腻淡雅，抛光后具丝滑微光与细腻光泽波动。"
+        },
+        {
+          "id": "mat-mahogany",
+          "zh": "红木",
+          "en": "Mahogany",
+          "hierarchyGroup": {
+            "zh": "木材 Wood",
+            "en": "Wood"
+          },
+          "concept": "热带珍贵深色硬木，木质均匀稳定、极易精细雕琢，随光照氧化会由粉红渐转为深红褐。",
+          "visualEffect": "呈浓郁华贵的深红棕与酒红光泽，带细密交错条纹与缎面般流动的高雅木韵。"
+        },
+        {
+          "id": "mat-bamboo",
+          "zh": "竹材",
+          "en": "Bamboo",
+          "hierarchyGroup": {
+            "zh": "木材 Wood",
+            "en": "Wood"
+          },
+          "concept": "维管束呈平行纵向密集排布的禾本科木质茎干，中空分节，顺纹抗拉强度高且韧性极佳。",
+          "visualEffect": "呈清雅淡青绿或暖米黄色，表面光滑并带细直纤维纹与标志性的横向竹节环线。"
+        },
+        {
+          "id": "mat-cork",
+          "zh": "软木",
+          "en": "Cork",
+          "hierarchyGroup": {
+            "zh": "木材 Wood",
+            "en": "Wood"
+          },
+          "concept": "栓皮栎树皮采剥制成的天然蜂窝闭孔细胞组织，极轻柔、防水隔音且受压后可缓慢回弹。",
+          "visualEffect": "呈暖浅褐至深棕拼合的细密多孔颗粒表面，完全哑光，透出干爽松软的天然触感。"
+        },
+        {
+          "id": "mat-cotton",
+          "zh": "棉",
+          "en": "Cotton",
+          "hierarchyGroup": {
+            "zh": "纺织纤维",
+            "en": "Textile fibers"
+          },
+          "defaultScope": "outfit",
+          "concept": "由天然纤维素构成的植物短绒纤维，吸湿透气且亲肤耐洗，捻成纱线后呈柔和自然垂感。",
+          "visualEffect": "呈温和无反光的哑光织面，表面带细微棉绒柔焦感，褶皱自然松弛且具日常亲和力。"
+        },
+        {
+          "id": "mat-linen",
+          "zh": "亚麻",
+          "en": "Linen",
+          "aliases": [
+            "麻布",
+            "yama"
+          ],
+          "hierarchyGroup": {
+            "zh": "纺织纤维",
+            "en": "Textile fibers"
+          },
+          "defaultScope": "outfit",
+          "concept": "提取自亚麻茎部的天然韧皮长纤维，粗细略不均、挺括凉爽，抗拉强但极易产生折痕。",
+          "visualEffect": "展现清晰粗细错落的天然竹节纱纹，色泽朴素微泛干爽哑光，垂坠硬朗且带自然褶痕。"
+        },
+        {
+          "id": "mat-silk",
+          "zh": "丝",
+          "en": "Silk",
+          "aliases": [
+            "真丝",
+            "丝绸"
+          ],
+          "hierarchyGroup": {
+            "zh": "纺织纤维",
+            "en": "Textile fibers"
+          },
+          "defaultScope": "outfit",
+          "concept": "家蚕吐出的连续天然蛋白质长丝，截面呈微三角形，能如棱镜般折射并柔化入射光线。",
+          "visualEffect": "散发如流水般流动的柔和珍珠光泽，垂坠轻盈贴合，高光与暗部过渡丝滑华美。"
+        },
+        {
+          "id": "mat-wool",
+          "zh": "羊毛",
+          "en": "Wool",
+          "hierarchyGroup": {
+            "zh": "纺织纤维",
+            "en": "Textile fibers"
+          },
+          "defaultScope": "outfit",
+          "concept": "表面覆有天然鳞片与立体卷曲结构的动物角蛋白纤维，蓬松保暖且富有自然回弹性。",
+          "visualEffect": "呈现饱满厚实的蓬松毛绒肌理，边缘带柔和毛羽晕影，吸光沉稳、视觉暖意十足。"
+        },
+        {
+          "id": "mat-cashmere",
+          "zh": "羊绒",
+          "en": "Cashmere",
+          "hierarchyGroup": {
+            "zh": "纺织纤维",
+            "en": "Textile fibers"
+          },
+          "defaultScope": "outfit",
+          "concept": "采自山羊底层极细绒毛的珍稀蛋白纤维，纤度远细于普通羊毛，轻盈软糯且保暖度极高。",
+          "visualEffect": "表面覆盖一层极为细腻绵密的雾状短绒，柔光朦胧温润，垂感轻柔奢华。"
+        },
+        {
+          "id": "mat-polyester",
+          "zh": "聚酯纤维",
+          "en": "Polyester",
+          "hierarchyGroup": {
+            "zh": "纺织纤维",
+            "en": "Textile fibers"
+          },
+          "defaultScope": "outfit",
+          "concept": "石油化工合成的聚对苯二甲酸乙二醇酯长丝，强度高、抗皱速干且可仿制多种天然质感。",
+          "visualEffect": "布面平整挺括少褶皱，光线照射下常带轻微均匀的化纤柔光或微亮反光。"
+        },
+        {
+          "id": "mat-nylon",
+          "zh": "尼龙",
+          "en": "Nylon",
+          "hierarchyGroup": {
+            "zh": "纺织纤维",
+            "en": "Textile fibers"
+          },
+          "defaultScope": "outfit",
+          "concept": "耐磨抗撕裂极强的聚酰胺合成长丝，质轻柔韧、表面光滑，常用于防风面料与细密织带。",
+          "visualEffect": "呈现细腻顺滑并略带冷感微光的轻薄织面，折叠处形成清脆爽利的高光折棱。"
+        },
+        {
+          "id": "mat-elastane",
+          "zh": "氨纶",
+          "en": "Elastane",
+          "hierarchyGroup": {
+            "zh": "纺织纤维",
+            "en": "Textile fibers"
+          },
+          "defaultScope": "outfit",
+          "concept": "由聚氨酯链段构成的高弹性合成纤维，可拉伸至原长数倍并迅速回弹，多与他种纤维混纺。",
+          "visualEffect": "织面紧致平整且极具包裹贴合感，拉伸曲面处呈现平滑绷紧的微弱缎光。"
+        },
+        {
+          "id": "mat-rayon",
+          "zh": "人造丝",
+          "en": "Rayon",
+          "hierarchyGroup": {
+            "zh": "纺织纤维",
+            "en": "Textile fibers"
+          },
+          "defaultScope": "outfit",
+          "concept": "以天然木浆纤维素经化学再生纺制的半合成长丝，悬垂性出众且触感凉滑近似真丝。",
+          "visualEffect": "具有流畅贴身的垂坠波浪与清亮偏凉的丝质微光，高光比天然真丝更直白均匀。"
+        },
+        {
+          "id": "mat-leather",
+          "zh": "皮革",
+          "en": "Leather",
+          "hierarchyGroup": {
+            "zh": "皮革与动物来源",
+            "en": "Leather & Organic"
+          },
+          "defaultScope": "outfit",
+          "concept": "动物原皮经鞣制加工形成的致密胶原纤维网状片材，柔韧耐磨并保留天然毛孔与粒面。",
+          "visualEffect": "表面呈现细腻粒面纹理与温润油脂半光泽，弯折处形成自然饱满的圆润折纹。"
+        },
+        {
+          "id": "mat-suede",
+          "zh": "麂皮",
+          "en": "Suede",
+          "hierarchyGroup": {
+            "zh": "皮革与动物来源",
+            "en": "Leather & Organic"
+          },
+          "defaultScope": "outfit",
+          "concept": "将动物皮革反面或剖层精细打磨起绒制成的绒面革，纤维细腻松软且具明显顺逆毛向。",
+          "visualEffect": "呈深邃柔和的丝绒哑光质感，轻抚或受光角度变化时会产生深浅不一的阴阳色差。"
+        },
+        {
+          "id": "mat-fur",
+          "zh": "毛皮",
+          "en": "Fur",
+          "hierarchyGroup": {
+            "zh": "皮革与动物来源",
+            "en": "Leather & Organic"
+          },
+          "defaultScope": "outfit",
+          "concept": "完整保留底绒与针毛的动物带毛皮张，由密集分层毛干组成，具极强蓬松度与保暖性。",
+          "visualEffect": "轮廓呈现松软毛茸的绒边光晕，针毛尖端闪现顺滑丝光，层次丰盈厚实。"
+        },
+        {
+          "id": "mat-feathers",
+          "zh": "羽毛",
+          "en": "Feathers",
+          "hierarchyGroup": {
+            "zh": "皮革与动物来源",
+            "en": "Leather & Organic"
+          },
+          "concept": "鸟类表皮角质衍生的羽轴与细密羽小枝结构，极度轻盈蓬松，部分羽片含结构色微层。",
+          "visualEffect": "显现放射状细密羽丝纹路与轻盈空气感，边缘绒软，某些角度泛丝绸或金属虹彩。"
+        },
+        {
+          "id": "mat-bone",
+          "zh": "骨质",
+          "en": "Bone",
+          "hierarchyGroup": {
+            "zh": "皮革与动物来源",
+            "en": "Leather & Organic"
+          },
+          "concept": "由羟基磷灰石矿物质与胶原纤维复合而成的坚硬钙化生物组织，致密且内含微小骨管。",
+          "visualEffect": "呈象牙白至微黄哑光质地，表面带细微针孔与丝状纹理，边缘具浅层温润蜡光。"
+        },
+        {
+          "id": "mat-horn",
+          "zh": "角质",
+          "en": "Horn",
+          "hierarchyGroup": {
+            "zh": "皮革与动物来源",
+            "en": "Leather & Organic"
+          },
+          "concept": "由致密角蛋白层叠生长形成的天然有机硬质材料，具韧性与热塑性，常带半透明渐变层。",
+          "visualEffect": "呈琥珀褐、灰黑或乳黄交织的云雾流纹，打磨后泛温润角质柔光且薄处微透。"
+        },
+        {
+          "id": "mat-mother-of-pearl",
+          "zh": "珍珠母",
+          "en": "Mother-of-pearl",
+          "hierarchyGroup": {
+            "zh": "皮革与动物来源",
+            "en": "Leather & Organic"
+          },
+          "concept": "贝壳内壁由文石碳酸钙微片与有机质交替堆叠而成的珍珠层，通过多层薄膜干涉显色。",
+          "visualEffect": "在乳白或深青底色上浮现流转闪烁的粉、青、紫柔美彩虹晕彩，质感晶莹奢华。"
+        },
+        {
+          "id": "mat-plastic",
+          "zh": "塑料",
+          "en": "Plastic",
+          "hierarchyGroup": {
+            "zh": "聚合物 Polymers",
+            "en": "Polymers"
+          },
+          "concept": "以人工合成高分子树脂为基体的通用轻质模塑材料，易于着色与大批量成型加工。",
+          "visualEffect": "呈色泽均匀纯净的工业感表面，高光呈中性白反射，缺乏天然矿木的不规则杂纹。"
+        },
+        {
+          "id": "mat-abs",
+          "zh": "ABS 塑料",
+          "en": "ABS plastic",
+          "hierarchyGroup": {
+            "zh": "聚合物 Polymers",
+            "en": "Polymers"
+          },
+          "concept": "丙烯腈-丁二烯-苯乙烯三元共聚工程塑料，抗冲击、尺寸稳定，常见于家电外壳与积木。",
+          "visualEffect": "呈不透明饱满色泽与规整微柔的半光泽表面，倒角圆润利落，工业精密感突出。"
+        },
+        {
+          "id": "mat-acrylic",
+          "zh": "亚克力",
+          "en": "Acrylic",
+          "hierarchyGroup": {
+            "zh": "聚合物 Polymers",
+            "en": "Polymers"
+          },
+          "concept": "聚甲基丙烯酸甲酯透明热塑性板材，透光率媲美玻璃而重量更轻，且边缘极易导光。",
+          "visualEffect": "通透澄澈无绿边杂色，切割边缘在受光时会像荧光棒般明亮发亮，高光锐利洁净。"
+        },
+        {
+          "id": "mat-polycarbonate",
+          "zh": "聚碳酸酯",
+          "en": "Polycarbonate",
+          "hierarchyGroup": {
+            "zh": "聚合物 Polymers",
+            "en": "Polymers"
+          },
+          "concept": "高抗冲击强度、耐热阻燃的工程透明塑料，韧性远胜亚克力，常用于护目镜与防护罩。",
+          "visualEffect": "呈坚固通透的玻璃态透明质感，厚壁或大角度观看时偶带轻微光学双折射或冷灰边。"
+        },
+        {
+          "id": "mat-pvc",
+          "zh": "PVC",
+          "en": "PVC",
+          "hierarchyGroup": {
+            "zh": "聚合物 Polymers",
+            "en": "Polymers"
+          },
+          "concept": "聚氯乙烯合成聚合物，依增塑剂比例可制成硬质管材或柔韧光亮的防水薄膜与人造革。",
+          "visualEffect": "常呈现饱满紧绷的镜面或高光塑料感，反光集中强烈，弯折处带明显硬朗高光带。"
+        },
+        {
+          "id": "mat-rubber",
+          "zh": "橡胶",
+          "en": "Rubber",
+          "hierarchyGroup": {
+            "zh": "聚合物 Polymers",
+            "en": "Polymers"
+          },
+          "concept": "经硫化交联的高弹性聚合物，防滑耐磨、吸震绝缘，常见于轮胎、密封圈与减震件。",
+          "visualEffect": "呈深沉吸光的哑光至微半光质感，触感干涩带阻尼，边缘厚实圆钝、几乎无锐利倒影。"
+        },
+        {
+          "id": "mat-silicone",
+          "zh": "硅胶",
+          "en": "Silicone",
+          "hierarchyGroup": {
+            "zh": "聚合物 Polymers",
+            "en": "Polymers"
+          },
+          "concept": "以硅氧链为骨架的耐高低温柔性弹性体，无毒亲肤、回弹顺滑，常呈半透明或柔雾色。",
+          "visualEffect": "呈现粉润柔和的霜雾状哑光表面，边缘带浅层温润次表面透光，视觉触感Q弹顺滑。"
+        },
+        {
+          "id": "mat-resin",
+          "zh": "树脂",
+          "en": "Resin",
+          "hierarchyGroup": {
+            "zh": "聚合物 Polymers",
+            "en": "Polymers"
+          },
+          "concept": "天然分泌或合成液态低聚物经催化固化而成的硬质有机材料，可浇铸复杂细节与包裹物。",
+          "visualEffect": "呈温润饱满的糖霜或琥珀般光洁表面，兼具微弱深层透光与柔和圆润的边缘高光。"
+        },
+        {
+          "id": "mat-epoxy-resin",
+          "zh": "环氧树脂",
+          "en": "Epoxy resin",
+          "hierarchyGroup": {
+            "zh": "聚合物 Polymers",
+            "en": "Polymers"
+          },
+          "concept": "双组分环氧体系交联固化的高透明硬质浇铸树脂，收缩率低、附着力强且可形成厚水晶层。",
+          "visualEffect": "呈现厚实如液态玻璃般的极高镜面光泽与深邃通透感，封存内物层次清晰立体。"
+        },
+        {
+          "id": "mat-latex",
+          "zh": "乳胶",
+          "en": "Latex",
+          "hierarchyGroup": {
+            "zh": "聚合物 Polymers",
+            "en": "Polymers"
+          },
+          "concept": "天然或合成橡胶乳液浸渍成型的极薄高弹薄膜，强力贴合曲面且表面致密防水。",
+          "visualEffect": "展现极度紧绷光滑的湿亮镜面高光，随曲面拉伸形成锐利耀眼的条带状高光折痕。"
+        },
+        {
+          "id": "mat-concrete",
+          "zh": "混凝土",
+          "en": "Concrete",
+          "hierarchyGroup": {
+            "zh": "建筑材料",
+            "en": "Construction"
+          },
+          "defaultScope": "environment",
+          "concept": "由水泥、砂、石子骨料与水拌合硬化而成的人造复合材料，抗压极强，常留模板印与气孔。",
+          "visualEffect": "呈冷灰哑光的粗犷建筑质感，表面散布细微气泡孔洞、骨料斑点与深浅水渍云斑。"
+        },
+        {
+          "id": "mat-cement",
+          "zh": "水泥",
+          "en": "Cement",
+          "hierarchyGroup": {
+            "zh": "建筑材料",
+            "en": "Construction"
+          },
+          "defaultScope": "environment",
+          "concept": "经煅烧粉磨的水硬性无机胶凝粉料，加水凝结后形成细腻均质但无粗大骨料的灰浆层。",
+          "visualEffect": "呈均匀干爽的粉灰色哑光涂抹面，肌理较混凝土细腻，常带抹刀划痕与细微收缩纹。"
+        },
+        {
+          "id": "mat-brick",
+          "zh": "砖",
+          "en": "Brick",
+          "hierarchyGroup": {
+            "zh": "建筑材料",
+            "en": "Construction"
+          },
+          "defaultScope": "environment",
+          "concept": "黏土或页岩压模高温焙烧而成的规整砌筑块体，多孔透气、边缘粗砺，多配砂浆灰缝使用。",
+          "visualEffect": "呈现赤红、赭褐或青灰的粗颗粒哑光块面，色差自然斑驳，边角带手工烧结缺口感。"
+        },
+        {
+          "id": "mat-gypsum",
+          "zh": "石膏",
+          "en": "Gypsum",
+          "hierarchyGroup": {
+            "zh": "建筑材料",
+            "en": "Construction"
+          },
+          "defaultScope": "environment",
+          "concept": "硫酸钙水化物凝结而成的轻质多孔矿物材料，易于翻模塑形与打磨，干后呈粉白哑光。",
+          "visualEffect": "呈纯净柔和的雪白至象牙白极哑光表面，漫反射极均匀，明暗交界细腻如古典石膏像。"
+        },
+        {
+          "id": "mat-asphalt",
+          "zh": "沥青",
+          "en": "Asphalt",
+          "hierarchyGroup": {
+            "zh": "建筑材料",
+            "en": "Construction"
+          },
+          "defaultScope": "environment",
+          "concept": "深黑色黏稠石油沥青与碎石骨料热拌压实而成的柔性铺装材料，吸光耐磨且具粗砺孔隙。",
+          "visualEffect": "呈深炭黑至风化灰黑的粗糙颗粒路面，干燥时强烈吸光，润湿后石子棱面泛出零星冷光。"
+        },
+        {
+          "id": "mat-paper",
+          "zh": "纸",
+          "en": "Paper",
+          "hierarchyGroup": {
+            "zh": "其他材料",
+            "en": "Other"
+          },
+          "concept": "植物木浆或棉麻纤维交错抄造压制而成的轻薄片材，多孔吸墨，具有柔韧折痕特性。",
+          "visualEffect": "呈干爽柔和的哑光纤维面，细看可见细微纸浆绒纹，逆光下透出温润暖白微光。"
+        },
+        {
+          "id": "mat-cardboard",
+          "zh": "纸板",
+          "en": "Cardboard",
+          "hierarchyGroup": {
+            "zh": "其他材料",
+            "en": "Other"
+          },
+          "concept": "多层厚纸浆压合或夹入波浪瓦楞芯层构成的轻质硬挺包装板材，断口可见清晰分层结构。",
+          "visualEffect": "呈暖牛皮褐或灰白的粗纤维哑光板面，切边暴露锯齿状瓦楞空腔与微毛糙纸茬。"
+        },
+        {
+          "id": "mat-clay",
+          "zh": "黏土",
+          "en": "Clay",
+          "hierarchyGroup": {
+            "zh": "其他材料",
+            "en": "Other"
+          },
+          "concept": "富含水合硅酸铝微粒的可塑性天然泥料，湿润时细腻柔软易塑形，风干后收缩变硬发白。",
+          "visualEffect": "湿态泛微弱湿润泥光并留清晰指印刮痕，干态转为粉质哑光土色，质感质朴厚实。"
+        },
+        {
+          "id": "mat-wax",
+          "zh": "蜡",
+          "en": "Wax",
+          "hierarchyGroup": {
+            "zh": "其他材料",
+            "en": "Other"
+          },
+          "concept": "由长链酯类或石蜡烃构成的低熔点固体，质软易刻且具显著半透明次表面光散射特性。",
+          "visualEffect": "表面泛柔和朦胧的油脂微光，强光照射下边缘与薄处透出温润奶油或蜜糖般暖光。"
+        },
+        {
+          "id": "mat-foam",
+          "zh": "泡沫",
+          "en": "Foam",
+          "hierarchyGroup": {
+            "zh": "其他材料",
+            "en": "Other"
+          },
+          "concept": "在高分子或液态基体中引入大量微小闭孔或开孔气泡形成的超轻多孔缓冲结构材料。",
+          "visualEffect": "表面布满密集蜂窝状微孔与柔和漫反射，轮廓松软无锐利高光，视觉极为轻盈。"
+        },
+        {
+          "id": "mat-carbon-fiber",
+          "zh": "碳纤维复合材料",
+          "en": "Carbon-fiber composite",
+          "hierarchyGroup": {
+            "zh": "其他材料",
+            "en": "Other"
+          },
+          "concept": "高模量碳纤维束经编织并与环氧树脂高温复合成型的轻质超高强度工程结构材料。",
+          "visualEffect": "呈深炭黑斜纹或平纹棋盘交错肌理，随视角变换呈现独特黑白明暗交替的科技炫光。"
+        },
+        {
+          "id": "mat-water",
+          "zh": "水",
+          "en": "Water",
+          "hierarchyGroup": {
+            "zh": "其他材料",
+            "en": "Other"
+          },
+          "concept": "无色透明的低黏度液态介质，表面张力平滑，随扰动形成动态波纹、折射与焦散光影。",
+          "visualEffect": "清澈晶莹且具有强烈菲涅尔反射，浅处透底并现波光折射，掠射角呈锐利镜面倒影。"
+        },
+        {
+          "id": "mat-ice",
+          "zh": "冰",
+          "en": "Ice",
+          "hierarchyGroup": {
+            "zh": "其他材料",
+            "en": "Other"
+          },
+          "concept": "液态水低温结晶而成的透明固体，内部常封存冻结气泡、霜晶与应力裂隙，表面可微融泛水。",
+          "visualEffect": "呈清冽微泛冷蓝调的晶莹质感，内部雾状气泡与冰裂折射碎光，表面带冷滑湿润高光。"
+        },
+        {
+          "id": "mat-gel",
+          "zh": "凝胶",
+          "en": "Gel",
+          "hierarchyGroup": {
+            "zh": "其他材料",
+            "en": "Other"
+          },
+          "concept": "三维交联高分子网络锁住大量液体的半固态弹性体，兼具软弹形变与高透光特性。",
+          "visualEffect": "呈现饱满水润、微微颤动的果冻状半透明光泽，表面高光圆润湿亮，内部柔光通透。"
+        }
+      ]
+    },
+    {
+      "id": "textile_construction",
+      "name": {
+        "zh": "织物构造",
+        "en": "Textile Construction"
+      },
+      "layer": "visual_expression",
+      "categoryId": "l4-textile-structure",
+      "type": "H",
+      "secondaryTypes": [
+        "S"
+      ],
+      "exclusiveInScope": true,
+      "applicableScopes": [
+        "outfit",
+        "accessories",
+        "props",
+        "background"
+      ],
+      "defaultScope": "outfit",
+      "entries": [
+        {
+          "id": "tex-woven",
+          "zh": "机织织物",
+          "en": "Woven fabric",
+          "concept": "由经纱与纬纱按一定规律相互垂直交织而成的织物基础构造，结构稳固、横向延伸率较低。",
+          "visualEffect": "布面呈现整齐细密的十字或斜向纱线交错纹路，廓形挺括利落，垂坠线条清晰规整。"
+        },
+        {
+          "id": "tex-knitted",
+          "zh": "针织织物",
+          "en": "Knitted fabric",
+          "concept": "由一根或多根纱线连续弯曲成线圈并相互串套形成的弹性织物构造，透气柔软且贴合身体。",
+          "visualEffect": "细看可见规律排列的V形或弧形线圈纹理，整体质感松软蓬松，弯折处呈圆润柔顺褶皱。"
+        },
+        {
+          "id": "tex-nonwoven",
+          "zh": "非织造织物",
+          "en": "Nonwoven fabric",
+          "concept": "不经纺纱织造，直接将杂乱或定向纤维网通过针刺、热轧或粘合加固而成的片状织物。",
+          "visualEffect": "布面无经纬或线圈规律，呈现均匀散乱的绒絮状或压点状哑光肌理，裁边不易脱散。"
+        },
+        {
+          "id": "tex-braided",
+          "zh": "编结构造",
+          "en": "Braided construction",
+          "concept": "三股或更多纱线、绳股沿对角线方向相互交叉编绕而成的绳带或管状织物结构，抗拉耐折。",
+          "visualEffect": "呈现立体紧凑的斜向交叉绳股纹路，凹凸起伏显著，受光后股线边缘形成连续节奏高光。"
+        },
+        {
+          "id": "tex-mesh",
+          "zh": "网状构造",
+          "en": "Mesh construction",
+          "concept": "纱线交结并刻意留出规则孔隙的镂空织造或经编构造，具备极佳透气性与轻质透视感。",
+          "visualEffect": "表面布满均匀蜂窝或菱形透气网眼，呈现半透叠层视觉，隐约透出底层肌理或光影。"
+        }
+      ]
+    },
+    {
+      "id": "woven_structure",
+      "name": {
+        "zh": "机织组织",
+        "en": "Woven Weave"
+      },
+      "layer": "visual_expression",
+      "categoryId": "l4-textile-structure",
+      "type": "S",
+      "applicableScopes": [
+        "outfit",
+        "accessories",
+        "props"
+      ],
+      "defaultScope": "outfit",
+      "entries": [
+        {
+          "id": "weave-plain",
+          "zh": "平纹组织",
+          "en": "Plain weave",
+          "concept": "经纬纱一上一下交替交织的最基础机织组织，交织点最密集，正反面外观一致且耐磨平整。",
+          "visualEffect": "呈现均匀细密的棋盘格状微点纹理，布面平实爽利，光泽柔和内敛、结构清晰。"
+        },
+        {
+          "id": "weave-twill",
+          "zh": "斜纹组织",
+          "en": "Twill weave",
+          "concept": "经纬纱按错位规律浮长交织形成连续对角斜线的机织组织，比平纹更厚实柔软且抗皱。",
+          "visualEffect": "布面可见清晰连贯的斜向纹脊，呈现方向性微光起伏，如牛仔布或斜纹西装般立体厚实。"
+        },
+        {
+          "id": "weave-satin",
+          "zh": "缎纹组织",
+          "en": "Satin weave",
+          "concept": "经纱或纬纱跨越多根异向纱形成长浮线且交织点分散孤立的组织，最大限度减少表面散射。",
+          "visualEffect": "布面极为平滑致密，反射出连绵流动的强烈丝缎高光，几乎看不出颗粒感交织节点。"
+        },
+        {
+          "id": "weave-jacquard",
+          "zh": "提花组织",
+          "en": "Jacquard weave",
+          "concept": "通过提花机独立控制每根经纱升降，直接在织造过程中将繁复图案织入布身的高级组织。",
+          "visualEffect": "花纹与底布形成丰富的凹凸浮雕层次与明暗光泽反差，色彩沉稳立体、远胜平面印花。"
+        }
+      ]
+    },
+    {
+      "id": "knitted_structure",
+      "name": {
+        "zh": "针织结构",
+        "en": "Knitted Structure"
+      },
+      "layer": "visual_expression",
+      "categoryId": "l4-textile-structure",
+      "type": "S",
+      "secondaryTypes": [
+        "M"
+      ],
+      "exclusiveInScope": false,
+      "applicableScopes": [
+        "outfit",
+        "accessories"
+      ],
+      "defaultScope": "outfit",
+      "entries": [
+        {
+          "id": "knit-jersey",
+          "zh": "平针针织",
+          "en": "Single jersey",
+          "concept": "单面针织而成的最经典平针组织，正面呈纵向顺滑V形线圈柱，反面呈横向波浪弧圈。",
+          "visualEffect": "正面平整细腻、轻薄贴身且具温和微弹垂感，边缘裁剪处呈现标志性的自然卷边效果。"
+        },
+        {
+          "id": "knit-rib",
+          "zh": "罗纹针织",
+          "en": "Rib knit",
+          "concept": "正面线圈纵行与反面线圈纵行交替排列的双面针织结构，拥有极强横向弹力与回缩性。",
+          "visualEffect": "呈现明暗相间、凹凸分明的纵向坑条褶纹，拉伸时凹槽展开，自带利落节奏感与贴身张力。"
+        },
+        {
+          "id": "knit-cable",
+          "zh": "绞花针织",
+          "en": "Cable knit",
+          "concept": "针织过程中将相邻多组线圈纵行交叉移位扭转而成的立体花式结构，显著增加织物厚度。",
+          "visualEffect": "布面隆起麻花辫或绳索状的饱满浮雕纹样，光影对比深邃立体，散发浓厚手工温暖感。"
+        },
+        {
+          "id": "knit-interlock",
+          "zh": "双面针织",
+          "en": "Interlock knit",
+          "concept": "由两组罗纹组织彼此复合交错编织而成的双面针织结构，正反两面均呈平滑细密平针外观。",
+          "visualEffect": "手感厚实软糯且两面皆平整光洁，不卷边、纹理极细密，呈现沉稳利落的垂坠廓形。"
+        }
+      ]
+    },
+    {
+      "id": "textile_surface_structure",
+      "name": {
+        "zh": "织物表面结构",
+        "en": "Textile Surface Structure"
+      },
+      "layer": "visual_expression",
+      "categoryId": "l4-textile-structure",
+      "type": "M",
+      "applicableScopes": [
+        "outfit",
+        "accessories",
+        "props"
+      ],
+      "defaultScope": "outfit",
+      "entries": [
+        {
+          "id": "texsurf-pile",
+          "zh": "绒毛表面",
+          "en": "Pile",
+          "concept": "在织物底布上织入并割断直立绒经或绒纬形成的立体立绒结构，如天鹅绒与灯芯绒。",
+          "visualEffect": "表面覆盖致密直立短绒，正面深邃吸光，掠射边缘泛出华丽丝滑的高亮轮廓光晕。"
+        },
+        {
+          "id": "texsurf-looped-pile",
+          "zh": "毛圈表面",
+          "en": "Looped pile",
+          "concept": "额外毛经在底布表面形成未割断的连续环形线圈，松软蓬松且吸水性与空气层显著增强。",
+          "visualEffect": "表面布满细密圆润的立体小毛圈，如毛巾或卫衣毛圈般蓬松颗粒感强，光影柔和蓬松。"
+        },
+        {
+          "id": "texsurf-brushed-nap",
+          "zh": "起绒表面",
+          "en": "Brushed nap",
+          "concept": "通过钢针滚筒拉毛或起绒工艺将纱线表层纤维挑出，在原本平实织面上覆起一层蓬松绒毛。",
+          "visualEffect": "原有织纹被柔和雾状长短绒毛模糊柔化，呈现出温暖朦胧的法兰绒或磨毛哑光质感。"
+        },
+        {
+          "id": "texsurf-open-mesh",
+          "zh": "开放网眼",
+          "en": "Open mesh",
+          "concept": "孔径宽大清晰、纱线间镂空占比高的开放式网眼表层，强调空气穿透与视觉通透叠搭。",
+          "visualEffect": "网孔边界分明且背景高度可见，产生强烈的透视网格遮罩与轻盈运动或前卫层次感。"
+        },
+        {
+          "id": "texsurf-lace",
+          "zh": "蕾丝结构",
+          "en": "Lace construction",
+          "concept": "以细线通过钩编、梭织或机织在镂空网底上构成繁复花卉或几何纹样的精致通透织物。",
+          "visualEffect": "虚实交错的纤细纹路如剪影般轻盈浮现，透光边缘精致浪漫，尽显细腻华美的层次感。"
+        }
+      ]
+    },
+    {
+      "id": "forming_process",
+      "name": {
+        "zh": "成型工艺（制作工艺）",
+        "en": "Forming Process"
+      },
+      "layer": "visual_expression",
+      "categoryId": "l4-processing-finish",
+      "type": "M",
+      "applicableScopes": [
+        "subject",
+        "props",
+        "accessories",
+        "outfit",
+        "environment"
+      ],
+      "defaultScope": "props",
+      "isProductionProcess": true,
+      "entries": [
+        {
+          "id": "formproc-casting",
+          "zh": "铸造",
+          "en": "Casting",
+          "concept": "将熔融金属或液态浆料注入预制模具型腔，待其冷却凝固脱模以成型复杂三维构件的工艺。",
+          "visualEffect": "器物转角圆润厚实，表面常保留细微砂型颗粒肌理、合模分型线及沉稳浑厚的整体体量感。"
+        },
+        {
+          "id": "formproc-forging",
+          "zh": "锻造",
+          "en": "Forging",
+          "concept": "对加热或常温金属坯料施加反复锤击或压力使其产生塑性变形，细化晶粒并增强内部致密性。",
+          "visualEffect": "呈现紧实有力的金属流线轮廓，表面常留锤击微凹、氧化黑皮或手工锻打的硬朗力量感。"
+        },
+        {
+          "id": "formproc-stamping",
+          "zh": "冲压",
+          "en": "Stamping",
+          "concept": "利用冲床与刚性模具对金属或非金属板材施加瞬间压力，完成落料、折弯或拉伸成型。",
+          "visualEffect": "构件壁厚均匀、折弯弧度规整利落，边缘切口清晰干脆，带有鲜明的批量工业制造特征。"
+        },
+        {
+          "id": "formproc-injection",
+          "zh": "注塑",
+          "en": "Injection molding",
+          "concept": "将熔融热塑性塑料高压注入精密闭合金属模具，快速冷却脱模以大批量生产复杂塑件。",
+          "visualEffect": "表面光洁规整、尺寸极其精确，隐蔽处常伴随细微合模线、浇口痕迹或顶针圆印。"
+        },
+        {
+          "id": "formproc-extrusion",
+          "zh": "挤压",
+          "en": "Extrusion",
+          "concept": "将软化金属或聚合物强力推挤通过特定截面口模，连续产出截面一致的棒材、管材或型材。",
+          "visualEffect": "沿挤出轴线呈现笔直连贯的平行线条与恒定截面轮廓，表面常带极细微的纵向模痕。"
+        },
+        {
+          "id": "formproc-carving",
+          "zh": "雕刻",
+          "en": "Carving",
+          "concept": "使用刀具、凿子或刻刀从石、木、玉等整块基材上逐层剔除多余材料以塑造立体造型的减材工艺。",
+          "visualEffect": "保留清晰锐利的刀锋切面、凿痕转折与深浅起伏的立体浮雕光影，富有人文手工韵味。"
+        },
+        {
+          "id": "formproc-machining",
+          "zh": "切削加工",
+          "en": "Machining",
+          "concept": "借助车床、铣床或CNC精密刀具对坯料进行高速切削、钻孔与铣削，实现微米级公差成型。",
+          "visualEffect": "棱角倒角极其精准锐利，表面常呈规律细密的同心圆车纹或平行刀路铣削金属反光。"
+        },
+        {
+          "id": "formproc-sewing",
+          "zh": "缝制",
+          "en": "Sewing",
+          "concept": "利用针线沿裁片边缘将多块布料或皮革锁边拼接，构建立体服装或软包形态的组装工艺。",
+          "visualEffect": "接缝处呈现整齐连贯的明线针脚、轻微吃势褶皱与贴合边缘的立体拼片结构线。"
+        },
+        {
+          "id": "formproc-weaving",
+          "zh": "编织",
+          "en": "Weaving",
+          "concept": "通过织机或手工将经纬两向纤维、竹篾或藤条按次序交错编结，构建平面或立体片材的工艺。",
+          "visualEffect": "展现节奏分明、纵横咬合的立体交织肌理，交错起伏间形成细腻规整的明暗网格阴影。"
+        },
+        {
+          "id": "formproc-knitting",
+          "zh": "针织成型",
+          "en": "Knitting",
+          "concept": "以棒针、钩针或针织机将连续纱线环环相扣成圈，直接塑造成具弹性的衣片或立体织物。",
+          "visualEffect": "整体呈现连贯柔软的线圈织纹与自然收放的针法肌理，边缘柔顺而富有松弛弹性感。"
+        },
+        {
+          "id": "formproc-felting",
+          "zh": "毡化",
+          "en": "Felting",
+          "concept": "利用羊毛等鳞片纤维在湿热摩擦或倒刺针反复戳刺下的缩绒缠结特性，压实形成致密毡体。",
+          "visualEffect": "表面无织纹接缝，呈浑然一体、厚实绵密的哑光毛毡质感，轮廓圆润柔和且带微绒边。"
+        },
+        {
+          "id": "formproc-3d-printing",
+          "zh": "三维打印",
+          "en": "3D printing",
+          "concept": "依据数字三维模型将熔融耗材、光敏树脂或金属粉末逐层堆积固化成型的增材制造工艺。",
+          "visualEffect": "曲面常带有细密等高线般的逐层堆叠层纹，能呈现传统模具难以实现的镂空晶格奇巧形态。"
+        }
+      ]
+    },
+    {
+      "id": "surface_processing",
+      "name": {
+        "zh": "表面加工",
+        "en": "Surface Processing"
+      },
+      "layer": "visual_expression",
+      "categoryId": "l4-processing-finish",
+      "type": "M",
+      "applicableScopes": [
+        "subject",
+        "skin",
+        "outfit",
+        "accessories",
+        "props",
+        "environment"
+      ],
+      "defaultScope": "props",
+      "tier": "quick",
+      "entries": [
+        {
+          "id": "proc-brushing",
+          "zh": "拉丝加工",
+          "en": "Brushing",
+          "concept": "采用研磨丝轮或砂带沿单一方向擦拭金属或硬质表面，切削出无数密集微细平行划槽。",
+          "visualEffect": "形成丝绸般细腻的定向拉丝纹理，高光沿垂直于拉丝方向拉伸为柔和丝带状金属光泽。"
+        },
+        {
+          "id": "proc-polishing",
+          "zh": "抛光加工",
+          "en": "Polishing",
+          "concept": "通过逐级细化的磨料与抛光轮消除表面微观凹凸，使粗糙度降至极低以逼近光学平滑。",
+          "visualEffect": "表面光可鉴人、倒影锐利清晰，色彩更显深邃饱满，边缘高光如刀锋般明亮集中。"
+        },
+        {
+          "id": "proc-frosting",
+          "zh": "磨砂处理",
+          "en": "Frosting",
+          "concept": "以化学酸蚀或细微研磨在玻璃、金属或塑料表层制造极细均匀微凹，使入射光发生漫散射。",
+          "visualEffect": "呈现如霜雪覆盖般的细腻朦胧半哑光雾面，透明基材则转为柔化背景轮廓的透光磨砂感。"
+        },
+        {
+          "id": "proc-sandblasting",
+          "zh": "喷砂处理",
+          "en": "Sandblasting",
+          "concept": "利用压缩空气高速喷射细砂、玻璃珠或金刚砂撞击基材表面，形成均匀无方向性的微坑肌理。",
+          "visualEffect": "表面呈干爽细腻的微颗粒哑光质感，高光柔和均匀散开，消除原有加工刀痕与刺眼反光。"
+        },
+        {
+          "id": "proc-hammering",
+          "zh": "锤击加工",
+          "en": "Hammering",
+          "concept": "使用不同形状圆头锤反复敲击延展性金属板面，留下密集交错的微凹浅坑与手工锻造张力。",
+          "visualEffect": "表面布满鱼鳞状起伏的微小曲面，光线在众多锤印间折射出细碎灵动的波光闪耀效果。"
+        },
+        {
+          "id": "proc-etching",
+          "zh": "表面蚀刻",
+          "en": "Etching",
+          "concept": "借助防蚀保护层与化学腐蚀液或激光在金属、玻璃表面选择性侵蚀出精密微凹图文或肌理。",
+          "visualEffect": "刻蚀区呈较深哑光微凹，与未蚀刻光洁底面形成清晰锐利的明暗反差和精致微雕层次。"
+        },
+        {
+          "id": "proc-embossing",
+          "zh": "浮雕压花",
+          "en": "Embossing",
+          "concept": "通过凹凸对压模具在纸张、皮革或金属薄片背面顶压，使图案高于基准平面形成阳文浮雕。",
+          "visualEffect": "局部图案饱满隆起，侧光照射下受光面亮起、背光边投下清晰细影，立体触感鲜明。"
+        },
+        {
+          "id": "proc-debossing",
+          "zh": "压凹加工",
+          "en": "Debossing",
+          "concept": "利用模具从正面直接向皮革、厚纸或软质表面压印，使文字或纹样低于周围表面形成阴文凹陷。",
+          "visualEffect": "纹样向内深陷并形成内敛深邃的凹槽暗影，四周边缘略微圆润收口，质感低调克制。"
+        }
+      ]
+    },
+    {
+      "id": "surface_coating",
+      "name": {
+        "zh": "表面涂层",
+        "en": "Surface Coating"
+      },
+      "layer": "visual_expression",
+      "categoryId": "l4-processing-finish",
+      "type": "M",
+      "applicableScopes": [
+        "subject",
+        "skin",
+        "outfit",
+        "accessories",
+        "props",
+        "environment"
+      ],
+      "defaultScope": "props",
+      "tier": "quick",
+      "entries": [
+        {
+          "id": "coat-glazing",
+          "zh": "施釉涂层",
+          "en": "Glazing",
+          "concept": "在陶瓷坯体表面涂敷硅酸盐矿料并经高温熔融烧结而成的致密玻璃质防水表层。",
+          "visualEffect": "呈现晶莹温润的玻璃态釉光，边缘与积釉处色泽加深，常带自然流釉或微细开片。"
+        },
+        {
+          "id": "coat-varnishing",
+          "zh": "清漆涂层",
+          "en": "Varnishing",
+          "concept": "在木材、油画或纸品表层涂覆透明树脂或干性油膜，隔绝水气氧化而不遮盖原有底纹。",
+          "visualEffect": "底层木纹与色彩更显深沉饱和，表层泛出清透温润的湿亮感或柔和半哑罩光。"
+        },
+        {
+          "id": "coat-paint",
+          "zh": "喷漆涂层",
+          "en": "Paint coating",
+          "concept": "通过喷涂或刷涂将含颜料与成膜树脂的涂料覆盖于基材表面，形成完整遮盖色层与防护膜。",
+          "visualEffect": "完全遮蔽基材原色，展现饱满均匀的纯色或金属漆面，边缘偶见漆膜厚度与微橘皮。"
+        },
+        {
+          "id": "coat-plating",
+          "zh": "镀层",
+          "en": "Plating",
+          "concept": "利用电镀或化学沉积在基材表面附着一层极薄的异种金属覆层（如铬、金、镍）以防锈增亮。",
+          "visualEffect": "赋予非贵金属或塑件逼真的镜面或拉丝金属反光，高光冷峻均匀且与底材色泽迥异。"
+        },
+        {
+          "id": "coat-anodizing",
+          "zh": "阳极氧化",
+          "en": "Anodizing",
+          "concept": "通过电解使铝、钛等金属表层自身原位生长出致密多孔氧化膜并可封孔着色，与基材一体不脱落。",
+          "visualEffect": "展现细腻如丝缎的彩色金属哑光，保留底层金属微闪同时呈现均匀高级的雾面质感。"
+        },
+        {
+          "id": "coat-enameling",
+          "zh": "搪瓷涂层",
+          "en": "Enameling",
+          "concept": "将无机玻璃质瓷釉粉涂覆于铁、铜等金属坯体后经800°C以上高温烧融牢固结合的珐琅工艺。",
+          "visualEffect": "兼具金属硬朗胎骨与厚润饱满的陶瓷般高光泽色彩，边缘色泽圆润并易在撞击处露底。"
+        },
+        {
+          "id": "coat-gilding",
+          "zh": "金箔覆层",
+          "en": "Gilding",
+          "concept": "将锤打至微米级厚度的极薄金箔或金属箔以胶漆贴覆于木、石、画布表面的传统装饰覆层。",
+          "visualEffect": "透出底层微细凹凸的华贵暖金光泽，表面可见细微箔片接缝、微皱与岁月磨露的底色。"
+        }
+      ]
+    },
+    {
+      "id": "coating_coverage",
+      "name": {
+        "zh": "涂层存在状态",
+        "en": "Coating Coverage"
+      },
+      "layer": "visual_expression",
+      "categoryId": "l4-processing-finish",
+      "type": "S",
+      "applicableScopes": [
+        "subject",
+        "props",
+        "accessories",
+        "environment"
+      ],
+      "defaultScope": "props",
+      "description": "未指定涂层与明确裸露无涂层严格区分。",
+      "entries": [
+        {
+          "id": "cov-exposed",
+          "zh": "裸露基材（明确无涂层）",
+          "en": "Exposed substrate",
+          "concept": "基材表层未施加任何漆膜、釉层或镀层，直接以原始材料本貌暴露于空气与光线中。",
+          "visualEffect": "完整显露原材本真的色泽、孔隙与天然肌理，高光与氧化痕迹未经人工薄膜修饰。"
+        },
+        {
+          "id": "cov-partial",
+          "zh": "局部涂层覆盖",
+          "en": "Partial coating",
+          "concept": "涂层仅覆盖器物特定区域或因设计留白、自然磨耗而局部缺失，形成覆层与裸材共存状态。",
+          "visualEffect": "画面在光洁涂覆区与粗朴裸露基材之间形成鲜明的光泽、色差与边界落差对比。"
+        },
+        {
+          "id": "cov-full",
+          "zh": "完整涂层覆盖",
+          "en": "Full coating",
+          "concept": "表层涂层均匀连续地包裹对象全部可见表面，完全密封隔绝内部基材与外界接触。",
+          "visualEffect": "整体视觉高度统一连贯，色彩与反光特征由外层涂膜主导，不见底层原材外露。"
+        }
+      ]
+    },
+    {
+      "id": "surface_roughness",
+      "name": {
+        "zh": "表面粗糙程度",
+        "en": "Surface Roughness"
+      },
+      "layer": "visual_expression",
+      "categoryId": "l4-surface-visual",
+      "type": "O",
+      "applicableScopes": [
+        "subject",
+        "skin",
+        "outfit",
+        "accessories",
+        "props",
+        "environment"
+      ],
+      "defaultScope": "subject",
+      "tier": "quick",
+      "entries": [
+        {
+          "id": "rough-ultra-smooth",
+          "zh": "极平滑表面",
+          "en": "Ultra-smooth",
+          "concept": "表面微观起伏接近光学级平整，几乎不存在可感知的机械划痕或颗粒凹凸阻尼。",
+          "visualEffect": "光线反射高度集中锐利，高光边缘紧致无散晕，呈现冰面或光学镜片般极致顺滑感。"
+        },
+        {
+          "id": "rough-smooth",
+          "zh": "平滑表面",
+          "en": "Smooth",
+          "concept": "经过精细打磨或精密模塑的平整表层，手感顺滑流畅，仅存极微弱的天然或加工微纹。",
+          "visualEffect": "明暗过渡干净柔和，高光形态规整清晰，无明显颗粒杂点干扰表面整体质感。"
+        },
+        {
+          "id": "rough-slightly",
+          "zh": "微粗糙表面",
+          "en": "Slightly rough",
+          "concept": "表层存在细微均匀的微米级颗粒或浅淡纹理，轻触可感轻微阻尼与干爽砂感。",
+          "visualEffect": "高光边界开始温和发散，斜射光下浮现细腻沙粒或蛋壳般的轻微起伏肌理。"
+        },
+        {
+          "id": "rough-rough",
+          "zh": "粗糙表面",
+          "en": "Rough",
+          "concept": "表面具有肉眼清晰可辨的凹凸颗粒、粗纤维或加工痕迹，对入射光线产生显著漫散射。",
+          "visualEffect": "高光宽泛暗淡且破碎，侧光下凹凸微影密集交错，视觉显得粗犷质朴且富有摩擦力。"
+        },
+        {
+          "id": "rough-very-rough",
+          "zh": "极粗糙表面",
+          "en": "Very rough",
+          "concept": "表层呈剧烈不规则的深坑、粗骨料、尖锐裂面或未修整自然断口，凹凸起伏幅度极大。",
+          "visualEffect": "几乎不产生连贯高光，表面充斥强烈明暗投影与锯齿状轮廓边缘，质感极度粗粝原始。"
+        }
+      ]
+    },
+    {
+      "id": "surface_gloss",
+      "name": {
+        "zh": "表面光泽",
+        "en": "Surface Gloss"
+      },
+      "layer": "visual_expression",
+      "categoryId": "l4-surface-visual",
+      "type": "O",
+      "applicableScopes": [
+        "subject",
+        "skin",
+        "outfit",
+        "accessories",
+        "props",
+        "environment"
+      ],
+      "defaultScope": "subject",
+      "tier": "quick",
+      "entries": [
+        {
+          "id": "gloss-ultra-matte",
+          "zh": "极哑光",
+          "en": "Ultra-matte",
+          "concept": "微观结构极强吸收并全方位漫散射入射光，镜面反射率近乎为零的极致无光表面。",
+          "visualEffect": "完全没有高光亮点，色面深沉粉润如天鹅绒或黑板漆，物体轮廓与明暗纯粹柔和。"
+        },
+        {
+          "id": "gloss-matte",
+          "zh": "哑光",
+          "en": "Matte",
+          "concept": "以均匀漫反射为主导的低反射表面，仅在极大掠射角下浮现极其微弱柔和的边缘微光。",
+          "visualEffect": "整体柔和不反光、无刺眼亮点，色彩沉静内敛且细节易读，呈现温雅克制的哑面观感。"
+        },
+        {
+          "id": "gloss-semi",
+          "zh": "半光泽",
+          "en": "Semi-gloss",
+          "concept": "介于哑光与亮光之间的均衡反光表层，漫反射与柔和镜面反射并存，近似丝绸或蛋壳光泽。",
+          "visualEffect": "受光曲面泛起宽阔柔润的丝缎光泽带，高光温和舒展而不刺眼，既显质感又不显油腻。"
+        },
+        {
+          "id": "gloss-glossy",
+          "zh": "光泽",
+          "en": "Glossy",
+          "concept": "表面光洁度较高，具备明显且集中的镜面反射分量，能够清晰映出光源轮廓与环境明暗。",
+          "visualEffect": "曲面呈现明亮利落的白色或金属高光块，色彩显得更深邃鲜活，表面富有精致光洁感。"
+        },
+        {
+          "id": "gloss-high",
+          "zh": "高光泽",
+          "en": "High-gloss",
+          "concept": "经顶级抛光或厚清漆罩面的超高反射率表层，强镜面反射近乎主导表面视觉表现。",
+          "visualEffect": "高光极其刺目锐利如钢琴烤漆或湿润水膜，能清晰倒映周边环境光影，视觉华丽抢眼。"
+        }
+      ]
+    },
+    {
+      "id": "reflection_clarity",
+      "name": {
+        "zh": "镜面反射清晰度",
+        "en": "Reflection Clarity"
+      },
+      "layer": "visual_expression",
+      "categoryId": "l4-surface-visual",
+      "type": "O",
+      "applicableScopes": [
+        "subject",
+        "skin",
+        "accessories",
+        "props",
+        "environment"
+      ],
+      "defaultScope": "subject",
+      "entries": [
+        {
+          "id": "refl-blurred",
+          "zh": "模糊反射",
+          "en": "Blurred reflections",
+          "concept": "因微表面法线角度分散，环境光虽形成微弱反光但反射影像被大幅打散失焦。",
+          "visualEffect": "表面仅隐约感知环境色调冷暖与模糊亮斑，完全无法辨认倒映物体的具体形状轮廓。"
+        },
+        {
+          "id": "refl-soft",
+          "zh": "柔和反射",
+          "en": "Soft reflections",
+          "concept": "表层微粗糙度适中，将周边景物反射成边缘柔化、带有奶油般雾化过渡的朦胧倒影。",
+          "visualEffect": "能辨出光源与大块环境色块的位置走向，但轮廓边缘柔和扩散，充满温润柔和的层次。"
+        },
+        {
+          "id": "refl-sharp",
+          "zh": "清晰反射",
+          "en": "Sharp reflections",
+          "concept": "表层高度平整，反射光线保持良好相干性，能将环境物体与高光边界清晰投射于表面。",
+          "visualEffect": "倒映出的窗户、人影或光源边缘干脆分明，反差鲜明，赋予物体极高的精致度与通透感。"
+        },
+        {
+          "id": "refl-mirror",
+          "zh": "镜面反射",
+          "en": "Mirror-like reflections",
+          "concept": "接近理想光学平面的无畸变全镜面反射状态，反射率与成像保真度达到极致。",
+          "visualEffect": "表面宛如银镜般纤毫毕现地复刻周围世界，甚至令物体自身固有色几乎完全隐于倒影之中。"
+        }
+      ]
+    },
+    {
+      "id": "optical_translucency",
+      "name": {
+        "zh": "透光外观",
+        "en": "Translucency"
+      },
+      "layer": "visual_expression",
+      "categoryId": "l4-surface-visual",
+      "type": "O",
+      "applicableScopes": [
+        "subject",
+        "skin",
+        "outfit",
+        "accessories",
+        "props",
+        "environment"
+      ],
+      "defaultScope": "props",
+      "tier": "quick",
+      "entries": [
+        {
+          "id": "trans-opaque",
+          "zh": "不透明",
+          "en": "Opaque",
+          "concept": "入射光线在表面被完全反射或于表层极浅处即被吸收，无法穿透材质内部向后传播。",
+          "visualEffect": "实体感厚重扎实，完全遮挡背后景物与阴影，体量轮廓纯粹由外表面明暗交界线界定。"
+        },
+        {
+          "id": "trans-translucent",
+          "zh": "半透明",
+          "en": "Translucent",
+          "concept": "允许部分光线穿透材质但途中经内部微粒或磨砂表面反复散射，透光而不清晰成像。",
+          "visualEffect": "呈现朦胧柔和的透光辉晕，背后轮廓虚化如隔霜雾，背光时薄处泛起温润通透亮边。"
+        },
+        {
+          "id": "trans-transparent",
+          "zh": "透明",
+          "en": "Transparent",
+          "concept": "内部介质高度均质纯净，可见光可几乎无散射地直线或按折射规律直接穿透整体。",
+          "visualEffect": "清澈剔透地显现背后景物与内部结构，主要依靠边缘折射扭曲与表面高光勾勒形体。"
+        }
+      ]
+    },
+    {
+      "id": "optical_phenomena",
+      "name": {
+        "zh": "光学现象",
+        "en": "Optical Phenomena"
+      },
+      "layer": "visual_expression",
+      "categoryId": "l4-surface-visual",
+      "type": "M",
+      "applicableScopes": [
+        "subject",
+        "skin",
+        "outfit",
+        "accessories",
+        "props",
+        "environment"
+      ],
+      "defaultScope": "subject",
+      "entries": [
+        {
+          "id": "phen-anisotropic",
+          "zh": "各向异性反射",
+          "en": "Anisotropic reflection",
+          "concept": "由密集定向微沟槽（如拉丝金属、唱片纹、丝绸纤维）引起的方向相关性非对称镜面反射。",
+          "visualEffect": "高光不再呈圆斑，而是垂直于纹理方向拉伸成细长灵动的丝带状、扇形或蝴蝶结状光斑。"
+        },
+        {
+          "id": "phen-sss",
+          "zh": "次表面散射",
+          "en": "Subsurface scattering",
+          "aliases": [
+            "SSS"
+          ],
+          "concept": "光线射入半透明材质表层后在内部经历多次散射，再从邻近不同位置透出的次表面光学现象。",
+          "visualEffect": "皮肤、玉石、蜡质等在逆光与明暗交界处透出柔和温暖的内部微光，消除生硬死黑阴影。"
+        },
+        {
+          "id": "phen-refraction",
+          "zh": "折射",
+          "en": "Refraction",
+          "concept": "光线跨越空气与玻璃、水等不同折射率介质界面时传播方向发生偏折的几何光学现象。",
+          "visualEffect": "透过透明物体观察到的背景线条产生错位、放大、倒置或边缘压缩变形，增强真实厚度感。"
+        },
+        {
+          "id": "phen-dispersion",
+          "zh": "色散",
+          "en": "Dispersion",
+          "concept": "同一透明介质对不同波长色光折射率各异，导致复色白光经棱镜或刻面折射后分解为光谱。",
+          "visualEffect": "在钻石、水晶切面边缘或水滴高光处绽放出红橙黄绿蓝紫渐变的锐利彩虹色边与火彩。"
+        },
+        {
+          "id": "phen-iridescence",
+          "zh": "虹彩",
+          "en": "Iridescence",
+          "concept": "由肥皂泡、油膜、甲虫鞘翅等微纳米薄膜或光栅结构产生光波干涉，随视角剧烈变色的结构色。",
+          "visualEffect": "表面流转出青紫、品红、翠绿等高饱和金属彩虹渐变，视线或光源微动即刻炫目变幻。"
+        },
+        {
+          "id": "phen-pearlescence",
+          "zh": "珠光",
+          "en": "Pearlescence",
+          "concept": "多层半透明微晶片（如珍珠层或云母片）对光线进行多重浅层反射与柔和干涉产生的温润晕彩。",
+          "visualEffect": "在柔和基底上浮现细腻含蓄的粉白、香槟或淡青色柔雾晕光，比虹彩更温雅圆润、不张扬。"
+        },
+        {
+          "id": "phen-fluorescence",
+          "zh": "荧光",
+          "en": "Fluorescence",
+          "concept": "材料吸收紫外线或短波蓝光后瞬时激发并重新发射出更长波长可见光的光致发光效应。",
+          "visualEffect": "在强光或紫外暗光下迸发出超高明度、近乎溢出常规色域的霓虹亮绿、荧光橙或电光粉。"
+        },
+        {
+          "id": "phen-emission",
+          "zh": "自发光",
+          "en": "Emission",
+          "concept": "物体自身通过热辐射、电致发光或化学能主动向外辐射可见光子，无需依赖外部光源照明。",
+          "visualEffect": "主体本身成为明亮发光体，核心亮度逼近纯白并向周围环境投射色彩光晕与真实照亮效应。"
+        },
+        {
+          "id": "phen-clearcoat",
+          "zh": "透明涂层反射",
+          "en": "Clear-coat reflection",
+          "concept": "在彩色底漆、碳纤维或木材上方覆加一层独立透明高光罩层，形成表层与底层双层叠加反射。",
+          "visualEffect": "底层固有色泽与纹理清晰可见，同时最表层独立浮现一层锐利通透的白色镜面反射高光。"
+        }
+      ]
+    },
+    {
+      "id": "surface_texture",
+      "name": {
+        "zh": "表面肌理",
+        "en": "Surface Texture"
+      },
+      "layer": "visual_expression",
+      "categoryId": "l4-surface-visual",
+      "type": "M",
+      "applicableScopes": [
+        "subject",
+        "skin",
+        "outfit",
+        "accessories",
+        "props",
+        "environment",
+        "background"
+      ],
+      "defaultScope": "subject",
+      "entries": [
+        {
+          "id": "stex-smooth",
+          "zh": "光滑肌理",
+          "en": "Smooth surface",
+          "concept": "表面连续平整、缺乏明显颗粒或凹凸图案干扰的无肌理均质形态。",
+          "visualEffect": "光线顺滑流过曲面，明暗渐变洁净利落，突出物体本身的几何造型与纯粹色彩光泽。"
+        },
+        {
+          "id": "stex-fine-grain",
+          "zh": "细颗粒肌理",
+          "en": "Fine grain",
+          "concept": "由极其细小均匀的砂粒、微孔或皮革细毛孔紧密排列构成的细腻颗粒状微表面肌理。",
+          "visualEffect": "近观可见匀称致密的细沙点状微起伏，远看则化为温润柔滑且富有触感深度的细腻雾面。"
+        },
+        {
+          "id": "stex-coarse-grain",
+          "zh": "粗颗粒肌理",
+          "en": "Coarse grain",
+          "concept": "由较大碎石、粗砂或松散矿物颗粒构成的高起伏粗犷颗粒肌理，孔隙与凸粒均清晰显著。",
+          "visualEffect": "表面斑驳粗砺，细小颗粒各自投下清晰微影，呈现极具原始野性与厚重触感的凹凸面。"
+        },
+        {
+          "id": "stex-fibrous",
+          "zh": "纤维纹理",
+          "en": "Fibrous texture",
+          "concept": "由细长丝束、植物茎丝或动物毛纤维沿定向或交错方式紧密聚拢排布形成的丝缕肌理。",
+          "visualEffect": "表面显现清晰细密的线性丝绒走向，光影沿纤维排布产生丝状明暗波动与柔韧编织感。"
+        },
+        {
+          "id": "stex-wood-grain",
+          "zh": "木纹",
+          "en": "Wood grain",
+          "concept": "树木年轮、木纤维与导管随切割方向自然显露出的平行直纹、山峰纹或年轮漩涡肌理。",
+          "visualEffect": "展现冷暖交错的流线型有机条纹与细微导管凹痕，自然韵律丰富且富有人文温润气息。"
+        },
+        {
+          "id": "stex-mineral-veining",
+          "zh": "矿物脉纹",
+          "en": "Mineral veining",
+          "concept": "岩石形成过程中由不同矿物质沿地质裂隙填充结晶形成的网状或流动带状天然石脉。",
+          "visualEffect": "浅深石底中穿插不规则分叉的冰裂或流云般矿脉线条，赋予石材大气华贵的天然肌理。"
+        },
+        {
+          "id": "stex-brushed-grain",
+          "zh": "拉丝纹",
+          "en": "Directional brushed grain",
+          "concept": "由定向机械研磨或钢丝刷擦拭留下的密集平行直线或同心圆丝状微划痕肌理。",
+          "visualEffect": "呈现规整锐利的金属拉丝线条，与光源方向呼应出细腻拉长的科技感丝绸光泽。"
+        },
+        {
+          "id": "stex-hammered",
+          "zh": "锤纹",
+          "en": "Hammered texture",
+          "concept": "表面密布手工或机械锤打形成的大小相近、边界相连的多面体浅凹坑肌理。",
+          "visualEffect": "布满手工敲击的波浪状微凹面，受光后呈现碎钻般交错明暗跳动的温润工艺闪光。"
+        },
+        {
+          "id": "stex-pitted",
+          "zh": "点蚀纹",
+          "en": "Pitted texture",
+          "concept": "因铸造气孔、火山冷却、局部腐蚀或风化剥蚀而在表层留下的星点状凹坑与麻点肌理。",
+          "visualEffect": "原本平整的表面点缀着深浅不一的暗影小坑，打破光滑单调感并强化沧桑粗砺细节。"
+        },
+        {
+          "id": "stex-craquelure",
+          "zh": "龟裂纹",
+          "en": "Craquelure",
+          "aliases": [
+            "冰裂纹",
+            "开片"
+          ],
+          "concept": "陶瓷釉面因胎釉膨胀系数差异或古老油画颜料层干燥收缩形成的细密网状龟裂纹理。",
+          "visualEffect": "表层纵横交错着蜘蛛网或冰裂般的纤细纹路，积淀微尘或沁色后极具古典岁月雅韵。"
+        },
+        {
+          "id": "stex-wrinkled",
+          "zh": "褶皱纹",
+          "en": "Wrinkled texture",
+          "concept": "柔性薄膜、织物、老旧皮革或表皮经挤压弯折、收缩失水形成的连续起伏折皱肌理。",
+          "visualEffect": "表面呈现纵横交叠的软质波脊与深浅折谷，明暗转折密集生动，极富柔软与沧桑感。"
+        },
+        {
+          "id": "stex-scaly",
+          "zh": "鳞片纹",
+          "en": "Scaly texture",
+          "concept": "类似鱼鳞、爬行动物甲片或松果苞片般逐片叠压、规律排布的片状覆盖表面肌理。",
+          "visualEffect": "片片相扣的弧形边缘在光线下形成重复节奏的立体阶梯阴影，兼具防护硬朗与奇幻质感。"
+        },
+        {
+          "id": "stex-grooved",
+          "zh": "凹槽纹",
+          "en": "Grooved texture",
+          "concept": "在表面切削、压制或雕凿出连续平行或规则走向的条形凹槽与槽沟所构成的线性肌理。",
+          "visualEffect": "深邃利落的凹槽暗线与高亮槽脊交替排布，强化方向引导感、防滑触感与精密机械韵律。"
+        },
+        {
+          "id": "stex-raised",
+          "zh": "凸起纹",
+          "en": "Raised texture",
+          "concept": "局部点状、条状或浮雕形态高于基底平面隆起形成的正向凸起触觉肌理。",
+          "visualEffect": "隆起边缘受光提亮并在背光侧拉出清晰投影，表面节奏醒目且立体浮凸感强烈。"
+        }
+      ]
+    },
+    {
+      "id": "texture_scale",
+      "name": {
+        "zh": "肌理尺度",
+        "en": "Texture Scale"
+      },
+      "layer": "visual_expression",
+      "categoryId": "l4-surface-visual",
+      "type": "O",
+      "applicableScopes": [
+        "subject",
+        "skin",
+        "outfit",
+        "props",
+        "environment"
+      ],
+      "defaultScope": "subject",
+      "entries": [
+        {
+          "id": "tscale-micro",
+          "zh": "微观肌理",
+          "en": "Microtexture",
+          "concept": "处于微米至亚毫米级的极细表面肌理，需凑近微距端详才可辨识单个起伏单元。",
+          "visualEffect": "中远景下化为均匀柔润的光泽调节层，仅在极近特写时展现令人惊叹的精细微孔或绒感。"
+        },
+        {
+          "id": "tscale-fine",
+          "zh": "细密肌理",
+          "en": "Fine texture",
+          "concept": "颗粒、纹路或针脚细密紧凑的小尺度肌理，单个单元约毫米级且排列高密度。",
+          "visualEffect": "表面显得精致匀称、细腻克制，近距离即可赏玩清晰纹路而不会破坏主体整体廓形。"
+        },
+        {
+          "id": "tscale-medium",
+          "zh": "中等肌理",
+          "en": "Medium-scale texture",
+          "concept": "常规距离下清晰可辨、起伏尺寸适中的标准尺度肌理，兼顾表面细节与视觉平衡。",
+          "visualEffect": "肌理形态与明暗起伏直观明了，既提供扎实的材质辨识度又不喧宾夺主。"
+        },
+        {
+          "id": "tscale-coarse",
+          "zh": "粗大肌理",
+          "en": "Coarse texture",
+          "concept": "纹理单元宽大显著、凹凸落差深厚的大尺度粗放肌理，远观依然清晰醒目。",
+          "visualEffect": "表面呈现强烈厚重的区块感与大块明暗阴影，甚至直接改变物体的剪影轮廓起伏。"
+        }
+      ]
+    },
+    {
+      "id": "wear_level",
+      "name": {
+        "zh": "磨损程度",
+        "en": "Wear Level"
+      },
+      "layer": "visual_expression",
+      "categoryId": "l4-surface-visual",
+      "type": "O",
+      "applicableScopes": [
+        "subject",
+        "outfit",
+        "accessories",
+        "props",
+        "environment"
+      ],
+      "defaultScope": "props",
+      "entries": [
+        {
+          "id": "wear-pristine",
+          "zh": "完好全新",
+          "en": "Pristine",
+          "concept": "刚刚出厂或妥善封存的崭新无损状态，不存在任何使用摩擦、磕碰或环境侵蚀痕迹。",
+          "visualEffect": "棱角锋利完好、色泽纯净饱满、表面洁净无瑕，散发精致无染的全新工业或典藏气质。"
+        },
+        {
+          "id": "wear-light",
+          "zh": "轻度磨损",
+          "en": "Light wear",
+          "concept": "经过短暂正常使用后留下的轻微磨合痕迹，仅限于常触碰边角出现细微抛亮或浅淡擦痕。",
+          "visualEffect": "整体依旧整洁完好，细微处多了一份自然的生活气息与温润不僵硬的真实使用感。"
+        },
+        {
+          "id": "wear-moderate",
+          "zh": "中度磨损",
+          "en": "Moderate wear",
+          "concept": "长期频繁使用形成的明显损耗状态，边缘漆面磨褪、常见划痕、局部变色与轻度积垢并存。",
+          "visualEffect": "表面光影与色泽不再均质，边角泛出底层原材微光，叙事感与年代真实度显著增强。"
+        },
+        {
+          "id": "wear-heavy",
+          "zh": "重度磨损",
+          "en": "Heavy wear",
+          "concept": "历经严苛环境或漫长岁月深度消耗的重度陈旧状态，大面积掉漆、深划痕、锈斑与变形交织。",
+          "visualEffect": "原有光洁表层大幅残缺斑驳，肌理层次粗砺沧桑，强烈传达久经风霜的厚重历史感。"
+        },
+        {
+          "id": "wear-damaged",
+          "zh": "严重破损",
+          "en": "Severely damaged",
+          "concept": "遭受剧烈冲击、撕裂、朽坏或结构解体后的严重残损状态，功能完整性与外廓均遭破坏。",
+          "visualEffect": "呈现显著缺口、断裂茬口、大块剥落与扭曲坍塌轮廓，视觉冲击强烈且极具废墟衰败感。"
+        }
+      ]
+    },
+    {
+      "id": "surface_aging",
+      "name": {
+        "zh": "表面老化状态",
+        "en": "Surface Aging & Weathering"
+      },
+      "layer": "visual_expression",
+      "categoryId": "l4-surface-visual",
+      "type": "M",
+      "applicableScopes": [
+        "subject",
+        "outfit",
+        "accessories",
+        "props",
+        "environment"
+      ],
+      "defaultScope": "props",
+      "entries": [
+        {
+          "id": "age-scratches",
+          "zh": "划痕",
+          "en": "Scratches",
+          "concept": "硬物擦刮表面形成的细长浅表或深层线性刻痕，常切穿表层涂层或氧化膜暴露内部新材。",
+          "visualEffect": "表面散布杂乱或定向的锐利细亮线与微暗槽，金属上尤为反光醒目，立刻增添真实磨损感。"
+        },
+        {
+          "id": "age-peeling",
+          "zh": "剥落",
+          "en": "Peeling",
+          "concept": "漆膜、镀层、壁纸或表皮因老化失粘、受潮膨胀而起翘翻卷并与底层基材脱离的现象。",
+          "visualEffect": "破碎卷曲的残片边缘投下鲜明立体暗影，露出下方色差迥异的斑驳底材，层次戏剧感十足。"
+        },
+        {
+          "id": "age-cracks",
+          "zh": "裂纹",
+          "en": "Cracks",
+          "concept": "材料因干燥收缩、冷热应力或外力超载产生的结构性开裂隙缝，深浅与走向多变。",
+          "visualEffect": "呈树枝状或折线形深黑裂口切割平滑表面，边缘微翘锐利，传达干涸、脆弱或岁月压迫感。"
+        },
+        {
+          "id": "age-oxidation",
+          "zh": "氧化",
+          "en": "Oxidation",
+          "concept": "金属或有机表层与空气中氧气及水汽缓慢反应生成致密暗淡氧化膜的普遍化学老化过程。",
+          "visualEffect": "原本光亮的表面蒙上一层沉郁发暗的灰雾或暗褐失光层，高光收敛、色泽转为深沉古旧。"
+        },
+        {
+          "id": "age-rust",
+          "zh": "锈蚀",
+          "en": "Rust",
+          "concept": "铁及含铁合金在潮湿富氧环境中氧化生成的疏松多孔含水氧化铁（铁锈）粉化侵蚀层。",
+          "visualEffect": "呈现赤褐、锈橙与暗红交织的粗糙粉状结痂，完全吸光并常沿缝隙向下拖出锈水泪痕。"
+        },
+        {
+          "id": "age-patina",
+          "zh": "铜绿包浆",
+          "en": "Patina",
+          "concept": "铜器长期氧化形成的碱式碳酸铜青绿保护膜，或皮革木器经岁月摩挲生成的温润包浆表层。",
+          "visualEffect": "在暗褐底色上覆起优雅粉绿铜锈，或于高频触碰棱角泛出深邃柔润的古董琥珀光泽。"
+        },
+        {
+          "id": "age-fading",
+          "zh": "褪色",
+          "en": "Fading",
+          "concept": "染料或颜料分子长期暴露于紫外线日晒与反复洗刷下发生光化学分解，导致色彩饱和度流失。",
+          "visualEffect": "受光突出的阳面色调泛白发灰、明度升高，与阴面缝隙保留的深原色形成柔和自然渐变。"
+        },
+        {
+          "id": "age-dust",
+          "zh": "积尘",
+          "en": "Dust",
+          "concept": "空气中细微灰尘微粒受重力与静电长期沉积于朝上平面及缝隙角落形成的松散粉尘覆层。",
+          "visualEffect": "在物体顶部与凹槽蒙上灰白朦胧的柔雾层，大幅压低固有色对比度并削弱原有表面反光。"
+        },
+        {
+          "id": "age-stains",
+          "zh": "污渍",
+          "en": "Stains",
+          "concept": "油脂、水渍、墨汁、茶垢或潮霉渗入多孔表面或干涸残留后难以彻底清除的局部变色斑痕。",
+          "visualEffect": "呈现边缘深浅晕染、形状不规则的暗黄或深褐污斑，瞬间打破洁净感并强化日常沧桑氛围。"
+        },
+        {
+          "id": "age-corrosion",
+          "zh": "腐蚀",
+          "en": "Corrosion",
+          "concept": "材料受酸碱盐雾或电化学侵蚀发生不可逆溶解剥蚀，表面呈现蜂窝溃烂与盐霜析出。",
+          "visualEffect": "金属或石面出现苍白结晶盐霜、发绿溃斑与凹凸不平的侵蚀坑洞，散发衰败毁损质感。"
+        }
+      ]
+    },
+    {
+      "id": "material_flexibility",
+      "name": {
+        "zh": "柔性程度",
+        "en": "Flexibility"
+      },
+      "layer": "visual_expression",
+      "categoryId": "l4-material-mechanics",
+      "type": "O",
+      "applicableScopes": [
+        "subject",
+        "outfit",
+        "props"
+      ],
+      "defaultScope": "outfit",
+      "entries": [
+        {
+          "id": "flex-rigid",
+          "zh": "刚性",
+          "en": "Rigid",
+          "concept": "弹性模量极高、受力时几乎不发生肉眼可见弯曲变形的坚硬材质力学特性，过载则直接脆断。",
+          "visualEffect": "外形轮廓笔挺坚定、棱线笔直不塌陷，受力支撑时保持绝对几何稳定与硬朗体量感。"
+        },
+        {
+          "id": "flex-semi-rigid",
+          "zh": "半刚性",
+          "en": "Semi-rigid",
+          "concept": "常态下能自行维持固定立挺廓形，但在较大外力弯折下允许产生一定限度平缓形变的材质特性。",
+          "visualEffect": "如厚牛皮、硬卡纸或薄塑料壳般线条挺括有骨架感，同时弯折转角圆缓而不死硬。"
+        },
+        {
+          "id": "flex-flexible",
+          "zh": "柔性",
+          "en": "Flexible",
+          "concept": "易于随外力自由弯曲、卷绕或折叠而不断裂，但自身仍具一定韧性与回弹支撑的柔韧特性。",
+          "visualEffect": "呈现自然流畅的大幅度弧线与舒展折弯，如橡胶管、帆布或薄金属片般灵动且富张力。"
+        },
+        {
+          "id": "flex-soft",
+          "zh": "柔软",
+          "en": "Soft",
+          "concept": "几乎无自主刚性支撑、极易受重力影响自然垂坠贴合或受压塌陷的绵软松弛力学特性。",
+          "visualEffect": "布满密集柔顺的垂坠波褶或饱满凹陷压痕，轮廓圆润温顺，传递亲切放松的柔软触感。"
+        },
+        {
+          "id": "flex-fluid",
+          "zh": "流动",
+          "en": "Fluid",
+          "concept": "无固定静态几何形状、在重力或扰动下持续流动变形并随容器或风势起伏的液态或极软流态。",
+          "visualEffect": "边缘呈现圆滑表面张力曲线、飞溅水珠或连绵动态波浪，充满瞬息万变的流动生命力。"
+        }
+      ]
+    },
+    {
+      "id": "material_elasticity",
+      "name": {
+        "zh": "弹性程度",
+        "en": "Elasticity"
+      },
+      "layer": "visual_expression",
+      "categoryId": "l4-material-mechanics",
+      "type": "O",
+      "applicableScopes": [
+        "outfit",
+        "props",
+        "subject"
+      ],
+      "defaultScope": "outfit",
+      "entries": [
+        {
+          "id": "elas-low",
+          "zh": "低弹性",
+          "en": "Low elasticity",
+          "concept": "外力撤销后难以恢复原状，形变多转化为永久折痕、压痕或塑性弯曲的低回弹特性。",
+          "visualEffect": "表面保留清晰定型的折角、褶痕与揉皱状态，如亚麻、锡箔或湿黏土般忠实记录外力轨迹。"
+        },
+        {
+          "id": "elas-moderate",
+          "zh": "中等弹性",
+          "en": "Moderate elasticity",
+          "concept": "常规形变后能较好回弹复位，但在长期持续拉伸或强烈折压下仍会逐渐留存轻微松弛变形。",
+          "visualEffect": "轮廓兼顾自然垂感与适度挺括，折痕舒缓圆润不易死折，呈现日常均衡的材质松弛度。"
+        },
+        {
+          "id": "elas-high",
+          "zh": "高弹性",
+          "en": "High elasticity",
+          "concept": "可承受大幅拉伸或压缩形变并在外力释放瞬间迅速精准恢复原状的高分子高弹回复特性。",
+          "visualEffect": "表面呈现紧致饱满的绷张平滑质感，紧贴曲面极少起皱，边缘线条干脆利落富有张力。"
+        }
+      ]
+    },
+    {
+      "id": "material_thickness",
+      "name": {
+        "zh": "厚度倾向",
+        "en": "Thickness"
+      },
+      "layer": "visual_expression",
+      "categoryId": "l4-material-mechanics",
+      "type": "O",
+      "applicableScopes": [
+        "outfit",
+        "props",
+        "accessories",
+        "subject"
+      ],
+      "defaultScope": "outfit",
+      "entries": [
+        {
+          "id": "thick-ultra-thin",
+          "zh": "极薄",
+          "en": "Ultra-thin",
+          "concept": "厚度仅微米至零点几毫米的极薄膜片或轻纱量级，近乎二维平面且极易透光飘动。",
+          "visualEffect": "边缘锐利纤细如纸翼蝉纱，几乎无侧边厚度可见，常呈轻盈半透、微卷或随风起伏态。"
+        },
+        {
+          "id": "thick-thin",
+          "zh": "薄",
+          "en": "Thin",
+          "concept": "轻巧纤薄的片材或织物厚度，既具基本遮盖与成形力又保持灵巧利落的轻盈体量。",
+          "visualEffect": "转折褶皱细密利落、切口侧边纤窄，整体呈现干练清爽、毫不臃肿的轻快视觉分量。"
+        },
+        {
+          "id": "thick-medium",
+          "zh": "中等厚度",
+          "en": "Medium thickness",
+          "concept": "日常器物、板材或常规服饰最常见的均衡厚度，兼顾结构稳固度与适中视觉体量。",
+          "visualEffect": "边缘倒角清晰适度、褶皱弧度舒展自然，呈现沉稳可靠且比例协调的标准实体感。"
+        },
+        {
+          "id": "thick-thick",
+          "zh": "厚",
+          "en": "Thick",
+          "concept": "截面显著加厚、用料扎实的厚实量级，带来突出的结构刚性、保温性或视觉存在感。",
+          "visualEffect": "侧边截面宽阔清晰，折叠时形成宽大圆钝的饱满折弧，散发稳重扎实的安全与厚暖感。"
+        },
+        {
+          "id": "thick-massive",
+          "zh": "厚重",
+          "en": "Massive thickness",
+          "concept": "体量庞大、壁厚惊人的巨型块体或重型结构厚度，如纪念碑石块、装甲钢板或粗壮原木。",
+          "visualEffect": "棱角厚重敦实、体块感极其压迫震撼，光影在大块平面上沉稳铺展，尽显巍峨庄严分量。"
+        }
+      ]
+    },
+    {
+      "id": "material_internal_structure",
+      "name": {
+        "zh": "材料结构表现",
+        "en": "Material Structure"
+      },
+      "layer": "visual_expression",
+      "categoryId": "l4-material-mechanics",
+      "type": "M",
+      "applicableScopes": [
+        "subject",
+        "props",
+        "environment",
+        "outfit"
+      ],
+      "defaultScope": "props",
+      "entries": [
+        {
+          "id": "mstruct-solid",
+          "zh": "实心结构",
+          "en": "Solid",
+          "concept": "内部由连续致密物质完全填满、无宏观空腔或孔隙的实心整体构造，质量集中且抗压性强。",
+          "visualEffect": "视觉沉稳凝重，断口与截面密实无空洞，边缘高光与体块阴影传递出扎实厚重的密度感。"
+        },
+        {
+          "id": "mstruct-hollow",
+          "zh": "中空结构",
+          "en": "Hollow",
+          "concept": "外层由薄壁或壳体围合、内部留有中空腔室的轻量化空心结构，如管材、蛋壳或吹塑容器。",
+          "visualEffect": "开口或断面清晰显露壁厚与幽深内腔暗影，薄壁处常隐约透出轻盈空灵的壳体感。"
+        },
+        {
+          "id": "mstruct-porous",
+          "zh": "多孔结构",
+          "en": "Porous",
+          "concept": "基体内部与表层贯通分布着大量微米至毫米级天然或烧结孔洞，透气透水且自重较轻。",
+          "visualEffect": "表面与断面密布深浅暗孔如海绵、浮石或陶砖，光线被孔穴吸纳形成粗糙哑光微影。"
+        },
+        {
+          "id": "mstruct-fibrous",
+          "zh": "纤维状结构",
+          "en": "Fibrous",
+          "concept": "由无数细长天然或人工纤维束按平行、层叠或缠结方式构筑而成的内部丝状复合结构。",
+          "visualEffect": "撕裂或切割边缘露出参差绒毛与丝缕断茬，整体展现柔韧耐拉的条状纹理与方向层次。"
+        },
+        {
+          "id": "mstruct-laminated",
+          "zh": "层状结构",
+          "en": "Laminated",
+          "concept": "将多层同质或异质薄片通过胶合、热压或地质沉积叠压成一体的复合层状结构。",
+          "visualEffect": "切面与磨损斜坡清晰呈现如千层酥、胶合板或沉积岩般规整交替的平行色带与层纹。"
+        },
+        {
+          "id": "mstruct-foamed",
+          "zh": "泡沫状结构",
+          "en": "Foamed",
+          "concept": "气相气泡均匀弥散冻结于固相或液相基体中形成的密集泡沫微囊构造，超轻且吸能隔热。",
+          "visualEffect": "切面满布晶莹或哑光的蜂窝状大小气室壁膜，轮廓蓬松轻软，强光下边缘微泛气泡亮晕。"
+        }
+      ]
+    },
+    {
+      "id": "pattern_motif",
+      "name": {
+        "zh": "纹样母题",
+        "en": "Pattern Motif"
+      },
+      "layer": "visual_expression",
+      "categoryId": "l4-ornament-patterns",
+      "type": "M",
+      "applicableScopes": [
+        "outfit",
+        "accessories",
+        "props",
+        "background",
+        "environment"
+      ],
+      "defaultScope": "outfit",
+      "entries": [
+        {
+          "id": "motif-geometric",
+          "zh": "几何纹",
+          "en": "Geometric motifs",
+          "concept": "以直线、圆弧、三角形、多边形等纯粹数学几何元素提炼构成的理性抽象装饰母题。",
+          "visualEffect": "线条边界精确利落、构图秩序井然，赋予表面鲜明的现代设计感、建筑美感或构成韵律。"
+        },
+        {
+          "id": "motif-botanical",
+          "zh": "植物纹",
+          "en": "Botanical motifs",
+          "concept": "取材于自然界藤蔓、叶片、枝干、蕨类与果实形态的有机植物装饰母题。",
+          "visualEffect": "线条婉转舒展、舒卷自然，为表面注入生机盎然的田园优雅或古典自然主义气息。"
+        },
+        {
+          "id": "motif-floral",
+          "zh": "花卉纹",
+          "en": "Floral motifs",
+          "concept": "以盛开花朵、花瓣、花蕊与花束簇群为核心视觉焦点的经典装饰母题。",
+          "visualEffect": "造型柔美丰盈、色彩层次绚丽明快，传递浪漫华美、典雅复古或清新明媚的装饰格调。"
+        },
+        {
+          "id": "motif-animal",
+          "zh": "动物纹",
+          "en": "Animal motifs",
+          "concept": "描绘兽纹、禽鸟、游鱼、昆虫轮廓或仿拟豹纹斑马纹等动物皮毛特征的装饰母题。",
+          "visualEffect": "形态灵动野性且辨识度极强，在传统瑞兽华贵感与现代狂野时尚张力间展现鲜明个性。"
+        },
+        {
+          "id": "motif-abstract",
+          "zh": "抽象纹",
+          "en": "Abstract motifs",
+          "concept": "脱离具体客观物象、以自由笔触、有机色块、流线晕染或非具象形态构成的艺术母题。",
+          "visualEffect": "画面不拘常规、富有律动与情绪张力，营造前卫当代、随性艺术或梦幻流动的装饰氛围。"
+        },
+        {
+          "id": "motif-typographic",
+          "zh": "文字纹",
+          "en": "Typographic motifs",
+          "concept": "将字母、汉字书法、数字、标语或排版网格直接作为核心装饰元素编排而成的文字母题。",
+          "visualEffect": "兼具信息可读性与平面图形节奏，呈现街头潮流、复古海报或现代平面设计般的视觉焦点。"
+        },
+        {
+          "id": "motif-symbolic",
+          "zh": "符号纹",
+          "en": "Symbolic motifs",
+          "concept": "运用宗教徽记、星象图腾、家族纹章、吉祥暗纹等承载特定文化寓意的符号作为装饰母题。",
+          "visualEffect": "图形凝练庄重、辨识度极高，为器物与织物赋予神秘仪式感、历史底蕴或身份标识意味。"
+        }
+      ]
+    },
+    {
+      "id": "basic_pattern",
+      "name": {
+        "zh": "基本图案",
+        "en": "Basic Pattern"
+      },
+      "layer": "visual_expression",
+      "categoryId": "l4-ornament-patterns",
+      "type": "M",
+      "applicableScopes": [
+        "outfit",
+        "accessories",
+        "props",
+        "background"
+      ],
+      "defaultScope": "outfit",
+      "entries": [
+        {
+          "id": "pat-stripes",
+          "zh": "条纹",
+          "en": "Stripes",
+          "concept": "由两条及以上平行延伸的等宽或不等宽色带交替排布而成的最经典线性基础图案。",
+          "visualEffect": "形成强烈纵向或横向视觉拉伸引导，节奏明快利落，在简约干练中强化方向动势。"
+        },
+        {
+          "id": "pat-checks",
+          "zh": "格纹",
+          "en": "Checks",
+          "concept": "两组相互垂直的平行色带纵横交叉重叠，交点处混合显色而成的方形网格基础图案。",
+          "visualEffect": "呈现规整交错的方格棋盘或苏格兰格韵律，层次井然有序，兼具学院复古与日常亲和感。"
+        },
+        {
+          "id": "pat-polka-dots",
+          "zh": "圆点",
+          "en": "Polka dots",
+          "concept": "由大小一致或有节奏变化的实心圆形点状单元均匀散布于纯色底面上的经典点阵图案。",
+          "visualEffect": "点与底面反差明快跳跃，圆润造型消除生硬棱角，散发俏皮轻快与怀旧摩登的视觉活力。"
+        },
+        {
+          "id": "pat-argyle",
+          "zh": "菱格",
+          "en": "Argyle",
+          "concept": "由纵横交错的彩色实心菱形方块与贯穿菱形中心的细斜虚线共同构成的传统针织菱格纹。",
+          "visualEffect": "菱形色块与细交叉线形成立体交织错觉，典雅稳重且富有浓郁英伦学院与古典绅士气韵。"
+        },
+        {
+          "id": "pat-herringbone",
+          "zh": "人字纹",
+          "en": "Herringbone",
+          "concept": "由左右对称交替倾斜的短斜纹段拼接成连续V形折线、形似鱼骨排列的经典织造图案。",
+          "visualEffect": "呈现细密考究的锯齿状光影交替条带，既有条纹的纵向修长感又添丰富优雅的折线肌理。"
+        },
+        {
+          "id": "pat-wave",
+          "zh": "波浪纹",
+          "en": "Wave pattern",
+          "concept": "以连续平滑起伏的正弦曲线、卷涌海浪或水波弧线反复叠列构成的柔性流动图案。",
+          "visualEffect": "曲线柔和连绵、充满舒缓摇曳的韵律动感，能有效柔化硬朗轮廓并带来清凉流动联想。"
+        },
+        {
+          "id": "pat-zigzag",
+          "zh": "锯齿纹",
+          "en": "Zigzag pattern",
+          "concept": "由锐角折线连续上下转折形成的锯齿状折线图案（如雪佛龙V字条纹），节奏锋利鲜明。",
+          "visualEffect": "尖锐折角产生极具冲击力的动态跳跃感与视觉电流般节奏，风格鲜明活泼且极富现代感。"
+        },
+        {
+          "id": "pat-camouflage",
+          "zh": "迷彩",
+          "en": "Camouflage pattern",
+          "concept": "由多种低饱和自然环境色不规则斑块交错拼合、旨在模拟林地荒漠光影以打散轮廓的图案。",
+          "visualEffect": "大中小迷彩色块相互咬合消解平面单调感，散发硬朗军事战术、户外机能或街头酷感。"
+        }
+      ]
+    },
+    {
+      "id": "pattern_arrangement",
+      "name": {
+        "zh": "纹样排列",
+        "en": "Pattern Arrangement"
+      },
+      "layer": "visual_expression",
+      "categoryId": "l4-ornament-patterns",
+      "type": "S",
+      "secondaryTypes": [
+        "M"
+      ],
+      "exclusiveInScope": false,
+      "applicableScopes": [
+        "outfit",
+        "accessories",
+        "props",
+        "background"
+      ],
+      "defaultScope": "outfit",
+      "entries": [
+        {
+          "id": "parr-isolated",
+          "zh": "孤立纹样",
+          "en": "Isolated motif",
+          "concept": "单个独立纹样作为唯一视觉焦点置于大面积留白底面特定位置，不作重复铺陈的构图方式。",
+          "visualEffect": "构图克制洗练、留白呼吸感强，目光瞬间聚焦于主体徽章或中心图案，凸显高级简约气质。"
+        },
+        {
+          "id": "parr-linear",
+          "zh": "线性重复",
+          "en": "Linear repetition",
+          "concept": "纹样单元沿单一水平、垂直或边缘轴线连续等距排布，形成带状饰边或条形序列的排列方式。",
+          "visualEffect": "顺着衣摆、器口或建筑檐口勾勒出利落连贯的装饰边框，强化边缘结构线与精致收口感。"
+        },
+        {
+          "id": "parr-tiled",
+          "zh": "二维平铺",
+          "en": "Tiled repetition",
+          "concept": "纹样单元沿横纵两个维度按方格、砖砌或菱形周期无缝密铺覆盖整个表面的满印排列方式。",
+          "visualEffect": "整体视觉高度连贯均一，形成绵延不绝的满版装饰韵律，宛如壁纸、花布或瓷砖铺面。"
+        },
+        {
+          "id": "parr-radial",
+          "zh": "放射排列",
+          "en": "Radial arrangement",
+          "concept": "纹样围绕一个核心圆点向外呈同心圆或旋转射线状对称发散展开的向心排列方式。",
+          "visualEffect": "产生强烈聚焦中心的华丽曼陀罗或玫瑰窗式视觉张力，庄严平衡且富有绽放扩张动感。"
+        },
+        {
+          "id": "parr-random",
+          "zh": "随机分布",
+          "en": "Random distribution",
+          "concept": "纹样单元以无固定网格间距、角度与疏密自然散落于表面的非规律有机分布方式。",
+          "visualEffect": "打破机械排版的刻板感，呈现如落花星点或天然泼墨般自由随性、轻松灵动的呼吸节奏。"
+        },
+        {
+          "id": "parr-gradual",
+          "zh": "渐变排列",
+          "en": "Gradual variation",
+          "concept": "纹样在尺寸大小、排列密度、明暗深浅或形态过渡上沿特定方向循序渐变的动态排列方式。",
+          "visualEffect": "画面呈现由密至疏或由大及小的流畅韵律渐变，带来层次流动感与柔和的空间视觉引导。"
+        }
+      ]
+    },
+    {
+      "id": "pattern_scale",
+      "name": {
+        "zh": "纹样尺度",
+        "en": "Pattern Scale"
+      },
+      "layer": "visual_expression",
+      "categoryId": "l4-ornament-patterns",
+      "type": "O",
+      "applicableScopes": [
+        "outfit",
+        "accessories",
+        "props",
+        "background"
+      ],
+      "defaultScope": "outfit",
+      "entries": [
+        {
+          "id": "pscale-micro",
+          "zh": "微型纹样",
+          "en": "Micro pattern",
+          "concept": "单个图案单元极其微细紧凑（仅数毫米级），密集排布使图案几乎与材质肌理融为一体。",
+          "visualEffect": "远观呈均匀微妙的混色与暗纹质感，走近细看才惊现纤毫精致的微型图案细节。"
+        },
+        {
+          "id": "pscale-small",
+          "zh": "小型纹样",
+          "en": "Small pattern",
+          "concept": "尺寸娇小秀气、重复频率较高的小碎花或细格纹量级，画面细腻繁密而不显压迫。",
+          "visualEffect": "整体精致轻盈、细腻温婉，远近皆保有清晰灵动的细碎装饰节奏与柔和底色融合度。"
+        },
+        {
+          "id": "pscale-medium",
+          "zh": "中型纹样",
+          "en": "Medium pattern",
+          "concept": "与常规器物或服装比例最为协调的适中图案尺寸，单个母题结构清晰完整且分布均衡。",
+          "visualEffect": "视觉识别度与整体和谐度达成最佳平衡，既清晰展现纹样细节又保持端庄耐看的节奏。"
+        },
+        {
+          "id": "pscale-large",
+          "zh": "大型纹样",
+          "en": "Large pattern",
+          "concept": "图案单元尺寸宽大醒目、单幅表面仅容纳少量重复周期的大气大花或宽条纹量级。",
+          "visualEffect": "视觉张力饱满舒展、存在感极强，大块色面与清晰线条立刻主导整体风格与明快气场。"
+        },
+        {
+          "id": "pscale-oversized",
+          "zh": "超大型纹样",
+          "en": "Oversized pattern",
+          "concept": "图案尺寸极度夸张放大甚至超出单一构件边界被裁切，以局部巨幅形态横跨整体的超尺度排布。",
+          "visualEffect": "制造极具前卫戏剧性与冲击力的现代艺术张力，原本的图案化为宏大抽象的视觉色块构成。"
+        }
+      ]
+    },
+    {
+      "id": "pattern_formation",
+      "name": {
+        "zh": "纹样形成方式",
+        "en": "Pattern Formation"
+      },
+      "layer": "visual_expression",
+      "categoryId": "l4-ornament-patterns",
+      "type": "M",
+      "applicableScopes": [
+        "outfit",
+        "accessories",
+        "props"
+      ],
+      "defaultScope": "outfit",
+      "entries": [
+        {
+          "id": "pform-printing",
+          "zh": "印花形成",
+          "en": "Printing",
+          "concept": "通过丝网、数码直喷、滚筒或热转印将颜料油墨直接印染附着于平整基材表层的纹样工艺。",
+          "visualEffect": "色彩鲜艳精准、细节锐利且可呈现细腻渐变，表面基本平整无明显物理高低起伏。"
+        },
+        {
+          "id": "pform-woven",
+          "zh": "织造纹样",
+          "en": "Woven pattern",
+          "concept": "借助不同色泽或光泽的经纬纱线在织造过程中直接交织浮沉显花而成的色织或提花纹样。",
+          "visualEffect": "图案深入织物骨肉永不剥落，随织纹起伏显现微妙丝光反差与沉稳立体的织造厚度。"
+        },
+        {
+          "id": "pform-embroidery",
+          "zh": "刺绣纹样",
+          "en": "Embroidery",
+          "concept": "以彩色丝线、棉线或金银线通过针法在底布表面逐针绣制堆叠而成的立体线迹纹样。",
+          "visualEffect": "纹样饱满隆起于布面，不同针向丝线折射出丝绸般流转光泽，尽显繁复华贵的匠心质感。"
+        },
+        {
+          "id": "pform-embossing",
+          "zh": "浮雕纹样",
+          "en": "Embossing",
+          "concept": "通过压花辊筒或模具施压在同色基材表面压出高低起伏的立体凹凸暗纹，不依赖额外着色。",
+          "visualEffect": "以纯粹的侧光微影勾勒出含蓄雅致的同色浮雕图案，触感鲜明且散发低调奢华质感。"
+        },
+        {
+          "id": "pform-cutwork",
+          "zh": "镂空纹样",
+          "en": "Cutwork",
+          "concept": "通过激光切割、冲孔、雕镂或抽纱工艺去除基材局部实体，以穿透的虚空孔洞勾勒图案。",
+          "visualEffect": "光影直接穿透镂空花纹投射出精致剪影，虚实相生、轻盈通透，自带玲珑剔透的呼吸感。"
+        },
+        {
+          "id": "pform-inlay",
+          "zh": "镶嵌纹样",
+          "en": "Inlay",
+          "concept": "在木、石、金属基材表面精确开槽后，将贝母、玉石、金银丝或异色木片严丝合缝嵌平的工艺。",
+          "visualEffect": "不同材质在完全平整的表面上拼合出锋利洁净的边界线，光泽与色泽对比华美精密。"
+        }
+      ]
+    }
+  ]
+}

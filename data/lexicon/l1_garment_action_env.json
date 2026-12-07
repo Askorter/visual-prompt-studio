@@ -1,0 +1,3675 @@
+{
+  "$schema": "./lexicon-module.schema.json",
+  "module": "l1_garment_action_env",
+  "version": "2.0.0",
+  "dimensions": [
+    {
+      "id": "garment_category",
+      "name": {
+        "zh": "服装品类",
+        "en": "Garment Category"
+      },
+      "layer": "content",
+      "categoryId": "l1-garment-object",
+      "type": "H",
+      "applicableScopes": [
+        "outfit",
+        "accessories",
+        "character",
+        "subject"
+      ],
+      "defaultScope": "outfit",
+      "tier": "quick",
+      "entries": [
+        {
+          "id": "garm-tshirt",
+          "zh": "T恤",
+          "en": "T-shirt",
+          "hierarchyGroup": {
+            "zh": "上装",
+            "en": "Upper garments"
+          },
+          "concept": "针织圆筒或片裁套头短袖上衣，衣身呈T形平面结构，无前门襟开合。",
+          "visualEffect": "线条平直简约，织物柔软贴合肩胸，传递随性轻快的日常休闲感。"
+        },
+        {
+          "id": "garm-shirt",
+          "zh": "衬衫",
+          "en": "Shirt",
+          "hierarchyGroup": {
+            "zh": "上装",
+            "en": "Upper garments"
+          },
+          "concept": "梭织面料制成的前开襟有领上衣，配袖克夫与纽扣门襟，结构挺括分明。",
+          "visualEffect": "领口与门襟形成清晰纵横折线，赋予人物干练利落且略带正式感的轮廓。"
+        },
+        {
+          "id": "garm-tank-top",
+          "zh": "背心",
+          "en": "Tank top",
+          "hierarchyGroup": {
+            "zh": "上装",
+            "en": "Upper garments"
+          },
+          "concept": "无袖宽肩带贴身上衣，袖窿深挖并完整露出双肩外侧与手臂肌肤。",
+          "visualEffect": "突出锁骨、三角肌与手臂线条，强化清凉运动感与轻盈俐落的视觉重心。"
+        },
+        {
+          "id": "garm-waistcoat",
+          "zh": "马甲",
+          "en": "Waistcoat",
+          "hierarchyGroup": {
+            "zh": "上装",
+            "en": "Upper garments"
+          },
+          "concept": "无袖短款前开襟合体马甲，常见V领、多扣门襟与后腰调节绊结构。",
+          "visualEffect": "在衬衫与外套间收束腰胸轮廓，增添英伦绅士层次与复古精致度。"
+        },
+        {
+          "id": "garm-knit-top",
+          "zh": "针织衫",
+          "en": "Knit top",
+          "hierarchyGroup": {
+            "zh": "上装",
+            "en": "Upper garments"
+          },
+          "concept": "由细支纱线平针、罗纹或坑条编织而成的套头上衣，具备自然横向弹性。",
+          "visualEffect": "表面带有细腻针脚纹理与柔和贴体垂坠，营造温润雅致的知性质感。"
+        },
+        {
+          "id": "garm-sweater",
+          "zh": "毛衣",
+          "en": "Sweater",
+          "hierarchyGroup": {
+            "zh": "上装",
+            "en": "Upper garments"
+          },
+          "concept": "粗中支毛线编织的厚实保暖上衣，常含罗纹领口、袖口与下摆收口结构。",
+          "visualEffect": "蓬松厚重的针织肌理软化肩背棱角，带来温暖厚实且富有包覆感的体量。"
+        },
+        {
+          "id": "garm-sweatshirt",
+          "zh": "卫衣",
+          "en": "Sweatshirt",
+          "hierarchyGroup": {
+            "zh": "上装",
+            "en": "Upper garments"
+          },
+          "concept": "厚实毛圈或抓绒针织套头无帽上衣，特征为罗纹圆领、落肩与收口袖摆。",
+          "visualEffect": "轮廓饱满略带廓形支撑，褶皱宽大松弛，散发美式复古与街头休闲活力。"
+        },
+        {
+          "id": "garm-hoodie",
+          "zh": "连帽衫",
+          "en": "Hoodie",
+          "hierarchyGroup": {
+            "zh": "上装",
+            "en": "Upper garments"
+          },
+          "concept": "连带风帽与抽绳的针织套头或拉链上衣，前腹常设贯通式袋鼠口袋。",
+          "visualEffect": "颈后堆叠的风帽增加肩颈视觉厚度，强化年轻化街头潮流与护卫氛围。"
+        },
+        {
+          "id": "garm-skirt",
+          "zh": "半身裙",
+          "en": "Skirt",
+          "hierarchyGroup": {
+            "zh": "下装",
+            "en": "Lower garments"
+          },
+          "concept": "从腰部向下垂落包裹下身的无裤裆下装，依剪裁呈现直筒、伞摆或百褶变化。",
+          "visualEffect": "行走间裙摆随气流摆动展开，柔化下半身轮廓并提升优雅动势。"
+        },
+        {
+          "id": "garm-trousers",
+          "zh": "裤装",
+          "en": "Trousers",
+          "hierarchyGroup": {
+            "zh": "下装",
+            "en": "Lower garments"
+          },
+          "concept": "分叉包裹双腿的长款下装，包含腰头、前裆门襟与左右独立裤管结构。",
+          "visualEffect": "纵向裤线自然延展腿部比例，使下半身显得修长稳重且行动利落。"
+        },
+        {
+          "id": "garm-shorts",
+          "zh": "短裤",
+          "en": "Shorts",
+          "hierarchyGroup": {
+            "zh": "下装",
+            "en": "Lower garments"
+          },
+          "concept": "裤脚止于膝盖上方或大腿中段的短款裤装，露出小腿与部分大腿肌肤。",
+          "visualEffect": "大幅减轻下身视觉重量，突出腿部活力线条与夏日清爽轻便气息。"
+        },
+        {
+          "id": "garm-leggings",
+          "zh": "紧身裤",
+          "en": "Leggings",
+          "hierarchyGroup": {
+            "zh": "下装",
+            "en": "Lower garments"
+          },
+          "concept": "高弹力针织面料制成的无缝或少缝紧身长裤，像第二层皮肤般包裹下肢。",
+          "visualEffect": "完整勾勒臀腿肌肉起伏与纤细轮廓，赋予画面现代运动感与极致利落度。"
+        },
+        {
+          "id": "garm-jacket",
+          "zh": "夹克",
+          "en": "Jacket",
+          "hierarchyGroup": {
+            "zh": "外衣",
+            "en": "Outerwear"
+          },
+          "concept": "衣长及腰至臀上的短款外衣，常以拉链或按扣开合，强调防风与活动便利。",
+          "visualEffect": "抬高全身视觉重心，利落的短下摆让身形更显挺拔干练且富有动感。"
+        },
+        {
+          "id": "garm-coat",
+          "zh": "大衣",
+          "en": "Coat",
+          "hierarchyGroup": {
+            "zh": "外衣",
+            "en": "Outerwear"
+          },
+          "concept": "毛呢、羊绒等厚重面料制成的中长款外穿衣物，拥有结构化肩线与宽大驳领。",
+          "visualEffect": "长片挺括垂坠塑造纵向柱状气场，厚实质感烘托沉稳大气的冬日格调。"
+        },
+        {
+          "id": "garm-trench-coat",
+          "zh": "风衣",
+          "en": "Trench coat",
+          "hierarchyGroup": {
+            "zh": "外衣",
+            "en": "Outerwear"
+          },
+          "concept": "源自军用防雨风衣的双排扣中长外套，具肩章、枪挡、雨罩与腰带经典细节。",
+          "visualEffect": "多层次功能覆片与飘逸下摆交织，兼具英气侦探感与行进间的潇洒风度。"
+        },
+        {
+          "id": "garm-suit-jacket",
+          "zh": "西装上衣",
+          "en": "Suit jacket",
+          "hierarchyGroup": {
+            "zh": "外衣",
+            "en": "Outerwear"
+          },
+          "concept": "含垫肩、胸衬与精细归拔工艺的西式正装外套，具翻驳领与精准收腰结构。",
+          "visualEffect": "平直硬朗的肩线与流畅腰臀曲线并存，树立权威专业且克制严谨的形象。"
+        },
+        {
+          "id": "garm-cape",
+          "zh": "披风",
+          "en": "Cape",
+          "hierarchyGroup": {
+            "zh": "外衣",
+            "en": "Outerwear"
+          },
+          "concept": "无袖披挂式外衣，仅于颈部或肩头固定，衣身如扇面自由垂落覆盖背臂。",
+          "visualEffect": "消除手臂分界线形成宏大流动剪影，移动时翻飞出戏剧化的浪漫张力。"
+        },
+        {
+          "id": "garm-cloak",
+          "zh": "斗篷",
+          "en": "Cloak",
+          "hierarchyGroup": {
+            "zh": "外衣",
+            "en": "Outerwear"
+          },
+          "concept": "宽大及膝或及地的连帽披挂外袍，前襟敞开或以扣环系于喉下，遮蔽全身。",
+          "visualEffect": "深邃宽阔的垂褶与兜帽阴影包裹身躯，营造神秘奇幻与旅人沧桑氛围。"
+        },
+        {
+          "id": "garm-poncho",
+          "zh": "套头披衣",
+          "en": "Poncho",
+          "hierarchyGroup": {
+            "zh": "外衣",
+            "en": "Outerwear"
+          },
+          "concept": "整幅布片中央开领套头穿着的无袖披衣，边缘常饰几何流苏或民族织纹。",
+          "visualEffect": "垂坠出宽大的菱形或三角外轮廓，散发奔放随性的波西米亚与游牧风情。"
+        },
+        {
+          "id": "garm-dress",
+          "zh": "连衣裙",
+          "en": "Dress",
+          "hierarchyGroup": {
+            "zh": "连身服",
+            "en": "One-piece garments"
+          },
+          "concept": "上下衣身连为一体的一片式或拼接女装，无需另配下装即可完整覆盖躯干腿部。",
+          "visualEffect": "连贯统一的纵向线条拉长身姿，依腰线与裙摆变化塑造柔美流畅的整体感。"
+        },
+        {
+          "id": "garm-robe",
+          "zh": "长袍",
+          "en": "Robe",
+          "aliases": [
+            "袍服",
+            "robe"
+          ],
+          "hierarchyGroup": {
+            "zh": "连身服",
+            "en": "One-piece garments"
+          },
+          "concept": "宽松及踝的长款外袍，多采用交襟系带或宽大套头形制，衣袖与下摆阔绰。",
+          "visualEffect": "垂顺绵长的布料褶皱赋予人物庄严仪式感、学术威仪或慵懒居家气息。"
+        },
+        {
+          "id": "garm-tunic",
+          "zh": "束腰长衫",
+          "en": "Tunic",
+          "aliases": [
+            "短袍",
+            "tunic"
+          ],
+          "hierarchyGroup": {
+            "zh": "连身服",
+            "en": "One-piece garments"
+          },
+          "concept": "衣长过臀至大腿的套头长衫，常于腰间束带固定，兼具古风与民族实用剪裁。",
+          "visualEffect": "腰带上下形成自然堆褶与微张下摆，在修长比例中透出质朴历史韵味。"
+        },
+        {
+          "id": "garm-jumpsuit",
+          "zh": "连体裤",
+          "en": "Jumpsuit",
+          "hierarchyGroup": {
+            "zh": "连身服",
+            "en": "One-piece garments"
+          },
+          "concept": "上衣与长裤连体缝制的工装或时装单品，前中或后背设长拉链或纽扣穿脱。",
+          "visualEffect": "上下色彩材质高度统一，显著拉长腿部视觉比例并呈现摩登利落的整体感。"
+        },
+        {
+          "id": "garm-bodysuit",
+          "zh": "紧身连体衣",
+          "en": "Bodysuit",
+          "hierarchyGroup": {
+            "zh": "连身服",
+            "en": "One-piece garments"
+          },
+          "concept": "紧密贴合躯干并于裆部扣合的高弹连体衣，穿着时完全平整不移位起皱。",
+          "visualEffect": "如雕塑般精确展现肩颈、胸腰与胯部曲线，流露前卫极简或舞台力量感。"
+        },
+        {
+          "id": "garm-qipao",
+          "zh": "旗袍",
+          "en": "Qipao",
+          "promptEn": "Qipao cheongsam",
+          "aliases": [
+            "cheongsam",
+            "qipao"
+          ],
+          "hierarchyGroup": {
+            "zh": "传统与地域服饰",
+            "en": "Traditional & Cultural"
+          },
+          "typicalAssociations": [
+            "collar-stand",
+            "fit-fitted",
+            "const-slits",
+            "mat-silk"
+          ],
+          "granularity": "high_level",
+          "concept": "立领右衽斜襟的中式连身长裙，配手工盘扣与两侧高开衩，讲究贴合曲线。",
+          "visualEffect": "端庄立领与摇曳开衩形成含蓄张力，步履间展露东方女性的典雅韵致。"
+        },
+        {
+          "id": "garm-hanfu",
+          "zh": "汉服",
+          "en": "Hanfu",
+          "aliases": [
+            "hanfu"
+          ],
+          "hierarchyGroup": {
+            "zh": "传统与地域服饰",
+            "en": "Traditional & Cultural"
+          },
+          "typicalAssociations": [
+            "close-wrap",
+            "sleeve-bell",
+            "mat-silk"
+          ],
+          "granularity": "high_level",
+          "concept": "交领右衽、平面剪裁且以系带隐扣固定的汉族传统服饰，涵盖襦裙深衣等形制。",
+          "visualEffect": "宽袍大袖随风舒展如行云流水，层叠衣缘勾勒出飘逸端庄的古典意境。"
+        },
+        {
+          "id": "garm-changshan",
+          "zh": "中式长衫",
+          "en": "Changshan",
+          "aliases": [
+            "长衫",
+            "马褂长衫",
+            "changshan"
+          ],
+          "hierarchyGroup": {
+            "zh": "传统与地域服饰",
+            "en": "Traditional & Cultural"
+          },
+          "typicalAssociations": [
+            "collar-stand",
+            "hem-ankle"
+          ],
+          "granularity": "high_level",
+          "concept": "立领大襟右衽的男子传统长袍，衣长及踝、两侧开衩，剪裁舒展而线条平直。",
+          "visualEffect": "修长垂直的直筒袍身尽显温润儒雅的文人风骨与民国沉静气度。"
+        },
+        {
+          "id": "garm-kimono",
+          "zh": "和服",
+          "en": "Kimono",
+          "aliases": [
+            "kimono"
+          ],
+          "hierarchyGroup": {
+            "zh": "传统与地域服饰",
+            "en": "Traditional & Cultural"
+          },
+          "typicalAssociations": [
+            "close-wrap",
+            "hem-ankle",
+            "mat-silk"
+          ],
+          "granularity": "high_level",
+          "concept": "直线平面裁片缝制的日本传统和服，左襟压右襟穿着，腰间束宽幅带结固定。",
+          "visualEffect": "几何平直的垂坠衣身配厚重腰带与方形振袖，呈现静谧克制的东方仪式美。"
+        },
+        {
+          "id": "garm-sari",
+          "zh": "纱丽",
+          "en": "Sari",
+          "aliases": [
+            "sari",
+            "saree"
+          ],
+          "hierarchyGroup": {
+            "zh": "传统与地域服饰",
+            "en": "Traditional & Cultural"
+          },
+          "typicalAssociations": [
+            "close-wrap",
+            "mat-silk"
+          ],
+          "granularity": "high_level",
+          "concept": "数米长未缝合的整幅纱织布料，围绕腰腿打褶缠绕后斜搭肩头自然垂落。",
+          "visualEffect": "轻盈半透的织物与繁复斜向褶纹交织，展现南亚华丽灵动且充满韵律的身姿。"
+        },
+        {
+          "id": "garm-ao-dai",
+          "zh": "奥黛",
+          "en": "Ao Dai",
+          "aliases": [
+            "ao dai"
+          ],
+          "hierarchyGroup": {
+            "zh": "传统与地域服饰",
+            "en": "Traditional & Cultural"
+          },
+          "typicalAssociations": [
+            "collar-stand",
+            "const-slits",
+            "garm-trousers"
+          ],
+          "granularity": "high_level",
+          "concept": "越南传统立领收腰长衫，两侧开衩高至腰际，内搭宽松飘逸的长款丝质阔腿裤。",
+          "visualEffect": "紧致上身勾勒纤腰，双片长摆随风扬起露出轻盈裤管，兼具婉约与灵动。"
+        },
+        {
+          "id": "garm-toga",
+          "zh": "托加长袍",
+          "en": "Toga",
+          "aliases": [
+            "toga",
+            "罗马长袍"
+          ],
+          "hierarchyGroup": {
+            "zh": "传统与地域服饰",
+            "en": "Traditional & Cultural"
+          },
+          "typicalAssociations": [
+            "close-wrap",
+            "mat-linen"
+          ],
+          "granularity": "high_level",
+          "concept": "古罗马半圆形巨幅羊毛布料，斜披于左肩并环绕躯干形成多层古典垂坠披褶。",
+          "visualEffect": "厚重布匹的雕塑感放射褶纹环绕身躯，散发古典庄严的公民与哲人气质。"
+        },
+        {
+          "id": "garm-bra",
+          "zh": "胸衣",
+          "en": "Bra",
+          "hierarchyGroup": {
+            "zh": "内衣与贴身衣物",
+            "en": "Undergarments"
+          },
+          "concept": "由罩杯、底围、侧翼与肩带构成的女性贴身承托内衣，塑造并支撑胸部形态。",
+          "visualEffect": "精准提托胸型并显露肩背肌肤，在贴身构图中传递细腻亲密或精致时装感。"
+        },
+        {
+          "id": "garm-underwear",
+          "zh": "内裤",
+          "en": "Underwear",
+          "hierarchyGroup": {
+            "zh": "内衣与贴身衣物",
+            "en": "Undergarments"
+          },
+          "concept": "贴合骨盆与臀部穿着的基础贴身下装内衣，多采用轻薄透气弹力针织面料。",
+          "visualEffect": "勾勒腰胯自然弧线与私密日常氛围，强调肌肤质感与轻盈无束缚状态。"
+        },
+        {
+          "id": "garm-corset",
+          "zh": "紧身胸衣",
+          "en": "Corset",
+          "hierarchyGroup": {
+            "zh": "内衣与贴身衣物",
+            "en": "Undergarments"
+          },
+          "concept": "内嵌鲸骨或钢骨、后背抽绳系带的塑形紧身胸衣，通过强力收束重塑腰胸比。",
+          "visualEffect": "打造戏剧化的极细沙漏腰线与挺拔胸廓，自带维多利亚复古华丽与束缚张力。"
+        },
+        {
+          "id": "garm-slip",
+          "zh": "衬裙",
+          "en": "Slip",
+          "hierarchyGroup": {
+            "zh": "内衣与贴身衣物",
+            "en": "Undergarments"
+          },
+          "concept": "轻薄真丝或缎面制成的细肩带内穿连衣衬裙，边缘常点缀精细蕾丝镶边。",
+          "visualEffect": "如液态般顺滑贴合体表并泛起柔和丝光，散发慵懒柔美与微透光泽感。"
+        },
+        {
+          "id": "garm-one-piece-swimsuit",
+          "zh": "连体泳装",
+          "en": "One-piece swimsuit",
+          "hierarchyGroup": {
+            "zh": "泳装",
+            "en": "Swimwear"
+          },
+          "concept": "覆盖躯干前后并连体裁剪的高弹防水泳衣，常带挖背、高衩或挂脖结构。",
+          "visualEffect": "利落包裹身形同时拉长腿部线条，兼具竞技流畅度与复古优雅海滨气息。"
+        },
+        {
+          "id": "garm-bikini",
+          "zh": "比基尼",
+          "en": "Bikini",
+          "hierarchyGroup": {
+            "zh": "泳装",
+            "en": "Swimwear"
+          },
+          "concept": "由独立胸罩上装与三角或平角下装组成的分体式泳装，大面积展现腰腹背部。",
+          "visualEffect": "轻盈极简的布料面积凸显健康阳光的体态曲线与热烈的度假视觉活力。"
+        },
+        {
+          "id": "garm-swim-trunks",
+          "zh": "泳裤",
+          "en": "Swim trunks",
+          "hierarchyGroup": {
+            "zh": "泳装",
+            "en": "Swimwear"
+          },
+          "concept": "速干轻薄面料制成的男士抽绳泳裤，内设网眼衬里，长度涵盖平角至及膝款式。",
+          "visualEffect": "清爽利落地勾勒下身比例，营造轻松自在的泳池与海滩运动氛围。"
+        },
+        {
+          "id": "garm-rash-guard",
+          "zh": "防晒泳衣",
+          "en": "Rash guard",
+          "hierarchyGroup": {
+            "zh": "泳装",
+            "en": "Swimwear"
+          },
+          "concept": "长短袖贴身防紫外线速干水上运动上衣，采用平锁缝线减少冲浪摩擦。",
+          "visualEffect": "紧致流畅的运动剪裁配撞色拼片，突出专业水上运动机能与利落体态。"
+        },
+        {
+          "id": "garm-boots",
+          "zh": "靴子",
+          "en": "Boots",
+          "hierarchyGroup": {
+            "zh": "鞋履",
+            "en": "Footwear"
+          },
+          "concept": "鞋帮向上延伸包裹脚踝、小腿甚至大腿的鞋履，常配厚实防滑鞋底与拉链系带。",
+          "visualEffect": "增强足部视觉体量与地面稳重感，赋予造型硬朗酷飒、骑士或工装气场。"
+        },
+        {
+          "id": "garm-sneakers",
+          "zh": "运动鞋",
+          "en": "Sneakers",
+          "hierarchyGroup": {
+            "zh": "鞋履",
+            "en": "Footwear"
+          },
+          "concept": "配备缓震橡胶中底与透气鞋面的运动休闲鞋，结构注重足部包裹与动态支撑。",
+          "visualEffect": "多层拼接材质与流线鞋底注入青春活力，让整体造型更显轻快现代。"
+        },
+        {
+          "id": "garm-dress-shoes",
+          "zh": "皮鞋",
+          "en": "Dress shoes",
+          "hierarchyGroup": {
+            "zh": "鞋履",
+            "en": "Footwear"
+          },
+          "concept": "光面或绒面皮革精制而成的正装低帮鞋，如牛津、德比或乐福鞋，鞋头修长利落。",
+          "visualEffect": "温润细腻的皮面光泽与考究缝线收束造型底端，强化正式严谨的绅士格调。"
+        },
+        {
+          "id": "garm-high-heels",
+          "zh": "高跟鞋",
+          "en": "High heels",
+          "hierarchyGroup": {
+            "zh": "鞋履",
+            "en": "Footwear"
+          },
+          "concept": "后跟显著抬升的细跟或粗跟女鞋，改变足弓角度并迫使脚背与小腿自然绷直。",
+          "visualEffect": "视觉拉长小腿比例并提升挺拔重心，赋予步态优雅妩媚且极具气场的韵律。"
+        },
+        {
+          "id": "garm-sandals",
+          "zh": "凉鞋",
+          "en": "Sandals",
+          "hierarchyGroup": {
+            "zh": "鞋履",
+            "en": "Footwear"
+          },
+          "concept": "以皮带、织带或编织绳固定足底的露趾镂空鞋履，大面积裸露脚背与脚踝。",
+          "visualEffect": "轻盈通透的线条消除脚部沉重感，带来清凉随性的盛夏与海岛漫步气息。"
+        },
+        {
+          "id": "garm-slippers",
+          "zh": "拖鞋",
+          "en": "Slippers",
+          "hierarchyGroup": {
+            "zh": "鞋履",
+            "en": "Footwear"
+          },
+          "concept": "无后帮包裹的一脚蹬平底便鞋，分露趾或包头软底款式，便于居家与休闲穿脱。",
+          "visualEffect": "毫无拘束的脚部状态传递出极度放松、慵懒私密的生活日常气息。"
+        },
+        {
+          "id": "garm-socks",
+          "zh": "短袜",
+          "en": "Socks",
+          "hierarchyGroup": {
+            "zh": "腿部衣物",
+            "en": "Legwear"
+          },
+          "concept": "筒高及踝或小腿中下段的针织短袜，用于保护足部并在鞋口处形成过渡层。",
+          "visualEffect": "在裤脚与鞋履之间切分细腻色块层次，增添学院清新或街头复古细节。"
+        },
+        {
+          "id": "garm-stockings",
+          "zh": "长筒袜",
+          "en": "Stockings",
+          "hierarchyGroup": {
+            "zh": "腿部衣物",
+            "en": "Legwear"
+          },
+          "concept": "筒高及膝或大腿中部的独立长筒袜，靠弹力袜口或吊袜带固定于腿部。",
+          "visualEffect": "在大腿处制造鲜明的织物与肌肤交界，增强修长腿部层次与复古魅惑感。"
+        },
+        {
+          "id": "garm-tights",
+          "zh": "连裤袜",
+          "en": "Tights",
+          "hierarchyGroup": {
+            "zh": "腿部衣物",
+            "en": "Legwear"
+          },
+          "concept": "从腰部连贯包裹至脚尖的弹力连裤袜，依丹尼数呈现薄透半雾或哑光不透明效果。",
+          "visualEffect": "均匀修饰腿部肤色与线条过渡，在秋冬穿搭中保持修长利落的腿部剪影。"
+        },
+        {
+          "id": "acc-hat",
+          "zh": "帽子",
+          "en": "Hat",
+          "hierarchyGroup": {
+            "zh": "配饰",
+            "en": "Accessories"
+          },
+          "defaultScope": "accessories",
+          "concept": "佩戴于头顶的立体结构配饰，依帽冠与帽檐变化涵盖礼帽、贝雷、棒球帽等形制。",
+          "visualEffect": "重塑头部轮廓并投射柔和檐影于眉眼，迅速确立时代背景与鲜明个人风格。"
+        },
+        {
+          "id": "acc-gloves",
+          "zh": "手套",
+          "en": "Gloves",
+          "hierarchyGroup": {
+            "zh": "配饰",
+            "en": "Accessories"
+          },
+          "defaultScope": "accessories",
+          "concept": "分指或连指包裹手掌与腕部的配饰，材质覆盖皮革、针织、蕾丝与礼服缎面。",
+          "visualEffect": "强化手部姿态的雕琢感与材质对比，增添优雅仪式感或冷峻特工气息。"
+        },
+        {
+          "id": "acc-belt",
+          "zh": "腰带",
+          "en": "Belt",
+          "hierarchyGroup": {
+            "zh": "配饰",
+            "en": "Accessories"
+          },
+          "defaultScope": "accessories",
+          "concept": "环绕腰部并经扣头固定收束的皮革或织物带饰，兼具固定裤裙与分割比例功能。",
+          "visualEffect": "横向明确标定腰线位置，收紧宽松衣身并成为上下装衔接的精致金属焦点。"
+        },
+        {
+          "id": "acc-scarf",
+          "zh": "围巾",
+          "en": "Scarf",
+          "hierarchyGroup": {
+            "zh": "配饰",
+            "en": "Accessories"
+          },
+          "defaultScope": "accessories",
+          "concept": "绕颈披挂的长条或方形织物配饰，以羊绒、羊毛或真丝垂坠或打结呈现。",
+          "visualEffect": "在胸颈区域增添蓬松层次与柔美飘动线条，提亮面部气色并烘托季节氛围。"
+        },
+        {
+          "id": "acc-tie",
+          "zh": "领带",
+          "en": "Tie",
+          "hierarchyGroup": {
+            "zh": "配饰",
+            "en": "Accessories"
+          },
+          "defaultScope": "accessories",
+          "concept": "绕领结扎并沿衬衫前中垂落的窄长织物饰带，常见斜纹真丝与温莎结等经典结法。",
+          "visualEffect": "在前胸形成笔直向下的视觉中轴线，立刻赋予人物严肃商务或学院精英气质。"
+        },
+        {
+          "id": "acc-jewelry",
+          "zh": "首饰",
+          "en": "Jewelry",
+          "aliases": [
+            "佩饰"
+          ],
+          "hierarchyGroup": {
+            "zh": "配饰",
+            "en": "Accessories"
+          },
+          "defaultScope": "accessories",
+          "concept": "由贵金属、宝石或珍珠打造的耳饰、项链、戒指与手镯等精细身体点缀物。",
+          "visualEffect": "细小高光点在肌肤与织物间闪烁聚焦，显著提升人物的贵气、华丽与精致度。"
+        },
+        {
+          "id": "acc-eyewear",
+          "zh": "眼镜",
+          "en": "Eyewear",
+          "hierarchyGroup": {
+            "zh": "配饰",
+            "en": "Accessories"
+          },
+          "defaultScope": "accessories",
+          "concept": "架于鼻梁与双耳的光学镜架或墨镜，通过镜框几何形状与镜片反光修饰面部。",
+          "visualEffect": "在眼周建立利落框架焦点，赋予人物斯文知性、酷感神秘或复古摩登辨识度。"
+        }
+      ]
+    },
+    {
+      "id": "garment_purpose",
+      "name": {
+        "zh": "服装用途",
+        "en": "Garment Purpose"
+      },
+      "layer": "content",
+      "categoryId": "l1-garment-object",
+      "type": "M",
+      "applicableScopes": [
+        "outfit",
+        "character",
+        "subject"
+      ],
+      "defaultScope": "outfit",
+      "entries": [
+        {
+          "id": "wear-casual",
+          "zh": "日常服装",
+          "en": "Casual wear",
+          "concept": "面向日常生活与非正式社交的舒适着装体系，注重柔软面料与自由活动余量。",
+          "visualEffect": "画面呈现亲切自然、毫不紧绷的生活质感，拉近人物与观者的心理距离。"
+        },
+        {
+          "id": "wear-formal",
+          "zh": "正式服装",
+          "en": "Formal wear",
+          "concept": "遵循传统礼仪规范的庄重着装，强调考究剪裁、挺括面料与克制经典的配色。",
+          "visualEffect": "轮廓规整肃穆、细节一丝不苟，凸显人物的威望、礼节感与场合隆重度。"
+        },
+        {
+          "id": "wear-business",
+          "zh": "商务服装",
+          "en": "Business wear",
+          "concept": "适配现代职场与商务谈判的职业着装，以西装、衬衫与精纺裤裙为核心组合。",
+          "visualEffect": "色调沉稳克制、线条利落清晰，塑造专业干练、值得信赖的都市精英形象。"
+        },
+        {
+          "id": "wear-sportswear",
+          "zh": "运动服装",
+          "en": "Sportswear",
+          "concept": "针对体能训练与竞技活动设计的功能服装，融合弹力速干面料与人体工学拼接。",
+          "visualEffect": "贴合肌群的流线分割与明快色块充满动能，洋溢健康紧致的现代活力。"
+        },
+        {
+          "id": "wear-workwear",
+          "zh": "工作服",
+          "en": "Workwear",
+          "concept": "源于劳作与工业现场的耐磨实用服装，配备帆布丹宁厚料、加固车线与多口袋。",
+          "visualEffect": "粗犷硬挺的材质肌理与丰富功能袋饰，流露出扎实耐用与硬派街头粗粝感。"
+        },
+        {
+          "id": "wear-evening",
+          "zh": "礼服",
+          "en": "Evening wear",
+          "concept": "专为晚宴、红毯与盛大庆典打造的华美礼装，善用曳地裙摆、真丝天鹅绒与璀璨装饰。",
+          "visualEffect": "在灯光下流转华贵光泽与宏大廓形，烘托出高贵夺目的戏剧舞台魅力。"
+        },
+        {
+          "id": "wear-uniform",
+          "zh": "制服",
+          "en": "Uniform",
+          "concept": "代表特定职业、院校或组织身份的制式服装，具备统一的徽章、配色与制式结构。",
+          "visualEffect": "规整对称的制式元素带来强烈纪律感与秩序美，瞬间交代角色身份背景。"
+        },
+        {
+          "id": "wear-stage",
+          "zh": "舞台服装",
+          "en": "Stage costume",
+          "concept": "服务于剧场、演唱会与镜头表演的夸张造型服，强化远距离辨识度与光影反射。",
+          "visualEffect": "色彩浓烈、结构富有雕塑夸张感，在聚光灯下爆发极强的视觉冲击与表演张力。"
+        },
+        {
+          "id": "wear-outdoor",
+          "zh": "户外服装",
+          "en": "Outdoor wear",
+          "concept": "应对山地风雨与极端气候的机能服装，采用防水透气膜、压胶缝线与多层防风设计。",
+          "visualEffect": "硬朗哑光科技面料与立体防风帽袖交织，传递专业探险感与硬核荒野氛围。"
+        },
+        {
+          "id": "wear-sleepwear",
+          "zh": "睡衣",
+          "en": "Sleepwear",
+          "concept": "专为夜间休憩与居家放松设计的轻软衣物，宽松无硬质配件，亲肤透气。",
+          "visualEffect": "柔软垂坠的浅色调与松垮褶皱营造私密慵懒、宁静安适的居家氛围。"
+        }
+      ]
+    },
+    {
+      "id": "wearing_layer",
+      "name": {
+        "zh": "穿着层级",
+        "en": "Wearing Layer"
+      },
+      "layer": "content",
+      "categoryId": "l1-garment-object",
+      "type": "O",
+      "secondaryTypes": [
+        "R"
+      ],
+      "applicableScopes": [
+        "outfit"
+      ],
+      "defaultScope": "outfit",
+      "entries": [
+        {
+          "id": "layer-base",
+          "zh": "贴身层",
+          "en": "Base layer",
+          "concept": "直接接触肌肤的最内侧衣着层，承担吸湿排汗、保暖打底或私密承托功能。",
+          "visualEffect": "紧密贴合身体表面起伏，露出细腻肌肤边界，为外层穿搭奠定干净底层。"
+        },
+        {
+          "id": "layer-inner",
+          "zh": "内层",
+          "en": "Inner layer",
+          "concept": "位于外套内部的主要可见穿着层，如衬衫、T恤或针织衫，构成造型视觉核心。",
+          "visualEffect": "通过领口、胸前与袖口露出色彩质感，与外层形成明暗对比和纵深层次。"
+        },
+        {
+          "id": "layer-mid",
+          "zh": "中间层",
+          "en": "Mid layer",
+          "concept": "夹于内搭与最外层大衣之间的过渡保温层，如马甲、开衫或薄夹克。",
+          "visualEffect": "在敞开的前襟处叠加出丰富梯次与材质变化，显著提升整体穿搭的精致深度。"
+        },
+        {
+          "id": "layer-outer",
+          "zh": "外层",
+          "en": "Outer layer",
+          "concept": "包裹全身最外侧的防护与造型层，如大衣、风衣或夹克，决定人物第一视觉体量。",
+          "visualEffect": "主导整体外轮廓的宽窄与线条走向，赋予造型最直接的气场与季节指向。"
+        }
+      ]
+    },
+    {
+      "id": "garment_fit",
+      "name": {
+        "zh": "服装松量",
+        "en": "Garment Fit"
+      },
+      "layer": "content",
+      "categoryId": "l1-garment-object",
+      "type": "O",
+      "applicableScopes": [
+        "outfit"
+      ],
+      "defaultScope": "outfit",
+      "entries": [
+        {
+          "id": "fit-skin-tight",
+          "zh": "紧身",
+          "en": "Skin-tight",
+          "concept": "几乎零松量甚至负松量的高弹剪裁，面料呈拉伸状态紧绷包裹每一处体表起伏。",
+          "visualEffect": "彻底显现骨骼与肌肉曲线，仅在关节弯曲处出现细密放射状拉扯褶。"
+        },
+        {
+          "id": "fit-close",
+          "zh": "贴身",
+          "en": "Close-fitting",
+          "concept": "预留极少呼吸余量的贴体剪裁，顺应胸腰臀自然轮廓而不产生明显压迫紧绷感。",
+          "visualEffect": "清晰描摹优美体态曲线同时保持布面平滑，呈现精致克制的修身优雅。"
+        },
+        {
+          "id": "fit-fitted",
+          "zh": "合体",
+          "en": "Fitted",
+          "concept": "依人体标准结构精准收省与归拔的合体版型，肩线贴合骨点、腰身适度收束。",
+          "visualEffect": "衣身服帖平整、褶皱克制有序，塑造利落得体、比例协调的经典身姿。"
+        },
+        {
+          "id": "fit-regular",
+          "zh": "常规松量",
+          "en": "Regular fit",
+          "concept": "在身体与面料间留有适中空气余量的常规直身版型，不刻意收腰也不过分宽大。",
+          "visualEffect": "线条平顺自然、垂坠轻松，展现不过时且舒适端正的日常通用轮廓。"
+        },
+        {
+          "id": "fit-loose",
+          "zh": "宽松",
+          "en": "Loose-fitting",
+          "concept": "明显放大胸围、腰围与袖肥的宽松剪裁，布料脱离体表自由垂坠晃动。",
+          "visualEffect": "衣身形成宽大流畅的空气感褶皱，遮掩体态细节并散发随性慵懒的松弛美。"
+        },
+        {
+          "id": "fit-oversized",
+          "zh": "超宽松",
+          "en": "Oversized",
+          "concept": "大幅超越标准尺码的落肩阔形设计，肩线显著下移、衣长与袖长皆夸张放大。",
+          "visualEffect": "用极具建筑感的宏大衣身包裹躯体，形成强烈反差感与前卫潮流街头气场。"
+        }
+      ]
+    },
+    {
+      "id": "garment_hem_length",
+      "name": {
+        "zh": "服装下缘位置",
+        "en": "Hemline Length"
+      },
+      "layer": "content",
+      "categoryId": "l1-garment-object",
+      "type": "O",
+      "applicableScopes": [
+        "outfit"
+      ],
+      "defaultScope": "outfit",
+      "entries": [
+        {
+          "id": "hem-underbust",
+          "zh": "胸下长度",
+          "en": "Underbust-length",
+          "concept": "衣身下摆止于胸廓正下方的极短露胃剪裁，完整显露腰部与中腹肌肤。",
+          "visualEffect": "极大抬高上半身分割线，制造夸张的大长腿比例与热辣前卫的视觉焦点。"
+        },
+        {
+          "id": "hem-waist",
+          "zh": "腰部长度",
+          "en": "Waist-length",
+          "concept": "下摆精确落于自然细腰位置的短款衣长，与高腰下装自然衔接不显拖沓。",
+          "visualEffect": "清晰强调腰肢纤细转折，使上下身比例利落明快，整体体态更显轻盈挺拔。"
+        },
+        {
+          "id": "hem-hip",
+          "zh": "髋部长度",
+          "en": "Hip-length",
+          "concept": "下摆延伸至骨盆与胯骨最宽处附近的经典常规衣长，适度覆盖腰臀衔接区。",
+          "visualEffect": "自然平衡上下身视觉占比，线条过渡稳重协调，修饰腰腹线条且行动自如。"
+        },
+        {
+          "id": "hem-thigh",
+          "zh": "大腿长度",
+          "en": "Thigh-length",
+          "concept": "衣摆或裙摆止于大腿中段的中短长度，在遮掩臀部同时露出大部分双腿线条。",
+          "visualEffect": "兼顾潇洒体量与轻盈步态，显露出修长双腿并带来青春灵动的视觉节奏。"
+        },
+        {
+          "id": "hem-knee",
+          "zh": "膝部长度",
+          "en": "Knee-length",
+          "concept": "下缘精准落在膝盖骨上方或正中的经典中长比例，端庄得体且易于行走。",
+          "visualEffect": "露出最纤细的小腿曲线，在典雅知性与轻便干练之间取得稳妥的视觉平衡。"
+        },
+        {
+          "id": "hem-calf",
+          "zh": "小腿长度",
+          "en": "Calf-length",
+          "concept": "下摆垂落至小腿肚中下部的优雅迷笛长度，仅显露纤细脚踝与鞋履轮廓。",
+          "visualEffect": "大面积垂顺布料拉长纵向优雅线条，步履摇曳间透出浓厚复古浪漫韵味。"
+        },
+        {
+          "id": "hem-ankle",
+          "zh": "脚踝长度",
+          "en": "Ankle-length",
+          "concept": "衣裙或裤脚垂至脚踝骨位置的修长剪裁，完整覆盖双腿而保持下摆离地利落。",
+          "visualEffect": "形成近乎通体贯通的修长柱状剪影，端庄飘逸同时保留清晰可见的鞋履细节。"
+        },
+        {
+          "id": "hem-floor",
+          "zh": "及地长度",
+          "en": "Floor-length",
+          "concept": "衣摆垂触地面甚至微拖于地表的极限长度，常见于盛装礼服与庄重古典长袍。",
+          "visualEffect": "裙摆在地面铺展开流动褶浪，极大地强化尊贵仪式感、身高威仪与史诗气势。"
+        }
+      ]
+    },
+    {
+      "id": "waistline_height",
+      "name": {
+        "zh": "腰线高度",
+        "en": "Waistline Height"
+      },
+      "layer": "content",
+      "categoryId": "l1-garment-object",
+      "type": "O",
+      "applicableScopes": [
+        "outfit"
+      ],
+      "defaultScope": "outfit",
+      "entries": [
+        {
+          "id": "waist-low",
+          "zh": "低腰",
+          "en": "Low-rise",
+          "concept": "腰头落于肚脐下方髋骨边缘的低位穿法，拉长躯干中段并展露部分下腹或胯部。",
+          "visualEffect": "降低视觉重心并强调修长腰腹，散发千禧复古、叛逆随性与街头松弛感。"
+        },
+        {
+          "id": "waist-mid",
+          "zh": "中腰",
+          "en": "Mid-rise",
+          "concept": "腰线位于肚脐附近或略低于自然腰窝的标准高度，贴合人体常规解剖转折。",
+          "visualEffect": "上下身比例自然真实、毫不刻意，呈现舒适稳妥且经典耐看的日常体态。"
+        },
+        {
+          "id": "waist-high",
+          "zh": "高腰",
+          "en": "High-rise",
+          "concept": "腰头上提至自然最细腰际或肚脐上方，收束腹部并将下装起始点显著抬升。",
+          "visualEffect": "明显优化腿身比例、收细腰肢，塑造修长挺拔且极具复古优雅感的身形。"
+        },
+        {
+          "id": "waist-extra-high",
+          "zh": "超高腰",
+          "en": "Extra-high-rise",
+          "concept": "腰线高移至胸下肋骨位置的帝政式高腰结构，下半身衣料自胸下直接垂泻而下。",
+          "visualEffect": "创造修长梦幻的古典身材比例，流动垂褶赋予人物宛如女神般的轻盈修长感。"
+        }
+      ]
+    },
+    {
+      "id": "garment_silhouette",
+      "name": {
+        "zh": "衣身轮廓",
+        "en": "Garment Silhouette"
+      },
+      "layer": "content",
+      "categoryId": "l1-garment-object",
+      "type": "S",
+      "secondaryTypes": [
+        "M"
+      ],
+      "applicableScopes": [
+        "outfit"
+      ],
+      "defaultScope": "outfit",
+      "entries": [
+        {
+          "id": "sil-straight",
+          "zh": "直筒形轮廓",
+          "en": "Straight silhouette",
+          "concept": "肩、胸、腰、臀宽度近似且上下垂直落下的平直剪裁，不做明显收腰或放摆。",
+          "visualEffect": "轮廓简洁干练如直线条般利落，淡化身材起伏并凸显冷静克制的现代极简美。"
+        },
+        {
+          "id": "sil-a-line",
+          "zh": "A字形轮廓",
+          "en": "A-line silhouette",
+          "concept": "上身贴合肩胸、自腰部或腋下起向外呈斜直线均匀张开的梯形展开廓形。",
+          "visualEffect": "形似字母A的稳固优雅剪影，巧妙修饰臀胯宽度并在行走间呈现轻快俏丽感。"
+        },
+        {
+          "id": "sil-h-line",
+          "zh": "H形轮廓",
+          "en": "H-line silhouette",
+          "concept": "肩宽与下摆宽度呼应、腰部微松且整体呈修长矩形框架的建筑感直身轮廓。",
+          "visualEffect": "赋予人物挺拔干练的纵向视觉延伸感，中性大气且自带高级时装的冷峻气场。"
+        },
+        {
+          "id": "sil-x-line",
+          "zh": "X形轮廓",
+          "en": "X-line silhouette",
+          "concept": "强调宽舒肩部或丰盈裙摆，并在中段极致收紧腰线的经典沙漏型对称廓形。",
+          "visualEffect": "强烈对比纤细腰肢与舒展上下摆，淋漓尽致展现经典迪奥式优雅与女性曼妙张力。"
+        },
+        {
+          "id": "sil-cocoon",
+          "zh": "茧形轮廓",
+          "en": "Cocoon silhouette",
+          "concept": "肩部圆润、衣身中段呈弧线膨出而下摆微微向内收拢的蚕茧状立体廓形。",
+          "visualEffect": "圆弧包裹感柔和了身体棱角，在慵懒丰盈的体量中散发出先锋雕塑艺术感。"
+        },
+        {
+          "id": "sil-bell",
+          "zh": "钟形轮廓",
+          "en": "Bell silhouette",
+          "concept": "腰身收束后，下摆借由硬挺面料、褶裥或裙撑呈圆弧隆起张开的钟罩形轮廓。",
+          "visualEffect": "饱满立体的穹顶状裙摆极具华丽宫廷与少女戏剧感，静止时亦保持稳固造型。"
+        },
+        {
+          "id": "sil-mermaid",
+          "zh": "鱼尾形轮廓",
+          "en": "Mermaid silhouette",
+          "concept": "从胸腰至臀部和大腿全程紧身包裹，至膝部附近骤然绽放宽摆的鱼尾剪裁。",
+          "visualEffect": "戏剧性地刻画曼妙S形曲线与底部盛放波浪，尽显红毯礼服的奢华妩媚风姿。"
+        }
+      ]
+    },
+    {
+      "id": "neckline_shape",
+      "name": {
+        "zh": "领口形状",
+        "en": "Neckline Shape"
+      },
+      "layer": "content",
+      "categoryId": "l1-garment-object",
+      "type": "S",
+      "applicableScopes": [
+        "outfit"
+      ],
+      "defaultScope": "outfit",
+      "entries": [
+        {
+          "id": "neck-round",
+          "zh": "圆领口",
+          "en": "Round neckline",
+          "concept": "沿颈根呈自然圆形弧线闭合的经典基础领口，贴近锁骨上方。",
+          "visualEffect": "温和收束颈部轮廓，给人亲和整洁、端庄乖巧且百搭无攻击性的视觉感受。"
+        },
+        {
+          "id": "neck-v",
+          "zh": "V形领口",
+          "en": "V-neckline",
+          "concept": "前领左右两边以斜直线向胸前中央交汇成锐角的倒三角形开口领型。",
+          "visualEffect": "强烈的向下斜线视觉拉长颈部与脸型，露出锁骨增添利落修长与微性感韵味。"
+        },
+        {
+          "id": "neck-scoop",
+          "zh": "U形领口",
+          "en": "Scoop neckline",
+          "concept": "比圆领更宽且向下深挖的圆弧U形大领口，柔和敞开前胸上部肌肤。",
+          "visualEffect": "大面积圆润留白舒展胸颈视觉，温柔修饰肩宽并洋溢复古法式轻松气息。"
+        },
+        {
+          "id": "neck-square",
+          "zh": "方形领口",
+          "en": "Square neckline",
+          "concept": "由平直横底边与两条垂直侧边构成直角框架的几何方形开口领口。",
+          "visualEffect": "利落框出锁骨与方正胸前留白，带有浓郁文艺复兴宫廷优雅与精致复古气质。"
+        },
+        {
+          "id": "neck-boat",
+          "zh": "船形领口",
+          "en": "Boat neckline",
+          "concept": "横向宽阔延伸至双肩锁骨外端、前后领深极浅的一字平弧形船领。",
+          "visualEffect": "强调水平延展的优雅肩颈线条，凸显纤长天鹅颈与赫本式的经典法式端庄。"
+        },
+        {
+          "id": "neck-sweetheart",
+          "zh": "心形领口",
+          "en": "Sweetheart neckline",
+          "concept": "前胸领缘呈两道弧线向中央下凹汇合、宛如爱心上缘的曲线型抹胸或带袖领口。",
+          "visualEffect": "柔美呼应胸部自然弧度，突出浪漫甜美、复古优雅与娇俏灵动的女性魅力。"
+        },
+        {
+          "id": "neck-asymmetrical",
+          "zh": "斜肩领口",
+          "en": "Asymmetrical neckline",
+          "concept": "单侧露肩、领线自一侧肩头斜切跨过前胸通向另一侧腋下的不对称斜领。",
+          "visualEffect": "打破左右对称平衡制造动态斜向张力，尽显摩登前卫、雕塑感与古希腊韵味。"
+        },
+        {
+          "id": "neck-off-shoulder",
+          "zh": "露肩领口",
+          "en": "Off-the-shoulder neckline",
+          "concept": "领口整体滑落并环绕于双臂上端与胸线上缘，完整裸露双肩与锁骨的一字露肩领。",
+          "visualEffect": "平直横向展开双肩肌肤，散发浓郁夏日度假浪漫、娇美优雅与轻盈呼吸感。"
+        }
+      ]
+    },
+    {
+      "id": "collar_structure",
+      "name": {
+        "zh": "领部结构",
+        "en": "Collar Structure"
+      },
+      "layer": "content",
+      "categoryId": "l1-garment-object",
+      "type": "S",
+      "applicableScopes": [
+        "outfit"
+      ],
+      "defaultScope": "outfit",
+      "entries": [
+        {
+          "id": "collar-none",
+          "zh": "无领",
+          "en": "Collarless",
+          "concept": "领口仅以贴边、滚条或罗纹收净，不附加任何立起或翻折的独立领片结构。",
+          "visualEffect": "颈部线条彻底解放无遮挡，使画面更显极简清爽并突出颈饰与锁骨美感。"
+        },
+        {
+          "id": "collar-stand",
+          "zh": "立领",
+          "en": "Stand collar",
+          "concept": "无翻折领叶、围绕颈部向上直立贴合的窄条环形领结构，常见于中式立领与军装领。",
+          "visualEffect": "笔直托举颈部并拉高视觉重心，散发禁欲端庄、英挺干练或儒雅古典气度。"
+        },
+        {
+          "id": "collar-turn-down",
+          "zh": "翻领",
+          "en": "Turn-down collar",
+          "concept": "由领座与向下翻折的领叶构成的基础衬衫领结构，领尖自然垂落于锁骨两侧。",
+          "visualEffect": "在颈下形成工整对称的折角层次，传递经典规整、知性利落与学院日常感。"
+        },
+        {
+          "id": "collar-shawl",
+          "zh": "青果领",
+          "en": "Shawl collar",
+          "concept": "领片与前门襟连为一体、呈流畅无缺口圆弧向两侧外翻的连续青果形驳领。",
+          "visualEffect": "圆润丝滑的领缘曲线弱化硬朗棱角，赋予礼服与大衣华贵柔雅的绅士名媛气质。"
+        },
+        {
+          "id": "collar-notched-lapel",
+          "zh": "缺口驳领",
+          "en": "Notched lapel",
+          "concept": "上领片与下驳头在接缝处形成经典三角形开口缺口的西装标准平驳领结构。",
+          "visualEffect": "明快利落的几何切口兼具正式与日常亲和度，塑造挺括稳重的经典商务轮廓。"
+        },
+        {
+          "id": "collar-peaked-lapel",
+          "zh": "尖角驳领",
+          "en": "Peaked lapel",
+          "concept": "下驳头外角呈锐利尖角斜指肩部上方延伸的戗驳领，常配双排扣西装或礼服。",
+          "visualEffect": "凌厉向上的尖角线条强力展宽肩部气势，营造极具压迫感与威严的华贵气场。"
+        },
+        {
+          "id": "collar-turtleneck",
+          "zh": "高领",
+          "en": "Turtleneck",
+          "concept": "高耸筒状针织领片完整包覆整个颈部，常可向下自然翻折或呈堆叠褶皱贴合。",
+          "visualEffect": "完整包裹颈部形成极简修长的视觉延伸，凸显脸部立体感与沉静秋冬文艺气息。"
+        }
+      ]
+    },
+    {
+      "id": "sleeve_length",
+      "name": {
+        "zh": "袖长",
+        "en": "Sleeve Length"
+      },
+      "layer": "content",
+      "categoryId": "l1-garment-object",
+      "type": "O",
+      "applicableScopes": [
+        "outfit"
+      ],
+      "defaultScope": "outfit",
+      "entries": [
+        {
+          "id": "sleeve-none",
+          "zh": "无袖",
+          "en": "Sleeveless",
+          "concept": "袖窿直接收边而不接装任何袖片，完整裸露双臂与肩峰外侧边缘。",
+          "visualEffect": "消除衣袖横向视觉阻力，突出修长手臂线条与干爽轻盈的夏装或礼服姿态。"
+        },
+        {
+          "id": "sleeve-cap",
+          "zh": "盖肩袖",
+          "en": "Cap sleeves",
+          "concept": "仅微微覆盖肩头顶部并斜向收于腋下的极短弧形小袖片，腋下几乎不包裹。",
+          "visualEffect": "在露臂基础上柔和修饰肩头棱角，增添含蓄典雅的少女甜美与复古精致感。"
+        },
+        {
+          "id": "sleeve-short",
+          "zh": "短袖",
+          "en": "Short sleeves",
+          "concept": "袖口止于上臂中段、肘部以上的常规短袖长度，提供轻度肩臂遮覆与灵活度。",
+          "visualEffect": "利落切分上臂比例，让整体形象保持清爽自然、活力明快的日常休闲格调。"
+        },
+        {
+          "id": "sleeve-elbow",
+          "zh": "及肘袖",
+          "en": "Elbow-length sleeves",
+          "concept": "袖长恰好垂至手肘关节处的五分袖剪裁，遮盖整个上臂并完整露出前臂。",
+          "visualEffect": "平衡端庄与轻快感，巧妙修饰上臂线条，散发法式复古知性与沉稳松弛氛围。"
+        },
+        {
+          "id": "sleeve-three-quarter",
+          "zh": "七分袖",
+          "en": "Three-quarter sleeves",
+          "concept": "袖口落于肘部与手腕之间的七分长度，特意展露前臂下段与纤细手腕关节。",
+          "visualEffect": "留白腕部肌肤打破长袖沉闷，赋予人物灵巧优雅、轻盈考究的都市复古风韵。"
+        },
+        {
+          "id": "sleeve-long",
+          "zh": "长袖",
+          "en": "Long sleeves",
+          "concept": "袖身自肩头贯通覆盖至手腕尺骨处的全长衣袖，端庄完整地包覆整条手臂。",
+          "visualEffect": "流畅连贯的臂部线条拉长上身纵向视觉，营造沉稳正式、得体且保暖的观感。"
+        },
+        {
+          "id": "sleeve-extra-long",
+          "zh": "超长袖",
+          "en": "Extra-long sleeves",
+          "concept": "袖长刻意超出腕部覆盖半掌甚至垂过指尖的加长袖型，常在腕间堆叠自然褶纹。",
+          "visualEffect": "悬垂遮手的衣袖软化手势边界，营造慵懒脆弱、二次元萌感或前卫先锋氛围。"
+        }
+      ]
+    },
+    {
+      "id": "sleeve_attachment",
+      "name": {
+        "zh": "袖片接合",
+        "en": "Sleeve Attachment"
+      },
+      "layer": "content",
+      "categoryId": "l1-garment-object",
+      "type": "S",
+      "applicableScopes": [
+        "outfit"
+      ],
+      "defaultScope": "outfit",
+      "entries": [
+        {
+          "id": "sleeve-set-in",
+          "zh": "装袖",
+          "en": "Set-in sleeve",
+          "concept": "独立裁制的袖片通过弧形袖山精准缝入肩骨外侧袖窿，构成经典合体肩袖结构。",
+          "visualEffect": "肩峰转折利落清晰、手臂与衣身界限分明，塑造端正挺拔且干练的精神体态。"
+        },
+        {
+          "id": "sleeve-raglan",
+          "zh": "插肩袖",
+          "en": "Raglan sleeve",
+          "concept": "袖片向上延伸直达领口，以从腋下斜贯领缘的斜向接缝取代传统肩顶接缝。",
+          "visualEffect": "肩部线条顺滑圆润无硬棱，斜向拼线带来舒展的运动机能感与流畅动势。"
+        },
+        {
+          "id": "sleeve-cut-on",
+          "zh": "连肩袖",
+          "en": "Cut-on sleeve",
+          "concept": "袖身与前后衣片由整块面料一体裁出、肩袖之间无任何拼接缝线的连身结构。",
+          "visualEffect": "肩臂过渡浑然天成，抬臂时腋下拉出柔和自然斜褶，尽显宽舒飘逸的东方或复古韵味。"
+        },
+        {
+          "id": "sleeve-dropped-shoulder",
+          "zh": "落肩",
+          "en": "Dropped shoulder",
+          "concept": "刻意加宽衣身肩宽使袖窿接缝明显下移至上臂中上部，袖山高度随之降低。",
+          "visualEffect": "削弱硬朗肩角制造松垮下垂的视觉斜肩，散发浓郁街头慵懒感与时髦松弛度。"
+        }
+      ]
+    },
+    {
+      "id": "sleeve_shape",
+      "name": {
+        "zh": "袖身形态",
+        "en": "Sleeve Shape"
+      },
+      "layer": "content",
+      "categoryId": "l1-garment-object",
+      "type": "S",
+      "applicableScopes": [
+        "outfit"
+      ],
+      "defaultScope": "outfit",
+      "entries": [
+        {
+          "id": "sleeve-straight",
+          "zh": "直筒袖",
+          "en": "Straight sleeve",
+          "concept": "从袖山到袖口宽度基本一致、沿手臂自然垂直落下的基础筒形衣袖。",
+          "visualEffect": "线条干净克制无多余装饰量，让视觉注意力集中于整体身形与面料质感。"
+        },
+        {
+          "id": "sleeve-puff",
+          "zh": "泡泡袖",
+          "en": "Puff sleeve",
+          "concept": "在袖山或袖口密集抽褶形成圆鼓膨起球状体积的短袖或中袖立体造型。",
+          "visualEffect": "肩头蓬松圆润的体量横向衬托纤腰与小脸，洋溢浪漫童话与复古宫廷甜美感。"
+        },
+        {
+          "id": "sleeve-balloon",
+          "zh": "灯笼袖",
+          "en": "Balloon sleeve",
+          "concept": "全袖身宽大充盈、至手腕或肘部突然以橡筋或克夫收紧形成饱满气球状的衣袖。",
+          "visualEffect": "下半段沉甸甸的垂坠膨大体积与纤细腕部形成鲜明反差，尽显法式浪漫艺术感。"
+        },
+        {
+          "id": "sleeve-bell",
+          "zh": "喇叭袖",
+          "en": "Bell sleeve",
+          "concept": "上臂合体而从肘部向下呈斜线或弧线大幅张开的敞口钟罩状喇叭衣袖。",
+          "visualEffect": "抬手间宽大袖口如花瓣般飘摇垂落，增添灵动仙气、波西米亚风情与古典柔美。"
+        },
+        {
+          "id": "sleeve-leg-of-mutton",
+          "zh": "羊腿袖",
+          "en": "Leg-of-mutton sleeve",
+          "concept": "自肩头至上臂极度夸张蓬起抽褶，而手肘以下紧密贴合前臂收窄的维多利亚袖型。",
+          "visualEffect": "强烈夸大肩部建筑感并极度反衬纤细前臂，散发浓郁十九世纪戏剧华丽复古气质。"
+        },
+        {
+          "id": "sleeve-dolman",
+          "zh": "蝙蝠袖",
+          "en": "Dolman sleeve",
+          "concept": "腋下袖窿极度深阔直连腰侧、袖口却逐渐收窄贴腕的宽翼状连体蝙蝠衣袖。",
+          "visualEffect": "双臂展开时形成巨大的翼状柔和披褶，垂落时极具慵懒飘逸与神秘异域体量。"
+        }
+      ]
+    },
+    {
+      "id": "trouser_leg_shape",
+      "name": {
+        "zh": "裤腿轮廓",
+        "en": "Trouser Leg Silhouette"
+      },
+      "layer": "content",
+      "categoryId": "l1-garment-object",
+      "type": "S",
+      "applicableScopes": [
+        "outfit"
+      ],
+      "defaultScope": "outfit",
+      "entries": [
+        {
+          "id": "leg-skinny",
+          "zh": "紧身裤腿",
+          "en": "Skinny leg",
+          "concept": "从大腿、膝盖至脚踝全程紧密包裹腿部曲线的高弹窄脚修身裤管剪裁。",
+          "visualEffect": "完整显露纤细笔直的双腿线条，极度利落且易于塞入长靴凸显摩登酷感。"
+        },
+        {
+          "id": "leg-straight",
+          "zh": "直筒裤腿",
+          "en": "Straight leg",
+          "concept": "自大腿下缘垂直落至脚口、膝围与脚口宽度近乎相等的经典直筒裤型。",
+          "visualEffect": "以笔直纵向轮廓巧妙修饰腿型不直，呈现端庄利落、经久耐看的稳重比例。"
+        },
+        {
+          "id": "leg-tapered",
+          "zh": "锥形裤腿",
+          "en": "Tapered leg",
+          "concept": "臀部与大腿留有舒适活动余量，自膝盖向下逐渐内收变窄至脚踝的倒锥裤管。",
+          "visualEffect": "兼顾上段松弛感与下段利落感，凸显纤细脚踝并营造干练现代的都市节奏。"
+        },
+        {
+          "id": "leg-wide",
+          "zh": "宽裤腿",
+          "en": "Wide leg",
+          "concept": "从臀围起即保持充裕宽大围度直垂到底的阔腿剪裁，步态间布料离腿飘动。",
+          "visualEffect": "如裙摆般宏大垂顺的纵向柱体自带强劲气场，大幅拉长腿部并散发潇洒松弛感。"
+        },
+        {
+          "id": "leg-flared",
+          "zh": "喇叭裤腿",
+          "en": "Flared leg",
+          "concept": "大腿与膝盖以上修身贴合，自膝部以下向外呈流畅喇叭状逐渐放宽的裤脚造型。",
+          "visualEffect": "上收下放的律动曲线极具七十年代复古风情，行走时翻涌出修长摇曳的腿部线条。"
+        }
+      ]
+    },
+    {
+      "id": "garment_closure",
+      "name": {
+        "zh": "衣物开合方式",
+        "en": "Garment Closure"
+      },
+      "layer": "content",
+      "categoryId": "l1-garment-object",
+      "type": "M",
+      "applicableScopes": [
+        "outfit"
+      ],
+      "defaultScope": "outfit",
+      "entries": [
+        {
+          "id": "close-buttons",
+          "zh": "纽扣",
+          "en": "Buttons",
+          "concept": "通过缝制纽扣穿过对应锁眼扣合固定衣襟的传统机械开合结构，含单排或双排排列。",
+          "visualEffect": "沿门襟规律排列的扣粒形成精致节奏点，增添经典考究与手工裁缝质感。"
+        },
+        {
+          "id": "close-zipper",
+          "zh": "拉链",
+          "en": "Zipper",
+          "concept": "利用拉头带动左右金属或树脂链牙咬合分离的快速直线闭合装置。",
+          "visualEffect": "冷峻锋利的直线金属轨迹强化现代机能与运动酷感，拉开时形成利落V形开口。"
+        },
+        {
+          "id": "close-lacing",
+          "zh": "系带",
+          "en": "Lacing",
+          "concept": "在相对门襟打设气眼或布袢，以长绳交叉穿梭抽紧系牢的复古可调闭合方式。",
+          "visualEffect": "细密交错的绑绳网格富含中世纪与哥特手作韵味，在贴合处透出微妙肌肤缝隙。"
+        },
+        {
+          "id": "close-ties",
+          "zh": "绑带",
+          "en": "Ties",
+          "concept": "在领口、腰际或前襟缝接同料飘带，通过手动打结或蝴蝶结实现柔性闭合。",
+          "visualEffect": "自然垂落的柔软带尾随动作轻盈摇曳，增添温婉随性、田园或东方古风柔情。"
+        },
+        {
+          "id": "close-buckles",
+          "zh": "搭扣",
+          "en": "Buckles",
+          "concept": "借由金属或硬塑日字扣、针扣穿过皮带织带卡紧锁定的强力机械固定结构。",
+          "visualEffect": "硬朗醒目的金属扣件形成视觉重锚，赋予风衣、工装与机能服强烈的工业硬派气质。"
+        },
+        {
+          "id": "close-snaps",
+          "zh": "按扣",
+          "en": "Snap fasteners",
+          "concept": "由凹凸金属子母圆扣对压嵌合的快捷按扣结构，常见于夹克、牛仔与户外冲锋衣。",
+          "visualEffect": "圆润小巧的金属扣面点缀于门襟与口袋，传递利落率性的美式工装与休闲质感。"
+        },
+        {
+          "id": "close-hook-eye",
+          "zh": "钩扣",
+          "en": "Hook-and-eye fastening",
+          "concept": "隐藏于内侧门襟或领口的细小金属弯钩与挂环对扣结构，闭合后外观几乎隐形。",
+          "visualEffect": "保持服装正面极度平整纯净、不破坏整体线条，常见于精致礼服与高定剪裁。"
+        },
+        {
+          "id": "close-wrap",
+          "zh": "围裹",
+          "en": "Wrap fastening",
+          "concept": "左右前衣片在胸腹前大幅交叠环裹，仅靠腰带或侧扣固定的一片式围合结构。",
+          "visualEffect": "交叠前襟自然形成优雅斜向V领与流动腰褶，贴合体态且流露法式慵懒风情。"
+        },
+        {
+          "id": "close-pullover",
+          "zh": "套头构造",
+          "en": "Pullover construction",
+          "concept": "省去门襟扣件、依托面料弹性或宽大领口直接由头顶套穿的完整封闭衣身。",
+          "visualEffect": "正面布面连续完整无断层干扰，最大程度呈现图案印花与纯净简约的廓形。"
+        }
+      ]
+    },
+    {
+      "id": "garment_construction",
+      "name": {
+        "zh": "服装结构工艺",
+        "en": "Garment Construction"
+      },
+      "layer": "content",
+      "categoryId": "l1-garment-object",
+      "type": "M",
+      "applicableScopes": [
+        "outfit"
+      ],
+      "defaultScope": "outfit",
+      "entries": [
+        {
+          "id": "const-pleats",
+          "zh": "褶裥",
+          "en": "Pleats",
+          "concept": "将布料按规律折叠并经高温压烫定型的立体褶裥工艺，含风琴褶、工字褶与刀褶。",
+          "visualEffect": "明暗交替的锐利纵向折线极具几何韵律，行动时张合闪烁出灵动的立体层次。"
+        },
+        {
+          "id": "const-gathers",
+          "zh": "抽褶",
+          "en": "Gathers",
+          "concept": "在缝份边缘抽线将宽幅布料自然收拢缩皱，形成细密不规则柔软立体皱褶。",
+          "visualEffect": "柔和蓬松的波纹肌理赋予衣裙轻盈空气感，增添浪漫甜美与田园手作柔情。"
+        },
+        {
+          "id": "const-darts",
+          "zh": "收省",
+          "en": "Darts",
+          "concept": "在布片内部缝去楔形余量，使平面布料顺应胸腰臀三维曲面隆起贴合的立体剪裁工艺。",
+          "visualEffect": "细微流畅的指向性缝线消除多余空鼓，让衣身呈现精准如雕塑般的贴体曲线。"
+        },
+        {
+          "id": "const-panel",
+          "zh": "拼接构造",
+          "en": "Panel construction",
+          "concept": "将多块不同形状、色彩或材质的独立裁片按结构线精确拼接成完整衣身的工艺。",
+          "visualEffect": "醒目的结构分割线勾勒立体体块与色块对比，注入强烈设计感与雕塑轮廓。"
+        },
+        {
+          "id": "const-quilting",
+          "zh": "绗缝",
+          "en": "Quilting",
+          "concept": "将表布、蓬松絮棉与里布叠合后以菱格、条纹或波浪车线缝合固定成凸起格纹。",
+          "visualEffect": "饱满凹凸的立体几何格纹捕捉柔和明暗过渡，呈现温暖蓬松且考究的实用肌理。"
+        },
+        {
+          "id": "const-binding",
+          "zh": "包边",
+          "en": "Binding",
+          "concept": "使用窄幅斜裁布条或皮条包裹毛边并压线固定，兼顾加固边缘与撞色勾边装饰。",
+          "visualEffect": "清晰利落的线条沿领口袖缘游走勾勒，显著提升服装结构轮廓的精致辨识度。"
+        },
+        {
+          "id": "const-seamless",
+          "zh": "无缝构造",
+          "en": "Seamless construction",
+          "concept": "运用圆筒一体编织、热压黏合或激光切割消除传统车缝骨位的无痕制衣工艺。",
+          "visualEffect": "表面光滑连贯无凹凸线迹干扰，呈现极致贴肤流畅的未来科技与极简高级感。"
+        },
+        {
+          "id": "const-cutouts",
+          "zh": "镂空剪裁",
+          "en": "Cutouts",
+          "concept": "在肩部、腰侧、后背或胸前刻意挖空几何或曲线视窗以展露局部肌肤的剪裁手法。",
+          "visualEffect": "布料与肌肤的虚实切割打破大面积沉闷，制造前卫大胆且极具张力的视觉聚焦。"
+        },
+        {
+          "id": "const-slits",
+          "zh": "开衩",
+          "en": "Slits",
+          "concept": "在裙摆、衣摆侧缝或袖口保留未缝合开口，便于迈步活动并增添隐约透视层次。",
+          "visualEffect": "静止时含蓄内敛，行走间随步幅自然分合展露腿部线条，赋予画面优雅动势。"
+        }
+      ]
+    },
+    {
+      "id": "pocket_construction",
+      "name": {
+        "zh": "口袋构造",
+        "en": "Pocket Construction"
+      },
+      "layer": "content",
+      "categoryId": "l1-garment-object",
+      "type": "S",
+      "secondaryTypes": [
+        "M"
+      ],
+      "exclusiveInScope": false,
+      "applicableScopes": [
+        "outfit"
+      ],
+      "defaultScope": "outfit",
+      "entries": [
+        {
+          "id": "pocket-patch",
+          "zh": "贴袋",
+          "en": "Patch pocket",
+          "concept": "将独立裁制的袋片直接缝贴于服装外表面的立体外置口袋，常见于工装与休闲外套。",
+          "visualEffect": "在衣身表面形成清晰凸起的几何块面，增添实用粗犷的街头与休闲视觉层次。"
+        },
+        {
+          "id": "pocket-welt",
+          "zh": "嵌线袋",
+          "en": "Welt pocket",
+          "concept": "在衣片开剪一字口并仅于外部显露窄条滚边袋唇，袋囊完全隐藏于衣身内侧的工艺。",
+          "visualEffect": "外观极度平整含蓄、仅留精致细线，彰显西装与高级大衣的克制匠心与正式感。"
+        },
+        {
+          "id": "pocket-in-seam",
+          "zh": "插袋",
+          "en": "In-seam pocket",
+          "concept": "直接顺着侧缝或分割线隐蔽开口缝制的侧插袋，表面不破坏布料完整平面。",
+          "visualEffect": "保持连衣裙与大衣侧身流畅纯净，双手插袋时自然牵引出松弛潇洒的斜向衣褶。"
+        },
+        {
+          "id": "pocket-flap",
+          "zh": "翻盖袋",
+          "en": "Flap pocket",
+          "concept": "在袋口上方附加一片向下垂覆的可翻折布盖，常配纽扣或按扣防雨防脱落。",
+          "visualEffect": "横向袋盖增添经典对称的立体阴影层次，强化军装、西装与户外服的稳重机能感。"
+        }
+      ]
+    },
+    {
+      "id": "garment_embellishment",
+      "name": {
+        "zh": "服装装饰",
+        "en": "Garment Embellishment"
+      },
+      "layer": "content",
+      "categoryId": "l1-garment-object",
+      "type": "M",
+      "applicableScopes": [
+        "outfit",
+        "accessories"
+      ],
+      "defaultScope": "outfit",
+      "entries": [
+        {
+          "id": "emb-embroidery",
+          "zh": "刺绣装饰",
+          "en": "Embroidery",
+          "concept": "以彩线、丝线或金银线在织物表面针脚穿梭绣制花卉、徽章或纹样的立体装饰。",
+          "visualEffect": "细腻凸起的丝光针脚赋予布面丰富浮雕肌理，散发华贵宫廷或温润手作民族韵味。"
+        },
+        {
+          "id": "emb-lace-trim",
+          "zh": "蕾丝饰边",
+          "en": "Lace trim",
+          "concept": "在领口、袖口或裙摆边缘拼接精巧镂空花卉网眼蕾丝花边的柔美镶边装饰。",
+          "visualEffect": "轻盈半透的精致雕花柔化服装硬边界，营造浪漫复古、娇美精致的梦幻层次。"
+        },
+        {
+          "id": "emb-ruffles",
+          "zh": "荷叶边",
+          "en": "Ruffles",
+          "concept": "将斜裁或抽褶的长条薄布缝缀于衣缘，形成层叠起伏波浪卷边的立体饰边工艺。",
+          "visualEffect": "繁复轻盈的波浪褶影随动摇曳，显著增添浪漫甜美、洛可可华丽与俏皮动感。"
+        },
+        {
+          "id": "emb-fringe",
+          "zh": "流苏",
+          "en": "Fringe",
+          "concept": "沿衣摆、袖缘或披肩排列垂挂密集细长丝穗、皮条或珠串的悬垂线状装饰。",
+          "visualEffect": "静止时拉长垂坠质感，转身步履间万千丝穗飞扬摆动，充满波西米亚与爵士狂放动感。"
+        },
+        {
+          "id": "emb-bows",
+          "zh": "蝴蝶结",
+          "en": "Bows",
+          "concept": "用缎带或同色布料系扎或缝制于领口、腰际与肩头的对称双环飘带结饰。",
+          "visualEffect": "聚焦视觉并注入甜美浪漫与礼盒般的仪式精致感，柔和平衡硬朗剪裁线条。"
+        },
+        {
+          "id": "emb-beadwork",
+          "zh": "珠饰",
+          "en": "Beadwork",
+          "concept": "以手工将细密玻璃米珠、珍珠或管珠按图案逐粒缝缀于薄纱或礼服面料的工艺。",
+          "visualEffect": "颗粒状微光随光线流转出内敛深邃的星芒层次，极尽高级定制的奢华匠心。"
+        },
+        {
+          "id": "emb-sequins",
+          "zh": "亮片",
+          "en": "Sequins",
+          "concept": "将反光金属色或镭射小圆片鱼鳞般密集缝覆于布面，形成镜面闪烁表层的装饰。",
+          "visualEffect": "随身体移动折射出耀眼跳动的碎钻光斑，瞬间点燃华丽迪斯科与舞台焦点的璀璨张力。"
+        },
+        {
+          "id": "emb-studs",
+          "zh": "铆钉",
+          "en": "Studs",
+          "concept": "在皮革或丹宁边缘钉嵌圆锥、金字塔或半球形金属铆钉的硬核加固与饰边工艺。",
+          "visualEffect": "尖锐冰冷的金属高光阵列打破沉闷，释放强烈朋克摇滚、机车反叛与锋利气场。"
+        },
+        {
+          "id": "emb-applique",
+          "zh": "贴花",
+          "en": "Appliqué",
+          "concept": "将裁剪成特定图案的异色或异质布片贴缝于底布之上，以锁边或绣线固定的装饰。",
+          "visualEffect": "形成鲜明清晰的浮雕色块与材质撞击，带来生动活泼的插画叙事感与街头手工魅力。"
+        },
+        {
+          "id": "emb-metal-hardware",
+          "zh": "金属饰件",
+          "en": "Metal hardware",
+          "concept": "在服装结构节点配置金属链条、D形环、扣眼或拉环等工业质感五金装饰构件。",
+          "visualEffect": "冷冽光亮的金属质感与柔软织物强烈碰撞，赋予造型摩登先锋、赛博或暗黑机能锋芒。"
+        }
+      ]
+    },
+    {
+      "id": "base_posture",
+      "name": {
+        "zh": "身体基础姿态",
+        "en": "Base Body Posture"
+      },
+      "layer": "content",
+      "categoryId": "l1-action-pose",
+      "type": "S",
+      "applicableScopes": [
+        "subject",
+        "character",
+        "body"
+      ],
+      "defaultScope": "character",
+      "tier": "quick",
+      "entries": [
+        {
+          "id": "pose-standing",
+          "zh": "站立",
+          "en": "Standing",
+          "concept": "双足或单足稳固支撑于地面、躯干与下肢呈垂直舒展状态的人体基础直立姿态。",
+          "visualEffect": "完整展现全身比例、服装自然垂坠与清晰纵向中轴线，传递挺拔自信的稳重气场。"
+        },
+        {
+          "id": "pose-sitting",
+          "zh": "坐姿",
+          "en": "Sitting",
+          "concept": "臀部与大腿落座于椅面、台阶或地面承重，髋膝关节屈折并使躯干保持相对直立。",
+          "visualEffect": "重心下沉压缩纵向体量，营造亲切松弛、专注沉思或优雅从容的叙事氛围。"
+        },
+        {
+          "id": "pose-kneeling",
+          "zh": "跪姿",
+          "en": "Kneeling",
+          "concept": "单膝或双膝触地承重、小腿向后折曲，上半身直立或微倾的屈膝跪地姿态。",
+          "visualEffect": "显著降低人物视觉高度，赋予画面虔诚祈祷、谦卑致敬、亲密贴近或戏剧脆弱感。"
+        },
+        {
+          "id": "pose-squatting",
+          "zh": "蹲姿",
+          "en": "Squatting",
+          "concept": "双足着地而髋膝踝深度折叠，臀部贴近脚跟、重心极度低沉的紧凑下蹲姿态。",
+          "visualEffect": "四肢紧密折叠形成强烈紧凑三角形构图，展现街头叛逆、伺机蓄力或观察低物的动感。"
+        },
+        {
+          "id": "pose-prone",
+          "zh": "俯卧",
+          "en": "Lying prone",
+          "concept": "胸腹向下紧贴支撑面平伏延展的俯卧姿态，常配合双肘支地抬头或下颌轻垫。",
+          "visualEffect": "躯干贴地拉出舒展水平线条，流露慵懒惬意、隐蔽潜伏或私密松弛的贴近视感。"
+        },
+        {
+          "id": "pose-supine",
+          "zh": "仰卧",
+          "en": "Lying supine",
+          "concept": "脊背与后脑着地、面部与胸腹朝向上方完全敞开的水平仰躺姿态。",
+          "visualEffect": "人物彻底卸下防备舒展四肢，在俯拍或侧视中营造梦幻漂浮、疲惫释怀或静谧浪漫感。"
+        },
+        {
+          "id": "pose-side-lying",
+          "zh": "侧卧",
+          "en": "Side-lying",
+          "concept": "身体单侧肩胯承重贴合支撑面、双腿自然微曲叠放的侧身卧姿，常单手支颐。",
+          "visualEffect": "凸显腰臀与肩背起伏的柔和波浪轮廓，散发古典油画般的慵懒魅惑与宁静叙事美。"
+        },
+        {
+          "id": "pose-reclining",
+          "zh": "斜倚",
+          "en": "Reclining",
+          "concept": "躯干向后斜靠于扶手、靠垫或墙面，重心分散于背臀的半躺半坐舒展姿态。",
+          "visualEffect": "倾斜对角线打破僵硬垂直感，营造奢华享乐、随性傲慢或轻松惬意的松弛氛围。"
+        },
+        {
+          "id": "pose-bending-over",
+          "zh": "弯腰",
+          "en": "Bending over",
+          "concept": "以髋关节为轴带动脊柱向前明显折曲俯身，头胸低于常规站立高度的弯腰动作。",
+          "visualEffect": "强烈的前倾透视拉近上半身与镜头距离，呈现专注探察、劳作互动或俏皮灵动感。"
+        },
+        {
+          "id": "pose-airborne",
+          "zh": "腾空",
+          "en": "Airborne",
+          "concept": "身体完全脱离地面与所有支撑物、悬停于空中并借惯性或漂浮感维持的凌空状态。",
+          "visualEffect": "失重腾空打破重力束缚，发丝与衣袂四散扬起，带来震撼的超现实张力与爆发瞬间。"
+        }
+      ]
+    },
+    {
+      "id": "locomotion_action",
+      "name": {
+        "zh": "运动行为",
+        "en": "Kinetic Action"
+      },
+      "layer": "content",
+      "categoryId": "l1-action-pose",
+      "type": "M",
+      "secondaryTypes": [
+        "T"
+      ],
+      "applicableScopes": [
+        "subject",
+        "character",
+        "body"
+      ],
+      "defaultScope": "character",
+      "entries": [
+        {
+          "id": "act-walking",
+          "zh": "行走",
+          "en": "Walking",
+          "concept": "双腿交替迈出与蹬地、双臂反向自然摆动、重心在两足间连续平移的常规步态。",
+          "visualEffect": "腿部呈剪刀形跨步与衣摆微扬，为画面注入自然连贯的日常叙事流与前行节奏。"
+        },
+        {
+          "id": "act-running",
+          "zh": "奔跑",
+          "en": "Running",
+          "concept": "躯干前倾、双腿大步高频蹬伸并出现双脚离地腾空相的快速前进运动姿态。",
+          "visualEffect": "倾斜身体轴线、紧绷腿肌与向后飞舞的发丝衣角，爆发出急迫速度感与青春动能。"
+        },
+        {
+          "id": "act-jumping",
+          "zh": "跳跃",
+          "en": "Jumping",
+          "concept": "下肢强力蹬伸爆发向上或向前跃起、身体在最高点或上升期舒展收缩的腾跃动作。",
+          "visualEffect": "定格高空滞留的昂扬瞬间，大幅延展的肢体剪影传递欢呼雀跃、轻盈自由与强烈张力。"
+        },
+        {
+          "id": "act-dancing",
+          "zh": "舞蹈",
+          "en": "Dancing",
+          "concept": "伴随内在韵律协调头肩腰胯与四肢伸展转折、强调线条流动与平衡美感的肢体律动。",
+          "visualEffect": "优雅弯曲的动态弧线与飘逸衣裙相呼应，洋溢音乐般的抒情美感与生命表现力。"
+        },
+        {
+          "id": "act-spinning",
+          "zh": "旋转",
+          "en": "Spinning",
+          "concept": "以单足或身体纵轴为中心高速自转，带动肩胯延迟扭转与离心甩动的旋转动作。",
+          "visualEffect": "宽大裙摆与长发借离心力呈螺旋状水平绽开，瞬间充满灵动飞扬的华丽动势。"
+        },
+        {
+          "id": "act-stretching",
+          "zh": "伸展",
+          "en": "Stretching",
+          "concept": "充分拉长脊柱、胸廓或四肢肌群至舒展极限的伸懒腰、拉筋或舒展肢体动作。",
+          "visualEffect": "肢体呈开放放射状延伸，凸显修长柔韧的肌肉线条，传递晨起惬意或蓄势舒畅感。"
+        },
+        {
+          "id": "act-climbing",
+          "zh": "攀爬",
+          "en": "Climbing",
+          "concept": "手脚协同抓握支点交替上移、重心紧贴岩壁梯架向上攀升的对抗重力动作。",
+          "visualEffect": "四肢不对称发力与清晰背臂肌肉隆起，营造紧张险峻的征服感与垂直空间纵深。"
+        },
+        {
+          "id": "act-swimming",
+          "zh": "游泳",
+          "en": "Swimming",
+          "concept": "身躯水平舒展于水中，依托双臂划水与双腿打水克服流体阻力前行的泳姿动作。",
+          "visualEffect": "流线型舒展体态伴随水花折射与飘荡气泡，呈现失重轻盈、清透动感的水下美感。"
+        },
+        {
+          "id": "act-swinging",
+          "zh": "挥动",
+          "en": "Swinging",
+          "concept": "以肩或腰为轴带动手臂、身体或手持物件沿弧线大幅度甩动扫掠的摆动动作。",
+          "visualEffect": "清晰强劲的弧形运动轨迹引导视线流动，释放干脆凌厉的爆发力或轻快节奏感。"
+        },
+        {
+          "id": "act-throwing",
+          "zh": "投掷",
+          "en": "Throwing",
+          "concept": "经转髋拉肩蓄力后鞭打式前挥手臂、将全身动能集中释放于出手瞬间的投掷动作。",
+          "visualEffect": "极度扭转的反弓躯干与猛烈伸展的臂膀构成强烈张力，定格极具冲击的发力顶点。"
+        }
+      ]
+    },
+    {
+      "id": "weight_distribution",
+      "name": {
+        "zh": "身体承重",
+        "en": "Weight Distribution"
+      },
+      "layer": "content",
+      "categoryId": "l1-action-pose",
+      "type": "S",
+      "applicableScopes": [
+        "character",
+        "body",
+        "subject"
+      ],
+      "defaultScope": "character",
+      "entries": [
+        {
+          "id": "weight-even",
+          "zh": "双腿承重",
+          "en": "Even weight distribution",
+          "concept": "身体重力垂直平均落于左右双足足底，骨盆水平、双膝受力均衡的对称承重状态。",
+          "visualEffect": "构图端庄稳定如柱石，传递踏实坦荡、严肃坚定或规整纪念碑式的平衡观感。"
+        },
+        {
+          "id": "weight-left",
+          "zh": "左腿承重",
+          "en": "Weight on left leg",
+          "concept": "全身主要重量集中压在左腿，左髋自然微微顶出、右腿放松屈膝轻点地面的偏重站姿。",
+          "visualEffect": "打破左右对称僵硬感，勾勒柔和斜向胯线，散发随性松弛且富有古典韵律的优雅。"
+        },
+        {
+          "id": "weight-right",
+          "zh": "右腿承重",
+          "en": "Weight on right leg",
+          "concept": "重心整体偏移并由右腿垂直支撑，右胯略微外顶、左腿轻松外展或前探的偏重承重。",
+          "visualEffect": "形成向右倾斜的流畅S形体感转折，使站姿生动自然、摆脱木讷直立的呆板印象。"
+        },
+        {
+          "id": "weight-single-support",
+          "zh": "单点外部支撑",
+          "en": "Single external support",
+          "concept": "除足部外借由单手扶墙、单肩倚栏或单肘撑桌等单一外部支点分担重心的倚靠状态。",
+          "visualEffect": "身体轴线自然斜向支撑物，显著软化紧绷姿态，流露慵懒自信或故事感十足的松弛。"
+        },
+        {
+          "id": "weight-multi-support",
+          "zh": "多点支撑",
+          "en": "Multiple supports",
+          "concept": "身体通过手肘、膝盖、后背与双足等多处支点同时接触环境分散重力的稳固支撑。",
+          "visualEffect": "人与家具或环境紧密咬合交融，呈现极度安逸贴合、复杂立体或蓄力盘踞的空间层次。"
+        }
+      ]
+    },
+    {
+      "id": "torso_posture",
+      "name": {
+        "zh": "躯干姿态",
+        "en": "Torso Posture"
+      },
+      "layer": "content",
+      "categoryId": "l1-action-pose",
+      "type": "M",
+      "applicableScopes": [
+        "character",
+        "body",
+        "subject"
+      ],
+      "defaultScope": "character",
+      "entries": [
+        {
+          "id": "torso-upright",
+          "zh": "直立躯干",
+          "en": "Upright torso",
+          "concept": "脊柱维持自然生理曲度向上垂直延伸、头胸骨盆三点居于同一垂线的端正躯干态。",
+          "visualEffect": "身姿挺拔利落、精神饱满，赋予人物端庄礼仪感、自律气质与清晰流畅的衣身垂坠。"
+        },
+        {
+          "id": "torso-forward-lean",
+          "zh": "前倾",
+          "en": "Forward lean",
+          "concept": "整个上身自骨盆起向前方倾斜探出，胸肩越过脚尖垂直面以主动贴近目标。",
+          "visualEffect": "制造强烈的视觉逼近感与专注倾听氛围，强化人物的急切好奇、侵略性或动态冲势。"
+        },
+        {
+          "id": "torso-backward-lean",
+          "zh": "后仰",
+          "en": "Backward lean",
+          "concept": "脊柱与胸廓向后方倾斜敞开，重心后移并抬高胸口角度的仰身舒展躯干姿态。",
+          "visualEffect": "展现居高临下的傲慢慵懒、陶醉迎风或受惊退避的戏剧空间纵深与张力。"
+        },
+        {
+          "id": "torso-side-lean",
+          "zh": "侧倾",
+          "en": "Side lean",
+          "concept": "脊柱沿冠状面向左侧或右侧平滑弯曲倾斜，使一侧腰线拉长舒展、另一侧柔和收缩。",
+          "visualEffect": "形成优美柔韧的C形或S形侧弯弧线，大幅增添俏皮娇媚、舞蹈韵律或随性平衡感。"
+        },
+        {
+          "id": "torso-twist",
+          "zh": "躯干扭转",
+          "en": "Torso twist",
+          "concept": "骨盆与肩线沿身体纵轴朝相反方向旋转扭动，使胸腹与脊柱产生螺旋状错位角度。",
+          "visualEffect": "螺旋扭转打破平面正视的单调，拉出立体衣褶并凸显回眸凝望或蓄力爆发的雕塑感。"
+        },
+        {
+          "id": "torso-rounded-back",
+          "zh": "弓背",
+          "en": "Rounded back",
+          "concept": "胸椎明显向后弓起、双肩内扣收拢，胸腔呈向内收缩保护状的含胸弓背躯干姿态。",
+          "visualEffect": "柔和弯曲的背部线条流露脆弱内敛、疲惫颓废、阴郁防备或专注伏案的细腻情绪。"
+        },
+        {
+          "id": "torso-open-chest",
+          "zh": "挺胸",
+          "en": "Open chest",
+          "concept": "肩胛骨向后下方收紧、锁骨舒展拓宽，胸骨微微前挺抬升的昂扬开放胸廓状态。",
+          "visualEffect": "肩背显得宽阔挺拔且充满呼吸感，瞬间树立自信骄傲、坦荡无畏与英雄气概。"
+        }
+      ]
+    },
+    {
+      "id": "body_orientation",
+      "name": {
+        "zh": "身体朝向",
+        "en": "Body Orientation"
+      },
+      "layer": "content",
+      "categoryId": "l1-action-pose",
+      "type": "S",
+      "secondaryTypes": [
+        "O"
+      ],
+      "applicableScopes": [
+        "subject",
+        "character",
+        "body"
+      ],
+      "defaultScope": "character",
+      "entries": [
+        {
+          "id": "orient-front",
+          "zh": "正面朝向",
+          "en": "Front-facing",
+          "concept": "双肩与骨盆正面完全平行于画面平面、躯干与面部笔直朝向镜头方向的正面朝向。",
+          "visualEffect": "左右对称带来极强直接对话感与视觉压迫力，适合肖像定妆、权威宣告与服装全览。"
+        },
+        {
+          "id": "orient-three-quarter-front",
+          "zh": "四分之三正面",
+          "en": "Three-quarter front",
+          "concept": "身体相对镜头水平偏转约三十至四十五度，既展现大部分正面又显露一侧厚度轮廓。",
+          "visualEffect": "最经典的显瘦立体角度，借肩宽透视压缩增添纵深感，让人物优雅生动不显呆板。"
+        },
+        {
+          "id": "orient-side",
+          "zh": "侧面朝向",
+          "en": "Side-facing",
+          "concept": "身体转至与镜头呈九十度垂直，完整呈现鼻梁、胸背起伏与肢体前后跨度的纯侧身。",
+          "visualEffect": "宛如浮雕般纯粹勾勒外轮廓剪影，强调行进方向感、沉静抽离感与精致侧颜线条。"
+        },
+        {
+          "id": "orient-three-quarter-rear",
+          "zh": "四分之三背面",
+          "en": "Three-quarter rear",
+          "concept": "躯干背对镜头并微微斜转约四十五度，展现大面积背部肩线与局部侧身轮廓。",
+          "visualEffect": "常与转头回眸搭配，营造欲走还留的神秘故事感、优雅背影线条与丰富画面纵深。"
+        },
+        {
+          "id": "orient-back",
+          "zh": "背面朝向",
+          "en": "Back-facing",
+          "concept": "脊背、后脑与双肩完全背向镜头朝向远方景深、完全隐去面部表情的纯背面朝向。",
+          "visualEffect": "引导观者顺人物视角望向广阔场景，极大激发孤独沉思、悬念未知与史诗叙事想象。"
+        }
+      ]
+    },
+    {
+      "id": "head_action",
+      "name": {
+        "zh": "头部动作",
+        "en": "Head Action"
+      },
+      "layer": "content",
+      "categoryId": "l1-action-pose",
+      "type": "M",
+      "applicableScopes": [
+        "character",
+        "face",
+        "subject"
+      ],
+      "defaultScope": "character",
+      "entries": [
+        {
+          "id": "head-down",
+          "zh": "低头",
+          "en": "Head tilted downward",
+          "concept": "颈椎前屈带动下颌收近锁骨、头顶略微朝向镜头倾斜的俯首低头动作。",
+          "visualEffect": "额发与眉弓阴影轻覆眼周，传递羞涩内敛、沉思哀伤、谦卑恭敬或专注凝视低处感。"
+        },
+        {
+          "id": "head-up",
+          "zh": "抬头",
+          "en": "Head tilted upward",
+          "concept": "颈部伸展抬起下颌、面部朝向上方天空或高处目标敞开的仰首抬头动作。",
+          "visualEffect": "拉长优美颈部线条并承接顶部天光，散发憧憬希望、骄傲睥睨或呼吸自由的昂扬情绪。"
+        },
+        {
+          "id": "head-tilt-side",
+          "zh": "侧倾头部",
+          "en": "Head tilted sideways",
+          "concept": "头部保持朝前而向左侧或右侧肩部轻微歪斜，使双眼连线偏离水平轴的侧倾动作。",
+          "visualEffect": "瞬间软化严肃气息，传递天真好奇、温柔倾听、俏皮撒娇或暗藏诡谲的微妙戏剧感。"
+        },
+        {
+          "id": "head-turned",
+          "zh": "转头",
+          "en": "Turned head",
+          "concept": "颈部绕纵轴明显向左或向右旋转，使面部朝向与双肩躯干朝向形成鲜明夹角。",
+          "visualEffect": "拉紧胸锁乳突肌展现精致下颌线，营造瞬间回眸、警觉察看或打破呆板的灵动张力。"
+        }
+      ]
+    },
+    {
+      "id": "arm_action",
+      "name": {
+        "zh": "手臂动作",
+        "en": "Arm Action"
+      },
+      "layer": "content",
+      "categoryId": "l1-action-pose",
+      "type": "M",
+      "secondaryTypes": [
+        "R"
+      ],
+      "applicableScopes": [
+        "character",
+        "body",
+        "subject"
+      ],
+      "defaultScope": "character",
+      "entries": [
+        {
+          "id": "arm-relaxed",
+          "zh": "手臂自然下垂",
+          "en": "Arms relaxed",
+          "concept": "双肩卸力下沉、双臂顺重力自然垂放于躯干两侧且手肘保持微曲的放松垂臂状态。",
+          "visualEffect": "流畅垂直的手臂线条不抢夺构图焦点，呈现真实坦然、松弛克制与静谧平和的气质。"
+        },
+        {
+          "id": "arm-crossed",
+          "zh": "交叉双臂",
+          "en": "Crossed arms",
+          "concept": "左右前臂交叠环抱于胸前或上腹，双手分别轻搭或扣住对侧上臂的抱臂动作。",
+          "visualEffect": "在胸前筑起稳固横向屏障，传递冷静审视、自信强势、心理防备或抗拒疏离态度。"
+        },
+        {
+          "id": "arm-outstretched",
+          "zh": "双臂展开",
+          "en": "Outstretched arms",
+          "concept": "双臂自肩关节向两侧或斜前方大幅水平张开伸直、胸廓完全敞开的展臂姿态。",
+          "visualEffect": "极大拓宽人物横向剪影，传递拥抱世界、陶醉迎风、盛大宣告与无拘释放的感染力。"
+        },
+        {
+          "id": "arm-raised",
+          "zh": "举臂",
+          "en": "Raised arms",
+          "concept": "单臂或双臂越过肩线向上高举过头，带动腋下衣料拉伸与胸廓上提的举臂动作。",
+          "visualEffect": "强烈向上导引的肢体线条拉长纵向身姿，洋溢胜利欢呼、祈祷召唤或舒展活力。"
+        },
+        {
+          "id": "arm-hands-on-hips",
+          "zh": "双手叉腰",
+          "en": "Hands on hips",
+          "concept": "双肘向外折曲撑开、双手虎口或掌心稳按于胯骨腰侧的经典叉腰姿态。",
+          "visualEffect": "双臂在腰侧构成锐利双三角负空间，反衬纤细腰身并展现果敢叉腰、气场十足的自信。"
+        },
+        {
+          "id": "arm-behind-back",
+          "zh": "背手",
+          "en": "Hands behind back",
+          "concept": "双臂向身后折收、双手于后腰或臀上方自然交握轻搭的背手站姿。",
+          "visualEffect": "正面肩胸完全敞开利落无遮挡，散发从容沉稳的学者长者风范或含蓄俏皮的少女感。"
+        },
+        {
+          "id": "arm-reaching-forward",
+          "zh": "向前伸手",
+          "en": "Reaching forward",
+          "concept": "单臂或双臂朝镜头或前方目标笔直伸探，肩胛前送形成明显近大远小透视的伸手动作。",
+          "visualEffect": "极具穿透力的纵深透视打破画面第四堵墙，营造邀请牵手、急切挽留或互动代入感。"
+        }
+      ]
+    },
+    {
+      "id": "hand_gesture",
+      "name": {
+        "zh": "手部姿态",
+        "en": "Hand Gesture"
+      },
+      "layer": "content",
+      "categoryId": "l1-action-pose",
+      "type": "M",
+      "secondaryTypes": [
+        "R"
+      ],
+      "applicableScopes": [
+        "character",
+        "body",
+        "subject"
+      ],
+      "defaultScope": "character",
+      "entries": [
+        {
+          "id": "hand-open-palm",
+          "zh": "张开手掌",
+          "en": "Open palm",
+          "concept": "五指自然舒展分开、掌心平整敞开的开放式手部形态，肌肉无明显蜷缩紧张。",
+          "visualEffect": "传递坦诚欢迎、安抚制止、轻触微风或展现脆弱无防备的柔和开放信号。"
+        },
+        {
+          "id": "hand-clenched-fist",
+          "zh": "握拳",
+          "en": "Clenched fist",
+          "concept": "四指向掌心紧密卷握、拇指扣压于指节外侧且手背肌腱微凸的用力握拳动作。",
+          "visualEffect": "浓缩强劲内在爆发力，鲜明表达愤怒压抑、坚定决心、蓄势出击或紧张克制。"
+        },
+        {
+          "id": "hand-pointing",
+          "zh": "指向",
+          "en": "Pointing",
+          "concept": "食指笔直向前或斜上方伸出明确指明方向，其余四指自然收拢于掌心的指向手势。",
+          "visualEffect": "形成极具引导力的清晰视觉箭头，凸显发号施令、揭露真相、指引焦点或强调宣言。"
+        },
+        {
+          "id": "hand-pinch-grip",
+          "zh": "捏持",
+          "en": "Pinch grip",
+          "concept": "拇指与食指指腹精准相对轻捏细小物件或衣角发丝，其余手指优雅微翘的捏持手势。",
+          "visualEffect": "细腻克制的指尖动作凸显优雅精致、审慎观察或脆弱珍视的高精度生活细节。"
+        },
+        {
+          "id": "hand-grasping",
+          "zh": "握持",
+          "en": "Grasping",
+          "concept": "五指环绕收紧牢固握持武器、手柄、栏杆或布料，掌指贴合物体曲面发力的抓握态。",
+          "visualEffect": "真实有力的指节压痕与肌腱张力强化互动可信度，传递掌控感、紧抓依靠或战斗姿态。"
+        },
+        {
+          "id": "hand-interlaced",
+          "zh": "十指交扣",
+          "en": "Interlaced fingers",
+          "concept": "左右十指交叉穿插紧密扣合于胸前、腹前或膝上的双手指节交错握合手势。",
+          "visualEffect": "闭合对称的手部结构收敛肢体能量，传达虔诚祈愿、深思谈判、紧张不安或温柔端庄。"
+        }
+      ]
+    },
+    {
+      "id": "pose_tension",
+      "name": {
+        "zh": "动作张力",
+        "en": "Pose Tension"
+      },
+      "layer": "content",
+      "categoryId": "l1-action-pose",
+      "type": "O",
+      "applicableScopes": [
+        "character",
+        "body",
+        "subject"
+      ],
+      "defaultScope": "character",
+      "entries": [
+        {
+          "id": "tension-relaxed",
+          "zh": "松弛张力",
+          "en": "Relaxed posing",
+          "concept": "全身肌群卸除主动对抗力量、关节顺应重力微曲松垂的低张力自然松弛状态。",
+          "visualEffect": "轮廓线条柔和圆润、衣褶舒缓自然，传递极度惬意、慵懒信任与毫无戒备的日常感。"
+        },
+        {
+          "id": "tension-subtle",
+          "zh": "轻微张力",
+          "en": "Subtle tension",
+          "concept": "核心肌群与颈背维持轻度收紧支撑，使身姿挺拔有度而不显僵硬的微张力优雅状态。",
+          "visualEffect": "人物显得优雅从容、暗藏精气神与警觉度，兼具生活自然感与专业镜头仪态。"
+        },
+        {
+          "id": "tension-pronounced",
+          "zh": "明显张力",
+          "en": "Pronounced tension",
+          "concept": "躯干扭转与四肢发力清晰可见，肩颈手臂出现明显肌腱线条与对抗重力的显著张力。",
+          "visualEffect": "体态充满蓄势待发的动能与戏剧冲突，直观呈现紧张对峙、发力瞬间或情绪高涨。"
+        },
+        {
+          "id": "tension-extreme",
+          "zh": "强烈张力",
+          "en": "Extreme tension",
+          "concept": "全身骨骼关节与肌肉绷紧至生理极限，呈现极度反弓、猛烈爆发或全力抗衡的高压张力。",
+          "visualEffect": "画面充斥剑拔弩张的窒息爆发感，常见于激战顶点、极限狂舞或撕裂级情绪宣泄。"
+        }
+      ]
+    },
+    {
+      "id": "gesture_amplitude",
+      "name": {
+        "zh": "动作幅度",
+        "en": "Gesture Amplitude"
+      },
+      "layer": "content",
+      "categoryId": "l1-action-pose",
+      "type": "O",
+      "applicableScopes": [
+        "character",
+        "body",
+        "subject"
+      ],
+      "defaultScope": "character",
+      "entries": [
+        {
+          "id": "amp-subtle",
+          "zh": "含蓄幅度",
+          "en": "Subtle gesture",
+          "concept": "肢体位移极小、局限于指尖轻抬或肩颈微侧的克制内敛动作幅度，紧贴躯干轮廓内。",
+          "visualEffect": "安静深沉的微动态凸显细腻内心戏与含蓄东方韵味，引导观者聚焦神态微变。"
+        },
+        {
+          "id": "amp-moderate",
+          "zh": "适中幅度",
+          "en": "Moderate gesture",
+          "concept": "四肢活动处于日常舒适交流范围内的常规动作幅度，既清晰可辨又不过分侵占空间。",
+          "visualEffect": "动作自然真实、收放得体，让画面洋溢顺滑可信的叙事节奏与优雅生活质感。"
+        },
+        {
+          "id": "amp-broad",
+          "zh": "大幅度动作",
+          "en": "Broad gesture",
+          "concept": "双臂大开大合、步幅宽阔舒展并显著突破躯干外廓的大尺度奔放肢体动作幅度。",
+          "visualEffect": "强力撑开画面构图张力与负空间节奏，释放豪放热情、高昂动势与鲜明视觉冲击。"
+        },
+        {
+          "id": "amp-exaggerated",
+          "zh": "夸张动作幅度",
+          "en": "Exaggerated gesture",
+          "concept": "超越日常解剖习惯的极端拉伸、深弯腰或大回旋动作，刻意强化剪影识别度与表演性。",
+          "visualEffect": "充满漫画、时装大片与舞台歌剧般的奇观爆发力，以极致张扬形态牢牢锁定视线。"
+        }
+      ]
+    },
+    {
+      "id": "pose_aesthetic",
+      "name": {
+        "zh": "姿态审美与经典复合姿态",
+        "en": "Pose Aesthetic"
+      },
+      "layer": "content",
+      "categoryId": "l1-action-pose",
+      "type": "M",
+      "applicableScopes": [
+        "character",
+        "body",
+        "subject"
+      ],
+      "defaultScope": "character",
+      "tier": "quick",
+      "entries": [
+        {
+          "id": "pose-aes-elegant",
+          "zh": "优雅姿态",
+          "en": "Elegant posing",
+          "granularity": "high_level",
+          "concept": "强调修长天鹅颈、柔和S形脊柱弧度与纤长舒展指尖线条的古典端庄仪态审美。",
+          "visualEffect": "举手投足尽显从容克制与高贵气韵，每个转折皆流畅柔和，毫无生硬突兀感。"
+        },
+        {
+          "id": "pose-aes-fashion",
+          "zh": "时装模特姿态",
+          "en": "Fashion modeling poses",
+          "granularity": "high_level",
+          "concept": "专为凸显服装剪裁廓形而设计的顶胯、折臂、错位重心与棱角构图专业杂志摆拍姿态。",
+          "visualEffect": "极具几何造型感与冷峻先锋张力，巧妙拉长腿身比例并最大化展现衣料垂坠结构。"
+        },
+        {
+          "id": "pose-aes-dance",
+          "zh": "舞蹈式姿态",
+          "en": "Dance-inspired posing",
+          "granularity": "high_level",
+          "concept": "汲取芭蕾与现代舞训练的绷脚背、延展指尖、开胸立腰与轻盈流动重心姿态体系。",
+          "visualEffect": "静止画面亦流淌出优雅韵律与轻盈漂浮感，呈现如诗般柔韧修长的肢体雕塑美。"
+        },
+        {
+          "id": "pose-aes-sculptural",
+          "zh": "雕塑式姿态",
+          "en": "Sculptural posing",
+          "granularity": "high_level",
+          "concept": "借鉴古典大理石雕像的体块穿插、扭转螺旋与明暗受光面编排的厚重立体姿态。",
+          "visualEffect": "人物如凝固于光影中的永恒艺术碑刻，充满庄重体量感、力量平衡与经典永恒美。"
+        },
+        {
+          "id": "pose-aes-theatrical",
+          "zh": "戏剧化姿态",
+          "en": "Theatrical posing",
+          "granularity": "high_level",
+          "concept": "借由鲜明手势指向、大幅仰首摊手与强烈躯干倾斜放大内心冲突的舞台表演式姿态。",
+          "visualEffect": "叙事指向一目了然、情绪浓度极高，赋予画面如莎士比亚戏剧定格般的宏大张力。"
+        },
+        {
+          "id": "pose-aes-heroic",
+          "zh": "英雄式姿态",
+          "en": "Heroic posing",
+          "granularity": "high_level",
+          "concept": "常以微低机位呈现挺胸昂首、双足稳立或单膝踏高的刚毅开阔体态，彰显无畏气魄。",
+          "visualEffect": "稳固宏伟的三角构图与衣袂猎猎交相呼应，树立崇高领袖气质与史诗传奇威严。"
+        },
+        {
+          "id": "pose-aes-candid",
+          "zh": "自然抓拍姿态",
+          "en": "Candid posing",
+          "granularity": "high_level",
+          "concept": "模拟生活瞬间被不经意捕捉的松弛半途动作，允许不对称姿态、微乱衣发与非刻意朝向。",
+          "visualEffect": "彻底消除摆拍僵硬感，带来浓郁纪实呼吸感、电影生活气息与触手可及的真实温度。"
+        },
+        {
+          "id": "pose-contrapposto",
+          "zh": "对立平衡式站姿",
+          "en": "Contrapposto",
+          "concept": "古典雕塑经典对立平衡站姿：重心落于单腿形成S形中轴，承重侧髋部抬高而肩线反向微倾。",
+          "visualEffect": "打破僵硬对称，赋予人物松弛典雅、富有呼吸韵律与大理石雕塑平衡感的自然站姿。",
+          "aliases": [
+            "S形站姿",
+            "duilipingheng"
+          ],
+          "composedOf": [
+            "pose-standing",
+            "weight-left",
+            "torso-side-lean"
+          ],
+          "occupiesDimensions": [
+            "base_posture",
+            "weight_distribution"
+          ],
+          "granularity": "composite"
+        }
+      ]
+    },
+    {
+      "id": "gaze_target",
+      "name": {
+        "zh": "注视目标",
+        "en": "Gaze Target"
+      },
+      "layer": "content",
+      "categoryId": "l1-gaze-expression",
+      "type": "R",
+      "exclusiveInScope": true,
+      "applicableScopes": [
+        "face",
+        "character",
+        "subject"
+      ],
+      "defaultScope": "face",
+      "entries": [
+        {
+          "id": "gaze-target-viewer",
+          "zh": "注视观者",
+          "en": "Looking at viewer",
+          "concept": "人物双眼精准锁定画外观察者所在虚拟视点，建立跨越画面的直接眼神交流与对话感。",
+          "visualEffect": "打破第四堵墙产生强烈情感牵引力，让观者瞬间成为被凝视、倾诉或审视的对象。"
+        },
+        {
+          "id": "gaze-target-camera",
+          "zh": "注视镜头",
+          "en": "Looking at camera",
+          "concept": "瞳孔直视镜头光轴中心、兼具自觉面对拍摄的聚焦状态，常见于时尚大片与肖像特写。",
+          "visualEffect": "目光锐利坦荡且具主导权，凸显人物的自信气场、镜头掌控力与鲜明存在感。"
+        },
+        {
+          "id": "gaze-target-in-frame",
+          "zh": "注视画内对象",
+          "en": "Looking at in-frame subject",
+          "concept": "视线明确投向画面内部另一角色、道具或局部景物，构成清晰可见的画内视线引导线。",
+          "visualEffect": "紧密串联人物与环境互动关系，自然牵引观者目光跟随聚焦于核心叙事元素。"
+        },
+        {
+          "id": "gaze-target-off-frame",
+          "zh": "注视画外目标",
+          "en": "Looking off-frame",
+          "concept": "目光越过画框边界望向画外不可见的远方、人物或空间，留出未被揭示的叙事线索。",
+          "visualEffect": "大幅拓展画外想象空间，营造深沉沉思、期盼张望、电影留白或暗藏悬念的意境。"
+        }
+      ]
+    },
+    {
+      "id": "gaze_horizontal",
+      "name": {
+        "zh": "视线水平偏转",
+        "en": "Horizontal Gaze"
+      },
+      "layer": "content",
+      "categoryId": "l1-gaze-expression",
+      "type": "S",
+      "applicableScopes": [
+        "face",
+        "character"
+      ],
+      "defaultScope": "face",
+      "entries": [
+        {
+          "id": "gaze-left",
+          "zh": "左视",
+          "en": "Looking left",
+          "concept": "双侧眼球同步向左偏转斜睨或侧望，眼白在右侧显露增多，头部可保持原位或微转。",
+          "visualEffect": "向画面左侧延伸强烈视线导向，流露警觉试探、神秘暗察、思绪飘远或轻蔑斜视。"
+        },
+        {
+          "id": "gaze-straight",
+          "zh": "正视",
+          "en": "Looking straight ahead",
+          "concept": "虹膜居中位于睑裂正中、视线笔直沿面部朝向前方投射的端正水平凝视状态。",
+          "visualEffect": "目光沉稳坦荡、不偏不倚，传递直率诚恳、专注坚定与清晰干脆的心理立场。"
+        },
+        {
+          "id": "gaze-right",
+          "zh": "右视",
+          "en": "Looking right",
+          "concept": "双侧眼球同步向右水平偏转侧望，虹膜靠向右眼角而左侧眼白展露增多的侧视态。",
+          "visualEffect": "顺应从左至右的阅读习惯将视线引向未来或画外右侧，增添灵动俏皮或警觉感。"
+        }
+      ]
+    },
+    {
+      "id": "gaze_vertical",
+      "name": {
+        "zh": "视线垂直偏转",
+        "en": "Vertical Gaze"
+      },
+      "layer": "content",
+      "categoryId": "l1-gaze-expression",
+      "type": "O",
+      "applicableScopes": [
+        "face",
+        "character"
+      ],
+      "defaultScope": "face",
+      "entries": [
+        {
+          "id": "gaze-down",
+          "zh": "下视",
+          "en": "Downward gaze",
+          "concept": "眼球向下转动并伴随上眼睑自然随动垂落，视线投向低处地面、手中物件或身前近处。",
+          "visualEffect": "纤长睫毛投下柔和眼下阴影，传递沉静哀思、羞涩回避、专注沉思或俯视掌控感。"
+        },
+        {
+          "id": "gaze-level",
+          "zh": "水平视线",
+          "en": "Level gaze",
+          "concept": "视线与地平线及人物双眼高度保持平齐的水平平视状态，无仰望或俯视角度倾斜。",
+          "visualEffect": "建立平等坦诚的对话姿态，传递冷静理性、客观沉稳与毫不卑亢的自然力量。"
+        },
+        {
+          "id": "gaze-up",
+          "zh": "上视",
+          "en": "Upward gaze",
+          "concept": "眼球向上转动望向高处、天空或高大目标，上眼睑提起而下眼白微露的仰视眼神。",
+          "visualEffect": "虹膜承接上方天光泛起清澈高光，流露虔诚憧憬、纯真仰慕、委屈祈求或思索神情。"
+        }
+      ]
+    },
+    {
+      "id": "eyelid_state",
+      "name": {
+        "zh": "眼睑状态",
+        "en": "Eyelid State"
+      },
+      "layer": "content",
+      "categoryId": "l1-gaze-expression",
+      "type": "O",
+      "applicableScopes": [
+        "face",
+        "character"
+      ],
+      "defaultScope": "face",
+      "entries": [
+        {
+          "id": "eyelid-closed",
+          "zh": "闭眼",
+          "en": "Closed eyes",
+          "concept": "上下眼睑完全贴合闭合遮蔽眼球，睫毛自然向下交叠并彻底隐去瞳孔反光。",
+          "visualEffect": "隔绝外部干扰转向内在世界，营造安详沉睡、陶醉聆听、虔诚祈祷或隐忍克制氛围。"
+        },
+        {
+          "id": "eyelid-narrow",
+          "zh": "微睁",
+          "en": "Narrowly open eyes",
+          "concept": "上下眼睑大幅收拢仅留窄长缝隙，眼周微紧、仅隐约透出一线锐利瞳光。",
+          "visualEffect": "眼神瞬间凝练如刃，传递审视怀疑、强光刺眼、城府算计或危险冷峻的压迫感。"
+        },
+        {
+          "id": "eyelid-half",
+          "zh": "半睁",
+          "en": "Half-open eyes",
+          "concept": "上眼睑慵懒垂落覆盖约三分之一至半数虹膜、下睑放松微托的半睁微醺眼态。",
+          "visualEffect": "自带迷离松弛的电影氛围，传达倦怠慵懒、魅惑挑逗、轻蔑淡漠或冷艳高级质感。"
+        },
+        {
+          "id": "eyelid-open",
+          "zh": "正常睁眼",
+          "en": "Open eyes",
+          "concept": "眼睑自然舒展至常态开合度，上睑轻触虹膜上缘、眼神清澈明亮且肌肉无额外紧绷。",
+          "visualEffect": "神态清明自然、真实耐看，忠实呈现人物日常清醒平和或坦诚交流的精神面貌。"
+        },
+        {
+          "id": "eyelid-wide",
+          "zh": "睁大眼睛",
+          "en": "Wide-open eyes",
+          "concept": "提上睑肌强力收缩将眼睑大面积撑开，完整显露整圈虹膜及周边明显眼白的圆睁状态。",
+          "visualEffect": "极具冲击力的眼部张力瞬间抓住视线，鲜明传达震惊骇然、纯真亢奋或癫狂凝视。"
+        }
+      ]
+    },
+    {
+      "id": "facial_emotion",
+      "name": {
+        "zh": "表情情绪",
+        "en": "Facial Emotion"
+      },
+      "layer": "content",
+      "categoryId": "l1-gaze-expression",
+      "type": "M",
+      "applicableScopes": [
+        "face",
+        "character",
+        "subject"
+      ],
+      "defaultScope": "face",
+      "granularity": "high_level",
+      "tier": "quick",
+      "entries": [
+        {
+          "id": "emo-calm",
+          "zh": "平静",
+          "en": "Calm",
+          "concept": "眉宇舒展平整、嘴角保持水平自然闭合，全脸肌肉处于放松无剧烈波动的静谧状态。",
+          "visualEffect": "传递泰然自若、波澜不惊的沉静气质，赋予画面高级克制的留白感与深沉气场。"
+        },
+        {
+          "id": "emo-joyful",
+          "zh": "愉悦",
+          "en": "Joyful",
+          "concept": "颧大肌上提带动嘴角明朗上扬、眼轮匝肌微收形成柔和笑眼与饱满苹果肌的喜悦神情。",
+          "visualEffect": "明媚温暖的笑容极具情绪感染力，瞬间点亮画面氛围并拉近与观者的亲切愉悦感。"
+        },
+        {
+          "id": "emo-sad",
+          "zh": "悲伤",
+          "en": "Sad",
+          "concept": "内眉头上挑微蹙形成八字眉，眼睑垂落无神、嘴角下撇且下颌微收的哀伤神情。",
+          "visualEffect": "眼神湿润低沉、轮廓透出脆弱破碎感，强烈唤起观者的怜惜共鸣与凄美诗意。"
+        },
+        {
+          "id": "emo-angry",
+          "zh": "愤怒",
+          "en": "Angry",
+          "concept": "双眉猛烈向中心下压挤出川字纹，双目圆瞪凌厉、鼻翼微张且牙关或双唇紧绷的怒态。",
+          "visualEffect": "面部线条凌厉紧绷如剑拔弩张，释放强烈压迫感、对抗冲突与炽热爆发力。"
+        },
+        {
+          "id": "emo-surprised",
+          "zh": "惊讶",
+          "en": "Surprised",
+          "concept": "双眉高高扬起形成弧形额纹、双眼圆睁且下颌自然下垂微张口的瞬间惊诧神情。",
+          "visualEffect": "骤然敞开的五官定格突如其来的转折瞬间，赋予画面鲜活生动的好奇或震撼戏剧性。"
+        },
+        {
+          "id": "emo-fearful",
+          "zh": "恐惧",
+          "en": "Fearful",
+          "concept": "双眉惊恐上提并向内拉平挤皱、双眼圆睁露出大量眼白，嘴角向两侧紧张回拉颤抖。",
+          "visualEffect": "强烈的不安退缩感弥漫面部，瞬间拉高悬疑惊悚张力与身处险境的迫近危机感。"
+        },
+        {
+          "id": "emo-disgusted",
+          "zh": "厌恶",
+          "en": "Disgusted",
+          "concept": "鼻梁皱缩上提带动上唇厌恶卷翘，双眉下压眯眼并伴随轻微偏头回避的嫌弃神态。",
+          "visualEffect": "鲜明强烈的排斥厌恶信号，赋予角色鲜活辛辣的性格锋芒与强烈戏剧讽刺效果。"
+        },
+        {
+          "id": "emo-contemptuous",
+          "zh": "轻蔑",
+          "en": "Contemptuous",
+          "concept": "单侧嘴角刻意上扬形成不对称冷笑、眉眼微垂半睁睥睨目标的轻视傲慢神情。",
+          "visualEffect": "冷峻不对称的微表情极具高傲压迫与讥讽意味，瞬间刻画出反派或冷艳精英气场。"
+        },
+        {
+          "id": "emo-puzzled",
+          "zh": "疑惑",
+          "en": "Puzzled",
+          "concept": "双眉微蹙或一高一低不对称挑起，眼神聚焦游移、双唇微抿或轻启的困惑思考状态。",
+          "visualEffect": "生动的思索神态充满叙事悬念，直观呈现角色面对谜题或意外时的真实迟疑反应。"
+        },
+        {
+          "id": "emo-melancholic",
+          "zh": "忧郁",
+          "en": "Melancholic",
+          "concept": "眉间凝结挥之不去的轻愁、眼神微涣散望向远方、唇线松弛微垂的深沉忧郁心境。",
+          "visualEffect": "笼罩一层细腻克制的文艺伤感滤镜，赋予画面浓郁电影诗意、怀旧情怀与孤寂美感。"
+        },
+        {
+          "id": "emo-confident",
+          "zh": "自信",
+          "en": "Confident",
+          "concept": "下颌微扬、目光清澈笃定直视前方，唇角挂着从容克制的笃定浅笑的自信神态。",
+          "visualEffect": "浑身散发稳操胜券的耀眼光芒与领导魅力，让人物瞬间具备令人信服的强大气场。"
+        },
+        {
+          "id": "emo-serious",
+          "zh": "严肃",
+          "en": "Serious",
+          "concept": "眉线平直微沉、眼神锐利凝重、唇线平直紧密闭合而不带任何笑意的庄重神情。",
+          "visualEffect": "肃穆克制的面部线条排除一切轻浮感，树立专业权威、决绝使命感与厚重仪式氛围。"
+        }
+      ]
+    },
+    {
+      "id": "expression_intensity",
+      "name": {
+        "zh": "表情强度",
+        "en": "Expression Intensity"
+      },
+      "layer": "content",
+      "categoryId": "l1-gaze-expression",
+      "type": "O",
+      "applicableScopes": [
+        "face",
+        "character"
+      ],
+      "defaultScope": "face",
+      "entries": [
+        {
+          "id": "expr-int-subtle",
+          "zh": "微妙表情",
+          "en": "Subtle expression",
+          "concept": "仅凭眼角微动、眉尖轻锁或唇角数毫米变化传达情绪的极克制微表情强度。",
+          "visualEffect": "含蓄耐品如电影大银幕特写，保留深邃解读空间与高级克制的写实质感。"
+        },
+        {
+          "id": "expr-int-mild",
+          "zh": "轻度表情",
+          "en": "Mild expression",
+          "concept": "五官情绪特征清晰可辨但整体肌肉牵动依然柔和自然的轻度日常表达强度。",
+          "visualEffect": "自然得体、毫不造作，最贴近真实社交中克制舒展的情绪流露与耐看神韵。"
+        },
+        {
+          "id": "expr-int-pronounced",
+          "zh": "明显表情",
+          "en": "Pronounced expression",
+          "concept": "眉眼口鼻全面协同发力、皱纹与肌群轮廓清晰显现的饱满鲜明情绪表达强度。",
+          "visualEffect": "情绪一目了然、极富感染力，在叙事冲突与情绪高潮瞬间牢牢抓住观者共鸣。"
+        },
+        {
+          "id": "expr-int-exaggerated",
+          "zh": "夸张表情",
+          "en": "Exaggerated expression",
+          "concept": "突破日常克制尺度的极致五官张合与面部变形，呈现高浓度宣泄或喜剧动漫化强度。",
+          "visualEffect": "带来强烈荒诞、狂喜、骇人或舞台化的视觉爆点，极具冲击力与记忆辨识度。"
+        }
+      ]
+    },
+    {
+      "id": "facial_micro_action",
+      "name": {
+        "zh": "面部局部动作",
+        "en": "Facial Local Actions"
+      },
+      "layer": "content",
+      "categoryId": "l1-gaze-expression",
+      "type": "M",
+      "secondaryTypes": [
+        "R"
+      ],
+      "applicableScopes": [
+        "face",
+        "character"
+      ],
+      "defaultScope": "face",
+      "entries": [
+        {
+          "id": "face-act-furrowed-brow",
+          "zh": "蹙眉",
+          "en": "Furrowed brow",
+          "concept": "皱眉肌向鼻根中心收缩聚拢，在眉心压出纵向深纹并略微拉低内眉头的蹙眉动作。",
+          "visualEffect": "在眼部上方形成凝重阴影焦点，立刻传达苦思焦虑、隐忍疼痛、不满警觉或严肃。"
+        },
+        {
+          "id": "face-act-raised-brows",
+          "zh": "扬眉",
+          "en": "Raised eyebrows",
+          "concept": "额肌向上牵引双眉或单眉显著抬升，拉大眉眼间距并浮现柔和横向抬头纹的扬眉动作。",
+          "visualEffect": "瞬间敞开眼周气场，灵动传达意外惊喜、质疑挑衅、饶有兴致或戏谑调侃神情。"
+        },
+        {
+          "id": "face-act-squinting",
+          "zh": "眯眼",
+          "en": "Squinting",
+          "concept": "眼轮匝肌向眼角收紧使下睑上抬、眼缝收窄并在外眼角聚起细纹的眯眼动作。",
+          "visualEffect": "既可表现迎着烈日强风的真实生理反应，也能流露精明审视、危险冷笑或狡黠笑意。"
+        },
+        {
+          "id": "face-act-raised-corners",
+          "zh": "嘴角上扬",
+          "en": "Raised mouth corners",
+          "concept": "嘴角两端受提口角肌牵引顺滑向斜上方扬起，在面颊拉出柔和弧线的微笑微动作。",
+          "visualEffect": "以极轻巧的唇线转折点亮全脸气色，传达善意和煦、暗自得意或蒙娜丽莎式神秘感。"
+        },
+        {
+          "id": "face-act-downturned-corners",
+          "zh": "嘴角下垂",
+          "en": "Downturned mouth corners",
+          "concept": "降口角肌下拉嘴角两端使唇线呈倒弧形下撇，唇周略显沉重紧绷的撇嘴下垂动作。",
+          "visualEffect": "直观流露委屈不悦、冷漠嫌弃、苦涩失望或倔强不服的鲜明负面情绪倾向。"
+        },
+        {
+          "id": "face-act-pressed-lips",
+          "zh": "抿嘴",
+          "en": "Pressed lips",
+          "concept": "上下唇缘向内轻卷并相互用力压紧贴合，使唇部变薄且下巴颏肌略微收紧的抿嘴动作。",
+          "visualEffect": "传递欲言又止的隐忍克制、认真专注、尴尬回避或暗下决心的细腻内心活动。"
+        },
+        {
+          "id": "face-act-pursed-lips",
+          "zh": "噘嘴",
+          "en": "Pursed lips",
+          "concept": "口轮匝肌环向收紧将双唇向前微微嘟起聚拢，呈现饱满圆润立体弧度的噘嘴动作。",
+          "visualEffect": "软化面部线条并突出唇部焦点，流露撒娇赌气、俏皮思索、卖萌娇嗔或轻吹微动。"
+        },
+        {
+          "id": "face-act-open-mouth",
+          "zh": "张嘴",
+          "en": "Open mouth",
+          "concept": "下颌向下松开使上下唇分离敞开，隐约露出齿缘或呈现呼吸发声状态的张嘴微动作。",
+          "visualEffect": "为静态肖像注入生动呼吸与声音感，表现惊愕失声、慵懒微喘、交谈瞬间或呐喊张力。"
+        }
+      ]
+    },
+    {
+      "id": "environment_type",
+      "name": {
+        "zh": "环境类型",
+        "en": "Environment Type"
+      },
+      "layer": "content",
+      "categoryId": "l1-environment-scene",
+      "type": "H",
+      "secondaryTypes": [
+        "T"
+      ],
+      "applicableScopes": [
+        "environment",
+        "background",
+        "global"
+      ],
+      "defaultScope": "environment",
+      "tier": "quick",
+      "entries": [
+        {
+          "id": "env-forest",
+          "zh": "森林",
+          "en": "Forest",
+          "hierarchyGroup": {
+            "zh": "自然环境",
+            "en": "Natural environment"
+          },
+          "concept": "由高大乔木树冠、灌木丛、苔藓与落叶地表构成的多层次高密度林地生态系统。",
+          "visualEffect": "层叠树干拉出纵深透视，穿透枝叶的斑驳丁达尔光束营造幽深静谧或奇幻秘境氛围。"
+        },
+        {
+          "id": "env-grassland",
+          "zh": "草原",
+          "en": "Grassland",
+          "hierarchyGroup": {
+            "zh": "自然环境",
+            "en": "Natural environment"
+          },
+          "concept": "以广袤起伏的草本植被为主体、极少高大乔木遮挡视野的开阔原野地貌。",
+          "visualEffect": "低矮地平线与翻涌绿浪衬托高远苍穹，传递辽阔自由、清新治愈与随风起伏的韵律。"
+        },
+        {
+          "id": "env-desert",
+          "zh": "沙漠",
+          "en": "Desert",
+          "hierarchyGroup": {
+            "zh": "自然环境",
+            "en": "Natural environment"
+          },
+          "concept": "极度干旱少雨、由连绵风成沙丘、戈壁砾石与风蚀岩柱构成的荒漠地貌。",
+          "visualEffect": "风吹塑就的锐利沙脊线在斜阳下劈分明暗，呈现极简炙热、苍凉孤寂的雕塑美感。"
+        },
+        {
+          "id": "env-mountains",
+          "zh": "山地",
+          "en": "Mountains",
+          "hierarchyGroup": {
+            "zh": "自然环境",
+            "en": "Natural environment"
+          },
+          "concept": "地壳隆起形成的高海拔峻岭、陡峭岩壁、深切峡谷与蜿蜒山脊起伏地形。",
+          "visualEffect": "层峦叠嶂依托空气透视由浓渐淡，极大增强画面的崇高宏伟尺度与史诗探险气势。"
+        },
+        {
+          "id": "env-ocean",
+          "zh": "海洋",
+          "en": "Ocean",
+          "hierarchyGroup": {
+            "zh": "自然环境",
+            "en": "Natural environment"
+          },
+          "concept": "一望无际的深水咸水海域，涵盖涌动浪涛、海平线与深邃水体反射天空的开阔水境。",
+          "visualEffect": "水天一色的浩瀚蓝调与粼粼波光交织，烘托壮阔自由、神秘深邃或惊涛骇浪的震撼感。"
+        },
+        {
+          "id": "env-coastline",
+          "zh": "海岸",
+          "en": "Coastline",
+          "hierarchyGroup": {
+            "zh": "自然环境",
+            "en": "Natural environment"
+          },
+          "concept": "海洋与陆地交汇的狭长过渡带，涵盖沙滩、礁石悬崖、拍岸浪花与潮汐湿地。",
+          "visualEffect": "柔和蜿蜒的水岸曲线分割陆海双色，洁白浪沫与湿润反光沙面充满度假浪漫与叙事张力。"
+        },
+        {
+          "id": "env-wetland",
+          "zh": "湿地",
+          "en": "Wetland",
+          "hierarchyGroup": {
+            "zh": "自然环境",
+            "en": "Natural environment"
+          },
+          "concept": "常年浅水浸润、生长芦苇香蒲与红树林的水陆交错生态沼泽与滩涂地带。",
+          "visualEffect": "星罗棋布的静水镜面映照稀疏苇影与晨雾，呈现荒野原始、静谧苍茫的诗意湿润质感。"
+        },
+        {
+          "id": "env-snowfield",
+          "zh": "雪原",
+          "en": "Snowfield",
+          "hierarchyGroup": {
+            "zh": "自然环境",
+            "en": "Natural environment"
+          },
+          "concept": "高纬或高海拔地区被厚重积雪长年或冬季全面覆盖的银白平原与冰川地貌。",
+          "visualEffect": "极高反照率令环境漫反射出清冷蓝白底光，极简留白强烈凸显人物剪影与孤高寂静感。"
+        },
+        {
+          "id": "env-cave",
+          "zh": "洞穴",
+          "en": "Cave",
+          "hierarchyGroup": {
+            "zh": "自然环境",
+            "en": "Natural environment"
+          },
+          "concept": "地下或山体内部经溶蚀或地质运动形成的封闭岩洞空间，常见钟乳石与狭窄洞口。",
+          "visualEffect": "幽暗封闭岩壁与洞口泻入的强烈单向天光形成极端明暗对比，充满隐秘探险与幽闭张力。"
+        },
+        {
+          "id": "env-river",
+          "zh": "河流",
+          "en": "River",
+          "hierarchyGroup": {
+            "zh": "自然环境",
+            "en": "Natural environment"
+          },
+          "concept": "沿河谷蜿蜒奔流的地表线性淡水通道，伴生卵石浅滩、两岸林木与急缓水流变化。",
+          "visualEffect": "蜿蜒S形水带作为天然视觉引导线贯穿景深，流动水纹与岸景倒影赋予画面灵动生机。"
+        },
+        {
+          "id": "env-lake",
+          "zh": "湖泊",
+          "en": "Lake",
+          "hierarchyGroup": {
+            "zh": "自然环境",
+            "en": "Natural environment"
+          },
+          "concept": "四周被陆地环抱的相对静止淡水或咸水水域，水面平阔且常与远山林岸相依。",
+          "visualEffect": "如明镜般完整的对称倒影倍增空间静谧感，营造宁静致远、如梦似幻的抒情画卷。"
+        },
+        {
+          "id": "env-residential",
+          "zh": "住宅空间",
+          "en": "Residential space",
+          "hierarchyGroup": {
+            "zh": "人工环境",
+            "en": "Built environment"
+          },
+          "concept": "供日常起居生活的私人室内外建筑空间，含客厅卧室、庭院阳台与温馨家具陈设。",
+          "visualEffect": "窗棂柔光与织物木质肌理包裹人物，散发私密安全、烟火气息浓厚的真实生活温度。"
+        },
+        {
+          "id": "env-street",
+          "zh": "街道",
+          "en": "Street",
+          "hierarchyGroup": {
+            "zh": "人工环境",
+            "en": "Built environment"
+          },
+          "concept": "城市或城镇中串联建筑立面、人行道、招牌路灯与车流行人的公共线性通道。",
+          "visualEffect": "两侧建筑强力收束出深远一点透视，霓虹橱窗与市井人流交织出鲜活都市叙事节奏。"
+        },
+        {
+          "id": "env-commercial",
+          "zh": "商业空间",
+          "en": "Commercial space",
+          "hierarchyGroup": {
+            "zh": "人工环境",
+            "en": "Built environment"
+          },
+          "concept": "面向消费与社交的商场、咖啡馆、精品店与餐吧等精装商业室内或街区空间。",
+          "visualEffect": "考究的射灯陈列、玻璃镜面与精致器物反射出斑斓散景，烘托繁华现代的精致摩登感。"
+        },
+        {
+          "id": "env-industrial",
+          "zh": "工业设施",
+          "en": "Industrial facility",
+          "hierarchyGroup": {
+            "zh": "人工环境",
+            "en": "Built environment"
+          },
+          "concept": "涵盖厂房、钢架管道、货柜码头与重型机械的工业生产与能源基础设施空间。",
+          "visualEffect": "粗粝锈蚀钢铁、巨大几何桁架与蒸汽强光交织，散发硬核冰冷、赛博粗犷或废土压迫感。"
+        },
+        {
+          "id": "env-public-building",
+          "zh": "公共建筑",
+          "en": "Public building",
+          "hierarchyGroup": {
+            "zh": "人工环境",
+            "en": "Built environment"
+          },
+          "concept": "博物馆、图书馆、剧院、市政厅等面向公众开放的大尺度文化与行政建筑空间。",
+          "visualEffect": "挑高穹顶、整齐廊柱与开阔石材地面塑造庄严宏阔的秩序感与浓厚人文殿堂氛围。"
+        },
+        {
+          "id": "env-transit-hub",
+          "zh": "交通空间",
+          "en": "Transportation hub",
+          "hierarchyGroup": {
+            "zh": "人工环境",
+            "en": "Built environment"
+          },
+          "concept": "火车站、地铁站、航站楼与立交枢纽等人流快速汇集换乘的现代交通集散空间。",
+          "visualEffect": "巨大跨度钢玻顶棚、导向标牌与穿梭动态模糊人群，营造都市奔波、离别与流动电影感。"
+        },
+        {
+          "id": "env-religious-arch",
+          "zh": "宗教建筑",
+          "en": "Religious architecture",
+          "hierarchyGroup": {
+            "zh": "人工环境",
+            "en": "Built environment"
+          },
+          "concept": "教堂、寺庙、清真寺或神殿等承载信仰仪式的神圣建筑空间，强调轴线与光影雕琢。",
+          "visualEffect": "高耸祭坛、花窗彩色圣光与香烟缭绕交织，唤醒敬畏庄严、超脱尘世的崇高精神力量。"
+        },
+        {
+          "id": "env-ruins",
+          "zh": "废墟",
+          "en": "Ruins",
+          "hierarchyGroup": {
+            "zh": "人工环境",
+            "en": "Built environment"
+          },
+          "concept": "经历战火、灾变或漫长岁月侵蚀后倾颓残破、被藤蔓荒草重新占领的废弃建筑遗迹。",
+          "visualEffect": "断壁残垣的破碎剪影与新生野植形成强烈时空沧桑感，充满史诗哀愁与末世叙事回响。"
+        },
+        {
+          "id": "env-alien-world",
+          "zh": "外星世界",
+          "en": "Alien world",
+          "hierarchyGroup": {
+            "zh": "幻想环境",
+            "en": "Fantasy environment"
+          },
+          "concept": "突破地球自然法则的异星地貌，融合奇异双日天体、发光异质植被与反常地质构造。",
+          "visualEffect": "陌生诡谲的色彩光谱与非常规尺度地标瞬间抽离现实，引爆强烈的科幻奇观探索欲。"
+        },
+        {
+          "id": "env-outer-space",
+          "zh": "太空空间",
+          "en": "Outer space",
+          "hierarchyGroup": {
+            "zh": "幻想环境",
+            "en": "Fantasy environment"
+          },
+          "concept": "脱离大气层的绝对真空宇宙深空环境，散布星云、恒星光点、行星弧线与失重漂浮物。",
+          "visualEffect": "无空气散射带来极黑深邃背景与刀刻般锐利硬光，凸显浩瀚渺小与冷峻科幻史诗感。"
+        },
+        {
+          "id": "env-underground",
+          "zh": "地下世界",
+          "en": "Underground world",
+          "hierarchyGroup": {
+            "zh": "幻想环境",
+            "en": "Fantasy environment"
+          },
+          "concept": "深藏地表之下的庞大地底世界，涵盖地下城、幽暗矿道、生物荧光洞穴与岩浆裂谷。",
+          "visualEffect": "无自然天光而全凭局部人造火光或幽蓝磷光照明，充满神秘压抑与深邃未知的探险张力。"
+        },
+        {
+          "id": "env-virtual-space",
+          "zh": "虚拟空间",
+          "en": "Virtual space",
+          "hierarchyGroup": {
+            "zh": "幻想环境",
+            "en": "Fantasy environment"
+          },
+          "concept": "由网格线框、全息数据流、发光几何体与数字粒子构筑的非物理赛博信息空间。",
+          "visualEffect": "锐利霓虹发光边缘与悬浮代码层叠出高度抽象的未来科技感，彻底打破现实物理引力。"
+        },
+        {
+          "id": "env-dreamscape",
+          "zh": "梦境空间",
+          "en": "Dreamscape",
+          "hierarchyGroup": {
+            "zh": "幻想环境",
+            "en": "Fantasy environment"
+          },
+          "concept": "遵循潜意识逻辑的超现实幻想境域，融合倒置阶梯、悬浮孤岛、云海巨物等梦境意象。",
+          "visualEffect": "违背透视与重力常识的诗意拼贴配柔和迷离光晕，营造恍惚唯美、荒诞浪漫的沉浸梦境。"
+        }
+      ]
+    },
+    {
+      "id": "architectural_style",
+      "name": {
+        "zh": "建筑设计风格",
+        "en": "Architectural Style"
+      },
+      "layer": "content",
+      "categoryId": "l1-environment-scene",
+      "type": "H",
+      "applicableScopes": [
+        "environment",
+        "background",
+        "subject",
+        "global"
+      ],
+      "defaultScope": "environment",
+      "entries": [
+        {
+          "id": "arch-classical",
+          "zh": "古典建筑",
+          "en": "Classical architecture",
+          "concept": "源自古希腊罗马的柱式体系建筑，严格遵循黄金比例、三角形山花与严谨对称立面。",
+          "visualEffect": "石柱沟槽与厚重檐口投射清晰几何明暗，散发永恒典雅、庄严稳重的历史厚重感。"
+        },
+        {
+          "id": "arch-gothic",
+          "zh": "哥特建筑",
+          "en": "Gothic architecture",
+          "concept": "中世纪盛行的高耸尖券拱门、飞扶壁、肋架穹窿与绚丽彩色玫瑰花窗垂直建筑体系。",
+          "visualEffect": "繁复尖塔直刺苍穹带来强烈升腾动势与幽暗神秘阴影，极具暗黑浪漫与神圣压迫感。"
+        },
+        {
+          "id": "arch-baroque",
+          "zh": "巴洛克建筑",
+          "en": "Baroque architecture",
+          "concept": "十七世纪欧洲崇尚戏剧动态、曲面起伏墙体、涡卷山花与镀金雕塑装饰的奢华风格。",
+          "visualEffect": "强烈明暗对比与繁复流动的金色曲线极尽富丽堂皇，烘托宫廷权势与歌剧般华丽张力。"
+        },
+        {
+          "id": "arch-neoclassical",
+          "zh": "新古典建筑",
+          "en": "Neoclassical architecture",
+          "concept": "十八世纪复兴古典理性精神的建筑风格，提炼简洁恢弘的柱廊、圆穹顶与素雅石材立面。",
+          "visualEffect": "剔除过度雕琢后呈现冷静克制、宏伟均衡的纪念碑气势，常见于庄严政经与文化殿堂。"
+        },
+        {
+          "id": "arch-modernist",
+          "zh": "现代主义建筑",
+          "en": "Modernist architecture",
+          "concept": "奉行形式追随功能的二十世纪现代建筑，特征为平屋顶、大面积玻璃幕墙与纯粹几何体块。",
+          "visualEffect": "通透明快的水平横窗与洁净白墙消除装饰冗余，呈现轻盈理性、干练先锋的当代气质。"
+        },
+        {
+          "id": "arch-brutalist",
+          "zh": "粗野主义建筑",
+          "en": "Brutalist architecture",
+          "aliases": [
+            "清水混凝土建筑"
+          ],
+          "concept": "强调赤裸浇筑清水混凝土质感、巨型悬挑厚重体块与毫不掩饰结构力学的粗野主义建筑。",
+          "visualEffect": "冷峻灰暗的巨石般几何压迫感与粗糙模板肌理，自带反乌托邦冷酷威严与雕塑震撼力。"
+        },
+        {
+          "id": "arch-high-tech",
+          "zh": "高技派建筑",
+          "en": "High-tech architecture",
+          "concept": "将钢结构桁架、外露风管电梯、金属玻璃表皮直接作为建筑视觉美学的工业高技派风格。",
+          "visualEffect": "精密繁复的机械骨架与冷冽金属反光交错，展现高度理性、精密工程美学与现代科技力量。"
+        },
+        {
+          "id": "arch-futuristic",
+          "zh": "未来主义建筑",
+          "en": "Futuristic architecture",
+          "concept": "突破传统梁柱正交限制的参数化流线曲面、反重力悬挑与发光智能表皮前瞻建筑形态。",
+          "visualEffect": "极具速度感与有机流动性的宏大洁白或金属轮廓，瞬间确立科幻乌托邦或未来都市奇观。"
+        }
+      ]
+    },
+    {
+      "id": "season",
+      "name": {
+        "zh": "季节",
+        "en": "Season"
+      },
+      "layer": "content",
+      "categoryId": "l1-environment-scene",
+      "type": "S",
+      "applicableScopes": [
+        "environment",
+        "background",
+        "global"
+      ],
+      "defaultScope": "environment",
+      "entries": [
+        {
+          "id": "season-spring",
+          "zh": "春季",
+          "en": "Spring",
+          "concept": "冰雪消融、嫩芽萌发与百花盛开的春季物候，伴随柔和倾斜日照与温润微湿空气。",
+          "visualEffect": "浅绿粉白等低饱和清新明快色调主导画面，阳光柔亮轻盈，洋溢新生希望与浪漫诗意。"
+        },
+        {
+          "id": "season-summer",
+          "zh": "夏季",
+          "en": "Summer",
+          "concept": "日照高悬炽烈、草木浓绿繁茂、云团饱满积聚且空气蒸腾热烈的盛夏气候特征。",
+          "visualEffect": "高饱和翠绿与蔚蓝碰撞强烈硬朗高光暗影，充满炙热青春张力、蝉鸣感与蓬勃生命力。"
+        },
+        {
+          "id": "season-autumn",
+          "zh": "秋季",
+          "en": "Autumn",
+          "concept": "气温转凉、阔叶林转染金黄橙红并随风飘落、斜阳拉长且空气干爽通透的秋季景致。",
+          "visualEffect": "浓郁温暖的琥珀焦糖色系包裹全场，落叶纷飞间弥漫成熟丰饶、怀旧诗意与微凉萧瑟美。"
+        },
+        {
+          "id": "season-winter",
+          "zh": "冬季",
+          "en": "Winter",
+          "concept": "万物凋敝枯枝裸露、日照低斜偏冷并伴随霜雪冰凌覆盖的严寒冬季自然风貌。",
+          "visualEffect": "低饱和冷灰蓝白色调凸显空旷寂静与凛冽空气感，极易衬托暖色光源或人物孤独温度。"
+        }
+      ]
+    },
+    {
+      "id": "time_of_day",
+      "name": {
+        "zh": "时间段",
+        "en": "Time of Day"
+      },
+      "layer": "content",
+      "categoryId": "l1-environment-scene",
+      "type": "O",
+      "applicableScopes": [
+        "environment",
+        "background",
+        "global"
+      ],
+      "defaultScope": "environment",
+      "tier": "quick",
+      "entries": [
+        {
+          "id": "time-dawn",
+          "zh": "黎明",
+          "en": "Dawn",
+          "concept": "太阳尚未跃出地平线前的拂晓微明时段，天际泛起鱼肚白而大地仍沉浸于冷蓝暗影。",
+          "visualEffect": "冷靛蓝天光与地平线微弱粉紫晨曦交融，画面静谧清冷、万籁俱寂，暗藏破晓将至的希望。"
+        },
+        {
+          "id": "time-sunrise",
+          "zh": "日出",
+          "en": "Sunrise",
+          "concept": "太阳初升贴近地平线的极低仰角时刻，阳光长距离穿过大气层散射出炽热金橙红光。",
+          "visualEffect": "温暖绚烂的水平侧逆光拉出修长影子并勾勒金色轮廓边，唤醒清新勃发且神圣的晨光氛围。"
+        },
+        {
+          "id": "time-early-morning",
+          "zh": "清晨",
+          "en": "Early morning",
+          "concept": "日出后一两小时的清晨时段，太阳尚处低位、空气凉爽清冽且常伴未散晨露薄雾。",
+          "visualEffect": "清亮柔和的浅金斜射光线通透不刺眼，阴影柔和修长，呈现鲜活洁净、生机盎然的晨间质感。"
+        },
+        {
+          "id": "time-morning",
+          "zh": "上午",
+          "en": "Morning",
+          "concept": "太阳升至中高仰角、雾气彻底消散、光照充足且色温趋近中性纯白日光的上午时段。",
+          "visualEffect": "画面明亮清晰、色彩还原准确且明暗结构立体饱满，展现明快健康、井然有序的日常活力。"
+        },
+        {
+          "id": "time-noon",
+          "zh": "正午",
+          "en": "Noon",
+          "concept": "太阳高悬接近天顶的正午时刻，阳光近乎垂直向下直射，光照强度达到全天峰值。",
+          "visualEffect": "物体下方形成极短浓重的垂直硬阴影，强反差与泛白高光营造炙热干脆、毫无藏匿的写实感。"
+        },
+        {
+          "id": "time-afternoon",
+          "zh": "下午",
+          "en": "Afternoon",
+          "concept": "太阳越过中天逐渐西斜的午后时段，光线角度柔和倾斜、色温较正午略微转暖。",
+          "visualEffect": "斜照阳光在墙面与地面铺展温暖悠长的光斑，营造慵懒惬意、舒缓松弛的黄金生活节奏。"
+        },
+        {
+          "id": "time-sunset",
+          "zh": "日落",
+          "en": "Sunset",
+          "concept": "夕阳西沉贴近地平线的落日黄金时刻，漫天霞光在橙红、金黄与玫紫间剧烈燃烧。",
+          "visualEffect": "浓郁醉人的暖金逆光将云层与人物发丝染成流金，烘托极致浪漫、壮烈告别或怀旧抒情氛围。"
+        },
+        {
+          "id": "time-dusk",
+          "zh": "黄昏",
+          "en": "Dusk",
+          "concept": "太阳沉入地平线后余晖渐褪的蓝调黄昏时段，天空转深蓝而城市路灯橱窗陆续点亮。",
+          "visualEffect": "深邃冷蓝暮色与室内街灯暖黄形成经典冷暖撞色，弥漫迷离忧郁、静谧温柔的电影魔幻感。"
+        },
+        {
+          "id": "time-night",
+          "zh": "夜晚",
+          "en": "Night",
+          "concept": "日照完全消失后的深夜黑暗环境，全靠清冷月光、星辉或人造路灯霓虹划分空间层次。",
+          "visualEffect": "大面积深暗阴影收敛无关细节，突出局部强光聚焦与霓虹倒影，充满神秘惊悚、私密或都市迷情。"
+        }
+      ]
+    },
+    {
+      "id": "cloud_cover",
+      "name": {
+        "zh": "云量",
+        "en": "Cloud Cover"
+      },
+      "layer": "content",
+      "categoryId": "l1-environment-scene",
+      "type": "O",
+      "applicableScopes": [
+        "environment",
+        "background",
+        "global"
+      ],
+      "defaultScope": "environment",
+      "entries": [
+        {
+          "id": "cloud-clear",
+          "zh": "晴空",
+          "en": "Clear sky",
+          "concept": "大气通透洁净、天空几乎完全无云遮挡的万里晴空状态，太阳光毫无阻隔直达地表。",
+          "visualEffect": "湛蓝渐变天穹与清晰锐利的日光硬影形成鲜明反差，画面色彩饱满明艳、通透爽朗。"
+        },
+        {
+          "id": "cloud-partly",
+          "zh": "少云",
+          "en": "Partly cloudy",
+          "concept": "晴朗蓝天中点缀少量轻盈舒展的积云或卷云，阳光保持畅通而天空层次丰富。",
+          "visualEffect": "洁白云团为开阔天空增添灵动构图节奏与透气感，在明亮清新中避免大块死蓝单调。"
+        },
+        {
+          "id": "cloud-mostly",
+          "zh": "多云",
+          "en": "Mostly cloudy",
+          "concept": "厚薄不一的云层遮蔽大半天空、仅偶有缝隙透出零星蓝天或散射光束的多云天象。",
+          "visualEffect": "云隙光与流动云影在大地明暗交替游走，色调沉稳细腻，极具史诗辽阔与戏剧变幻感。"
+        },
+        {
+          "id": "cloud-overcast",
+          "zh": "阴天",
+          "en": "Overcast",
+          "concept": "绵密均匀的灰色层云严密覆盖整个天穹，彻底遮蔽太阳直射光点的全阴天气。",
+          "visualEffect": "整片天空化作巨型柔和顶置柔光箱，消除生硬黑影并降低色彩饱和，营造清冷忧郁或纪实高级灰。"
+        }
+      ]
+    },
+    {
+      "id": "precipitation_type",
+      "name": {
+        "zh": "降水类型",
+        "en": "Precipitation Type"
+      },
+      "layer": "content",
+      "categoryId": "l1-environment-scene",
+      "type": "S",
+      "secondaryTypes": [
+        "M"
+      ],
+      "applicableScopes": [
+        "environment",
+        "background",
+        "global"
+      ],
+      "defaultScope": "environment",
+      "entries": [
+        {
+          "id": "precip-none",
+          "zh": "无降水",
+          "en": "No precipitation",
+          "concept": "大气水汽未凝结降落、空气保持干爽清晰且无雨雪冰粒干扰视线的无降水常规状态。",
+          "visualEffect": "画面边缘锐利干净、材质肌理一览无余，光线传播纯净直接，适合清晰呈现主体细节。"
+        },
+        {
+          "id": "precip-rain",
+          "zh": "降雨",
+          "en": "Rain",
+          "concept": "液态雨滴自云层持续坠落敲击地面、屋檐与水面，伴随溅起水花与潮湿反光液膜。",
+          "visualEffect": "斜织银白雨丝划破空间纵深，湿滑路面化作绚烂倒影镜面，强烈烘托凄美、冷峻或浪漫氛围。"
+        },
+        {
+          "id": "precip-snow",
+          "zh": "降雪",
+          "en": "Snow",
+          "concept": "蓬松晶莹的固态雪花随气流缓缓飘旋降落，逐渐在人物发肩与景物顶面堆积洁白雪层。",
+          "visualEffect": "散落前中远景的柔焦白点增添梦幻景深层次，柔化世界棱角并营造纯洁童话或凛冽孤寂感。"
+        },
+        {
+          "id": "precip-hail",
+          "zh": "冰雹",
+          "en": "Hail",
+          "concept": "强对流云团降下的坚硬冰球或冰粒猛烈砸向地表与屋顶，四处弹跳飞溅并伴随剧烈风暴。",
+          "visualEffect": "密集急促的白色硬质弹跳轨迹充满狂暴动态冲击，烘托极端天象的突兀危机与紧张紧迫感。"
+        },
+        {
+          "id": "precip-sleet",
+          "zh": "雨夹雪",
+          "en": "Sleet",
+          "concept": "冰冷雨滴与半融湿雪混杂交替降落的恶劣过渡降水，触地即化为泥泞冰水混合物。",
+          "visualEffect": "灰暗冷冽的斜落雨雪丝线与湿滑泥泞反光交织，极具刺骨寒意、萧瑟压抑与艰难跋涉质感。"
+        }
+      ]
+    },
+    {
+      "id": "precipitation_intensity",
+      "name": {
+        "zh": "降水强度",
+        "en": "Precipitation Intensity"
+      },
+      "layer": "content",
+      "categoryId": "l1-environment-scene",
+      "type": "O",
+      "applicableScopes": [
+        "environment",
+        "background",
+        "global"
+      ],
+      "defaultScope": "environment",
+      "entries": [
+        {
+          "id": "precip-int-light",
+          "zh": "轻微降水",
+          "en": "Light precipitation",
+          "concept": "雨丝细密如烟或雪片稀疏零星飘落的微弱降水强度，能见度依然良好且地面仅微湿。",
+          "visualEffect": "细腻克制的颗粒或细丝轻柔点缀空气，不遮挡人物主体同时悄悄注入清新诗意与微凉氛围。"
+        },
+        {
+          "id": "precip-int-moderate",
+          "zh": "中等降水",
+          "en": "Moderate precipitation",
+          "concept": "雨滴连续清晰成线或雪花纷飞密布的常规降水强度，地表迅速积湿或铺展薄层积雪。",
+          "visualEffect": "清晰可见的降水节奏显著塑造空间纵深与湿润反光，使人物避雨撑伞等叙事互动更具说服力。"
+        },
+        {
+          "id": "precip-int-heavy",
+          "zh": "强烈降水",
+          "en": "Heavy precipitation",
+          "concept": "倾盆暴雨如注或鹅毛暴雪狂舞的极端高密度降水强度，水雾飞溅并急剧压缩远处能见度。",
+          "visualEffect": "厚重白茫的雨幕雪帘吞没远景轮廓，营造排山倒海的恶劣自然压迫感与高强度戏剧张力。"
+        }
+      ]
+    },
+    {
+      "id": "fog_density",
+      "name": {
+        "zh": "雾气密度",
+        "en": "Fog Density"
+      },
+      "layer": "content",
+      "categoryId": "l1-environment-scene",
+      "type": "O",
+      "applicableScopes": [
+        "environment",
+        "background",
+        "global"
+      ],
+      "defaultScope": "environment",
+      "entries": [
+        {
+          "id": "fog-clear",
+          "zh": "无雾",
+          "en": "Clear air",
+          "concept": "近地面空气洁净干燥、无悬浮水汽微滴散射干扰，远近景物均保持最高清晰通透度。",
+          "visualEffect": "远景山脉与建筑边缘依然锐利分明，色彩饱和扎实、对比度强，呈现一览无余的明澈空间。"
+        },
+        {
+          "id": "fog-light-mist",
+          "zh": "薄雾",
+          "en": "Light mist",
+          "concept": "贴近水面、林间或晨间低洼处轻盈飘浮的稀薄水汽轻纱，仅柔和淡化远景暗部细节。",
+          "visualEffect": "优雅拉开前中远景空气透视层次，在阳光穿透下绽放柔和微光，平添仙气空灵与诗意朦胧。"
+        },
+        {
+          "id": "fog-moderate",
+          "zh": "中等雾气",
+          "en": "Moderate fog",
+          "concept": "均匀弥散于中景与远景间的乳白雾气层，明显降低远处景物对比度并将其化为灰白剪影。",
+          "visualEffect": "天然简化杂乱背景突出清晰前景主体，笼罩一层静谧迷离、带悬疑色彩的电影空气质感。"
+        },
+        {
+          "id": "fog-dense",
+          "zh": "浓雾",
+          "en": "Dense fog",
+          "concept": "高浓度悬浮水滴严密包裹四周、能见度压缩至数米内的厚重白茫浓雾环境。",
+          "visualEffect": "几乎彻底抹去背景空间边界，近处主体孤独浮现于混沌白幕中，充满极度神秘、孤寂与未知惊悚。"
+        }
+      ]
+    },
+    {
+      "id": "environment_condition",
+      "name": {
+        "zh": "环境状态",
+        "en": "Environment Condition"
+      },
+      "layer": "content",
+      "categoryId": "l1-environment-scene",
+      "type": "M",
+      "applicableScopes": [
+        "environment",
+        "background",
+        "global"
+      ],
+      "defaultScope": "environment",
+      "entries": [
+        {
+          "id": "env-cond-wet",
+          "zh": "潮湿环境",
+          "en": "Wet",
+          "relations": {
+            "conflictsWith": [
+              "env-cond-dry"
+            ]
+          },
+          "concept": "建筑石面、柏油路、枝叶与物体表层全面浸润水膜、色调加深且镜面反射显著增强的状态。",
+          "visualEffect": "高光锐利反光与深邃暗部交织出油润饱满的质感，令平淡日常街景瞬间富有迷人电影光影。"
+        },
+        {
+          "id": "env-cond-dry",
+          "zh": "干燥环境",
+          "en": "Dry",
+          "relations": {
+            "conflictsWith": [
+              "env-cond-wet"
+            ]
+          },
+          "concept": "地表与空气水分匮乏、土壤龟裂、草木偏黄枯脆且物体表面呈现哑光粗糙粉尘感的状态。",
+          "visualEffect": "缺乏镜面反光的粗粝哑光肌理与焦黄暖灰调，烘托出荒凉粗犷、烈日灼烤或苍老沧桑气息。"
+        },
+        {
+          "id": "env-cond-frost",
+          "zh": "结霜环境",
+          "en": "Frost-covered",
+          "concept": "低温水汽直接在草叶、枝条、窗玻璃与金属边缘凝华附着一层细密洁白针状冰晶白霜。",
+          "visualEffect": "物体轮廓镶上一圈晶莹闪亮的银白毛边，在冷冽晨光下闪烁微芒，散发清脆刺骨的寒意美。"
+        },
+        {
+          "id": "env-cond-snow",
+          "zh": "积雪环境",
+          "en": "Snow-covered",
+          "concept": "地表、屋脊、树冠与栏杆上持久覆盖着厚薄不均的蓬松或压实积雪层并留有清晰脚印。",
+          "visualEffect": "厚实圆润的白色雪被大幅简化杂乱地表纹理，向上反射柔和冷白补光，营造纯净安宁冬韵。"
+        },
+        {
+          "id": "env-cond-waterlogged",
+          "zh": "积水环境",
+          "en": "Waterlogged",
+          "concept": "低洼街道、石板路面或原野因强降雨汇积起成片浅水洼与漫溢积水面的涝湿环境状态。",
+          "visualEffect": "星罗棋布的水洼化作天然地面广角镜，完整倒映天空霓虹与行走剪影，倍增画面构图趣味。"
+        },
+        {
+          "id": "env-cond-dusty",
+          "zh": "风沙环境",
+          "en": "Dust-laden",
+          "concept": "空气中大量悬浮细微沙土尘埃颗粒，地面卷起扬尘、远景笼罩于浑浊土黄沙幕之中。",
+          "visualEffect": "粗糙颗粒感与浑浊黄褐滤镜削弱明暗锐度，光线化作粗粝光柱，散发苍凉废土或大漠狂野感。"
+        },
+        {
+          "id": "env-cond-smoky",
+          "zh": "烟尘环境",
+          "en": "Smoky",
+          "concept": "空间内弥漫着燃烧产生的滚滚灰黑烟雾、硝烟或炉火青烟，随气流盘旋升腾遮挡视线。",
+          "visualEffect": "翻涌不规则的浓烟涡流强力渲染光束体积感，瞬间点燃战火硝烟、灾变紧张或暗黑迷幻氛围。"
+        },
+        {
+          "id": "env-cond-after-rain",
+          "zh": "雨后环境",
+          "en": "After rainfall",
+          "concept": "降雨初歇、云开雾散的短暂清新状态，空气被彻底洗涤净透，残余水珠挂满枝叶与湿润路面。",
+          "visualEffect": "清透洁净的空气与高饱和湿润绿意相映，残阳穿云映亮水洼，洋溢如释重负的澄澈与生机。"
+        }
+      ]
+    },
+    {
+      "id": "wind_strength",
+      "name": {
+        "zh": "风力表现",
+        "en": "Wind Strength"
+      },
+      "layer": "content",
+      "categoryId": "l1-environment-scene",
+      "type": "O",
+      "applicableScopes": [
+        "environment",
+        "background",
+        "global",
+        "subject"
+      ],
+      "defaultScope": "environment",
+      "entries": [
+        {
+          "id": "wind-still",
+          "zh": "无风",
+          "en": "Still air",
+          "concept": "空气完全静止无明显水平流动的无风状态，发丝、衣摆、树叶与水面均顺重力保持原位。",
+          "visualEffect": "垂直平稳的线条与如镜水面凝固时间流速，强化绝对宁静、庄严定格或暴风雨前的沉闷压抑。"
+        },
+        {
+          "id": "wind-gentle",
+          "zh": "微风",
+          "en": "Gentle breeze",
+          "concept": "空气轻柔徐徐拂过的和煦微风状态，足以轻轻扬起细碎发梢、丝带薄纱与嫩叶微颤。",
+          "visualEffect": "细微轻盈的单向飘动为静态肖像注入呼吸生命力，传递春风拂面般的清爽浪漫与治愈诗意。"
+        },
+        {
+          "id": "wind-strong",
+          "zh": "强风",
+          "en": "Strong wind",
+          "concept": "风压明显增强并持续吹拂的强劲风力，衣袍大面积鼓胀猎猎翻飞、长发横扫且树枝大幅弯折。",
+          "visualEffect": "鲜明强烈的同向斜线动势贯穿人物与景物，赋予画面昂扬潇洒的英雄气魄或迫近风暴张力。"
+        },
+        {
+          "id": "wind-gale",
+          "zh": "狂风",
+          "en": "Gale-force wind",
+          "concept": "排山倒海般的狂暴大风状态，人体需前倾抗阻稳住重心，漫天飞沙落叶与暴雨被吹至近乎水平。",
+          "visualEffect": "极度狂乱倾斜的线条与紧贴躯体的猎猎衣料，爆发出窒息般的大自然狂怒与极限求生震撼力。"
+        }
+      ]
+    }
+  ]
+}

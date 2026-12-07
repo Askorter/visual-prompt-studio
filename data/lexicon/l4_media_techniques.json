@@ -1,0 +1,2299 @@
+{
+  "$schema": "./lexicon-module.schema.json",
+  "module": "l4_media_techniques",
+  "version": "2.0.0",
+  "dimensions": [
+    {
+      "id": "painting_material",
+      "name": {
+        "zh": "绘画材料",
+        "en": "Painting Material"
+      },
+      "layer": "visual_expression",
+      "categoryId": "l4-painting-materials",
+      "type": "H",
+      "secondaryTypes": [
+        "M"
+      ],
+      "applicableMedia": [
+        "painting_2d",
+        "mixed_media"
+      ],
+      "applicableScopes": [
+        "global",
+        "subject",
+        "background",
+        "environment"
+      ],
+      "tier": "quick",
+      "description": "实体绘画颜料；数字绘画作为媒介变体独立标注，不混作实体颜料。",
+      "entries": [
+        {
+          "id": "paint-oil",
+          "zh": "油画颜料",
+          "en": "Oil paint",
+          "concept": "以亚麻仁油等干性植物油调和矿物与有机色粉，干燥缓慢，适合反复揉色、多层透明罩染与厚堆塑形。",
+          "visualEffect": "色泽浓郁深沉且具温润油脂光泽，能兼顾丝滑过渡与雕塑感颜料肌理。",
+          "aliases": [
+            "油画",
+            "youhua"
+          ]
+        },
+        {
+          "id": "paint-acrylic",
+          "zh": "丙烯颜料",
+          "en": "Acrylic paint",
+          "concept": "将色粉悬浮于丙烯酸聚合物乳液中的水性快干颜料，干后结成防水柔韧漆膜，可薄涂如水彩亦可厚堆。",
+          "visualEffect": "色彩明快饱和且边缘利落，干后呈半哑光至缎面质感，层叠覆盖不互溶。",
+          "aliases": [
+            "丙烯"
+          ]
+        },
+        {
+          "id": "paint-watercolor",
+          "zh": "水彩颜料",
+          "en": "Watercolor",
+          "concept": "色粉与阿拉伯树胶调和的透明水性颜料，以水稀释后借画纸白底透光显色，讲究水分控制与留白。",
+          "visualEffect": "画面通透轻盈，呈现自然水渍边缘、色粉沉淀颗粒与层层叠透的清澈色晕。",
+          "aliases": [
+            "水彩",
+            "shuicai"
+          ]
+        },
+        {
+          "id": "paint-gouache",
+          "zh": "水粉颜料",
+          "en": "Gouache",
+          "concept": "提高色粉密度并常掺入白垩的不透明水性颜料，遮盖力强且遇水可再融，允许由深向浅覆盖修正。",
+          "visualEffect": "干后呈现天鹅绒般的粉质哑光平面，色块平整浓郁，极少反光且边界清晰。",
+          "aliases": [
+            "水粉"
+          ]
+        },
+        {
+          "id": "paint-tempera",
+          "zh": "蛋彩颜料",
+          "en": "Tempera",
+          "concept": "以蛋黄乳液调和细磨色粉的古典快干媒介，不可大幅揉色，需借细密短笔触逐层排线罩染成画。",
+          "visualEffect": "呈现细腻的缎面哑光质地，色彩清雅稳固且历久不黄，透出温润内敛光泽。",
+          "aliases": [
+            "蛋彩",
+            "坦培拉"
+          ]
+        },
+        {
+          "id": "paint-ink",
+          "zh": "墨水",
+          "en": "Ink",
+          "concept": "以松烟、油烟或染料微粒悬浮于水或树脂液中的流动着色剂，流动性强且附着迅速，常借水墨浓淡分阶。",
+          "visualEffect": "墨色漆黑沉着或层次清透，兼具锐利流畅线条与水墨渗化晕散的丰富韵味。",
+          "aliases": [
+            "水墨"
+          ]
+        },
+        {
+          "id": "paint-graphite",
+          "zh": "石墨",
+          "en": "Graphite",
+          "concept": "石墨粉与黏土按不同比例压制而成的干性绘画介质，通过软硬标号与施压轻重精确控制灰阶深浅。",
+          "visualEffect": "暗部泛出冷调银灰金属反光，笔触细腻顺滑，纸面肌理随轻重排线清晰浮现。",
+          "aliases": [
+            "铅笔素描"
+          ]
+        },
+        {
+          "id": "paint-charcoal",
+          "zh": "木炭",
+          "en": "Charcoal",
+          "concept": "由柳枝或压缩炭粉烧制的松软干性绘图介质，附着力松散，极易以手指、纸笔抹擦晕染与橡皮提亮。",
+          "visualEffect": "呈现天鹅绒般深邃哑黑与粗犷粉质颗粒，明暗反差强烈且过渡烟雾般柔和。",
+          "aliases": [
+            "炭笔"
+          ]
+        },
+        {
+          "id": "paint-pastel",
+          "zh": "粉彩",
+          "en": "Pastel",
+          "concept": "高纯度干色粉仅加微量树胶压制的条状介质，几乎不含油脂，直接在粗糙纸面摩擦铺粉并手工揉混。",
+          "visualEffect": "色泽鲜亮明媚且呈粉雾哑光，表面覆有细腻绒状色粉质感与柔和边界过渡。",
+          "aliases": [
+            "色粉"
+          ]
+        },
+        {
+          "id": "paint-oil-pastel",
+          "zh": "油画棒",
+          "en": "Oil pastel",
+          "concept": "色粉与不干性油及蜡质粘合剂混合压制的棒状颜料，质地软糯黏滑，可多层堆叠、刮擦或松节油融化。",
+          "visualEffect": "笔触厚重饱满并带微润蜡光，色彩浓烈奔放，易留拉丝堆叠与粗犷颗粒感。"
+        },
+        {
+          "id": "paint-encaustic",
+          "zh": "蜡彩",
+          "en": "Encaustic",
+          "concept": "将加热熔融的蜂蜡、达玛树脂与色粉混合后趁热施涂，并借热风或火烤使各蜡层融合固化的古老技法。",
+          "visualEffect": "表面呈半透明温润蜡光，兼具浮雕般厚重质感、刀痕刻迹与深邃透光层次。"
+        },
+        {
+          "id": "paint-colored-pencil",
+          "zh": "彩色铅笔",
+          "en": "Colored pencil",
+          "concept": "以蜡质或油性基料包裹色粉制成的细长笔芯，依靠反复轻叠与交叉排线在纸面上实现温和混色。",
+          "visualEffect": "线条纤细克制且肌理清晰，薄叠透气显纸纹，重压抛光后呈柔润光泽色面。",
+          "aliases": [
+            "彩铅"
+          ]
+        },
+        {
+          "id": "paint-digital",
+          "zh": "数字绘画",
+          "en": "Digital painting",
+          "concept": "依托数位板、压感笔与绘图软件在像素或矢量图层上模拟传统媒介或创造纯数字笔触的现代绘画方式。",
+          "visualEffect": "色彩纯净可控，支持无痕叠加、精密发光特效及从极致光滑到拟真肌理的跨度。",
+          "hierarchyGroup": {
+            "zh": "媒介变体",
+            "en": "Media variant"
+          },
+          "ambiguityNote": "数字绘画为媒介变体，非实体颜料；可与厚涂、平涂等技法自由组合。"
+        }
+      ]
+    },
+    {
+      "id": "painting_support",
+      "name": {
+        "zh": "画面承载材料",
+        "en": "Painting Support"
+      },
+      "layer": "visual_expression",
+      "categoryId": "l4-painting-materials",
+      "type": "S",
+      "secondaryTypes": [
+        "M"
+      ],
+      "exclusiveInScope": false,
+      "applicableMedia": [
+        "painting_2d",
+        "printmaking",
+        "mixed_media"
+      ],
+      "applicableScopes": [
+        "global",
+        "background"
+      ],
+      "entries": [
+        {
+          "id": "sup-canvas",
+          "zh": "画布载体",
+          "en": "Canvas",
+          "concept": "以亚麻或棉纤维经纬编织并绷紧于木框、常覆石膏底料的柔性画布，弹性良好，最适配油画与丙烯。",
+          "visualEffect": "画面底层透出规律交织的布纹凹凸颗粒，干笔扫过时产生细密跳跃的留白点。"
+        },
+        {
+          "id": "sup-paper",
+          "zh": "纸张载体",
+          "en": "Paper",
+          "concept": "植物棉麻或木浆抄制的纤维薄片，依冷压、热压与克重不同，呈现差异化的吸水性与表面粗糙度。",
+          "visualEffect": "呈现柔和细腻或凹凸起伏的纸纤维纹路，水性颜料在纤维间产生自然渗晕。"
+        },
+        {
+          "id": "sup-wood-panel",
+          "zh": "木板载体",
+          "en": "Wood panel",
+          "concept": "经打磨平整并多道底胶封闭的硬质木板，刚性强且不易形变，是文艺复兴蛋彩与古典油画常用基底。",
+          "visualEffect": "画膜极其光滑致密，适合极精细刻画，薄涂处偶可透出温润细微的自然木纹。"
+        },
+        {
+          "id": "sup-parchment",
+          "zh": "羊皮纸载体",
+          "en": "Parchment",
+          "concept": "经石灰脱脂、绷拉刮削精制的羊皮或犊皮书写绘画载体，韧性极佳，广泛用于中世纪泥金手抄本。",
+          "visualEffect": "自带温润象牙米黄底色与细微毛孔肌理，墨线锐利清晰，透出古雅典籍气息。"
+        },
+        {
+          "id": "sup-silk",
+          "zh": "丝绢载体",
+          "en": "Silk support",
+          "concept": "经胶矾水加工处理、半透明且细腻柔韧的蚕丝织物载体，常用于传统工笔画、挂轴与重彩设色。",
+          "visualEffect": "底色温雅微泛丝光，可见极细经纬丝纹，晕染柔和均匀且背面托色层次丰富。"
+        },
+        {
+          "id": "sup-wall",
+          "zh": "墙面载体",
+          "en": "Wall surface",
+          "concept": "以石灰灰泥、砖石或混凝土构成的建筑墙体表层，用于湿壁画、干壁画及现当代大型街头涂鸦创作。",
+          "visualEffect": "表面带有斑驳矿物砂粒、微细龟裂与粗糙凹凸，色彩呈哑光粉质且融于空间。"
+        }
+      ]
+    },
+    {
+      "id": "paint_application",
+      "name": {
+        "zh": "颜料铺设方式",
+        "en": "Paint Application"
+      },
+      "layer": "visual_expression",
+      "categoryId": "l4-painting-techniques",
+      "type": "M",
+      "applicableMedia": [
+        "painting_2d",
+        "mixed_media"
+      ],
+      "applicableScopes": [
+        "global",
+        "subject",
+        "background",
+        "environment"
+      ],
+      "tier": "quick",
+      "entries": [
+        {
+          "id": "tech-flat-color",
+          "zh": "平涂",
+          "en": "Flat color application",
+          "concept": "将调匀颜料以一致浓度均匀覆盖指定区域，刻意消解笔触起伏与明暗渐变，强调图形化的平面秩序。",
+          "visualEffect": "色块平滑纯净、边界利落清晰，几乎不见笔痕与厚薄差异，视觉简洁明快。"
+        },
+        {
+          "id": "tech-thin-paint",
+          "zh": "薄涂",
+          "en": "Thin paint application",
+          "concept": "将颜料充分稀释后轻薄铺展于画底，保留底材肌理或下层草稿的透出感，常用于起稿铺调与轻盈刻画。",
+          "visualEffect": "漆膜纤薄通透，底层纹理与底色清晰可见，画面轻快透气而无堆砌滞重感。"
+        },
+        {
+          "id": "tech-impasto",
+          "zh": "厚涂",
+          "en": "Impasto",
+          "concept": "蘸取极少稀释剂的稠厚颜料，用硬毛笔或刮刀大力堆叠涂抹，使颜料层显著隆起于承载面之上。",
+          "visualEffect": "画面呈现雕塑般立体凹凸肌理与锐利笔脊，受侧光照射产生真实微阴影与高光。",
+          "aliases": [
+            "houtu"
+          ],
+          "relations": {
+            "conflictsWith": [
+              "tech-flat-color"
+            ]
+          }
+        },
+        {
+          "id": "tech-wash",
+          "zh": "洗染",
+          "en": "Wash application",
+          "concept": "以大量清水或溶剂高度稀释颜料，用大号软笔流畅铺刷整片色面，让色液在重力与毛细作用下自然延展。",
+          "visualEffect": "形成大面积清透均匀或柔和渐变的薄色幕，边缘常留轻盈水痕与空气呼吸感。",
+          "aliases": [
+            "水彩晕染"
+          ]
+        },
+        {
+          "id": "tech-glazing",
+          "zh": "罩染",
+          "en": "Glazing",
+          "concept": "在完全干燥的底层画面上，反复罩刷稀薄透明的着色媒介，借光线穿透各色层后反射产生光学叠色。",
+          "visualEffect": "色彩呈现宝石般深邃内发光泽，暗部通透不脏，冷暖过渡微妙如丝绒般温润。",
+          "aliases": [
+            "透明罩染"
+          ]
+        },
+        {
+          "id": "tech-drybrush",
+          "zh": "干笔",
+          "en": "Drybrush",
+          "concept": "笔锋仅蘸微量稠干颜料并拭去多余水分，轻快拂过粗糙纸面或布纹，使颜料仅挂着于纹理凸起处。",
+          "visualEffect": "形成飞白断续的枯笔拉丝与斑驳颗粒肌理，极富枯涩沧桑感与高速动势张力。"
+        },
+        {
+          "id": "tech-wet-on-wet",
+          "zh": "湿画法",
+          "en": "Wet-on-wet",
+          "concept": "趁底层纸面或颜料仍处湿润状态时直接点染新色，令不同色相随水分自由晕散衔接或现场一次揉合。",
+          "visualEffect": "色彩边界如云雾般自然弥散交融，过渡柔软湿润，呈现难以复制的偶然流动美。"
+        },
+        {
+          "id": "tech-wet-on-dry",
+          "zh": "湿叠干",
+          "en": "Wet-on-dry",
+          "concept": "等待下层颜料彻底干燥定型后再叠加湿润新色，使上下色层彼此清晰分隔而不发生意外浑浊互溶。",
+          "visualEffect": "笔触边界干脆利落，叠色处呈现清晰的透明叠加或覆盖层次，结构秩序分明。"
+        },
+        {
+          "id": "tech-scumbling",
+          "zh": "干擦罩色",
+          "en": "Scumbling",
+          "concept": "用蘸取少量浅色或半不透明颜料的半干硬笔，在已干燥的深色底层上轻擦薄扫，让底色局部透现。",
+          "visualEffect": "呈现轻薄雾霭般的拉毛纱质感，局部露底形成冷暖呼应的朦胧微光与空气深度。"
+        },
+        {
+          "id": "tech-broken-color",
+          "zh": "分色笔触",
+          "en": "Broken color",
+          "concept": "不在调色板彻底搅匀颜料，而是将高纯度短促色笔并置或错落点涂于画面，借观者视觉远距离光学混色。",
+          "visualEffect": "近看色块跳动斑驳、生机勃勃，远观汇成颤动闪烁的自然光色氛围与丰富冷暖。"
+        },
+        {
+          "id": "tech-sgraffito",
+          "zh": "刮绘",
+          "en": "Sgraffito",
+          "concept": "在尚未干透的表层颜料上，用刮刀尖、笔杆尾端或硬针刮划出线条与纹样，显露下方已干燥的对比底色。",
+          "visualEffect": "出现锐利凹陷的刻划细线与亮色露底肌理，极具蚀刻般的手工触感与反差张力。"
+        },
+        {
+          "id": "tech-frottage",
+          "zh": "拓擦",
+          "en": "Frottage",
+          "concept": "将薄纸铺覆于木纹、石板、织物等凹凸实体表面，用铅笔、炭条或蜡笔反复擦涂以直接拓印物理纹理。",
+          "visualEffect": "画面布满偶然真实的自然肌理印痕，明暗斑驳富于联想，带有超现实拼贴趣味。"
+        }
+      ]
+    },
+    {
+      "id": "painting_tool",
+      "name": {
+        "zh": "绘画工具",
+        "en": "Painting Tool"
+      },
+      "layer": "visual_expression",
+      "categoryId": "l4-painting-techniques",
+      "type": "M",
+      "applicableMedia": [
+        "painting_2d",
+        "mixed_media"
+      ],
+      "applicableScopes": [
+        "global",
+        "subject",
+        "background"
+      ],
+      "isProductionProcess": true,
+      "entries": [
+        {
+          "id": "tool-paintbrush",
+          "zh": "画笔",
+          "en": "Paintbrush",
+          "concept": "由动物鬃毛或尼龙纤维束扎而成的传统涂绘工具，借平头、圆头、扇形等笔型与弹力塑造多变笔意。",
+          "visualEffect": "留下随笔压起伏的柔性毛丝痕、渐细收锋与富于节奏感的流畅颜料堆叠轨迹。"
+        },
+        {
+          "id": "tool-palette-knife",
+          "zh": "刮刀",
+          "en": "Palette knife",
+          "concept": "具弹性薄钢刃的金属涂抹工具，直接挑取稠厚颜料在画布上刮压、切抹与堆砌，完全替代毛笔运笔。",
+          "visualEffect": "形成凌厉平直的刀切色面、锐利颜料凸脊与爽朗干脆的块面刮擦肌理。"
+        },
+        {
+          "id": "tool-pencil",
+          "zh": "铅笔",
+          "en": "Pencil",
+          "concept": "木杆包裹石墨或色粉细芯的精密绘图工具，笔尖可削至极锐，通过手腕轻重精准掌控线调与灰阶。",
+          "visualEffect": "呈现纤细清晰的单线、均匀细腻的排线灰面以及微弱纸纹透出的素雅触感。"
+        },
+        {
+          "id": "tool-pen",
+          "zh": "钢笔",
+          "en": "Pen",
+          "concept": "以金属蘸水笔尖、针管笔或钢笔尖传导液态墨水的绘图工具，出墨稳定利落，擅长精确线描与速写。",
+          "visualEffect": "墨线乌黑锐利、边缘无毛刺，随笔尖弹性呈现利落粗细转折与清脆排线质感。"
+        },
+        {
+          "id": "tool-ink-brush",
+          "zh": "毛笔",
+          "en": "Ink brush",
+          "concept": "以羊毫、狼毫等天然软毛聚成圆锥笔锋的东方毛笔，储水充沛且八面出锋，借提按顿挫控墨控形。",
+          "visualEffect": "一笔之中兼具粗细骤变、中锋浑厚、侧锋飞白与浓淡干湿自然过渡的墨韵张力。"
+        },
+        {
+          "id": "tool-charcoal-stick",
+          "zh": "炭笔",
+          "en": "Charcoal stick",
+          "concept": "无木壳包裹的整条柳炭或压缩炭棒，既可用棱角勾勒刚劲线条，亦能横卧侧擦迅速铺出大块暗调。",
+          "visualEffect": "留下宽阔粗犷的粉质黑块、颗粒飞白与烟熏般柔和涂抹痕，张力豪放直接。"
+        },
+        {
+          "id": "tool-airbrush",
+          "zh": "喷枪",
+          "en": "Airbrush",
+          "concept": "利用压缩气流将液态颜料雾化为极细微粒并均匀喷涂至画面的气动工具，常配合遮蔽模板控制硬边。",
+          "visualEffect": "呈现出零笔触的丝滑空气渐变、柔和光晕扩散与极具工业光泽的平滑冷艳质感。"
+        },
+        {
+          "id": "tool-digital-brush",
+          "zh": "数字笔刷",
+          "en": "Digital brush",
+          "concept": "绘图软件中可自定义笔尖形状、纹理贴图、流量与压感曲线的算法画笔，兼具拟真模拟与特效生成能力。",
+          "visualEffect": "可实现从极致洁净的平滑过渡到高度拟真的油画厚涂、喷溅粒子与复合质感印迹。"
+        }
+      ]
+    },
+    {
+      "id": "brushstroke_scale",
+      "name": {
+        "zh": "笔触尺度",
+        "en": "Brushstroke Scale"
+      },
+      "layer": "visual_expression",
+      "categoryId": "l4-painting-techniques",
+      "type": "O",
+      "applicableMedia": [
+        "painting_2d",
+        "mixed_media"
+      ],
+      "applicableScopes": [
+        "global",
+        "subject",
+        "background"
+      ],
+      "entries": [
+        {
+          "id": "bscale-fine",
+          "zh": "细小笔触",
+          "en": "Fine brushstrokes",
+          "concept": "采用小号细笔以毫米级微小幅度运笔，逐点逐线地密织造型转折与局部质感细节。",
+          "visualEffect": "画面精细紧凑、局部雕琢入微，细碎笔痕织就精致典雅的近观阅读层次。"
+        },
+        {
+          "id": "bscale-medium",
+          "zh": "中等笔触",
+          "en": "Medium brushstrokes",
+          "concept": "采用与画面比例均衡的中号笔刷，兼顾形体块面概括与局部结构交代，为最常见的常规运笔尺度。",
+          "visualEffect": "笔触大小适中且节奏自然，在整体体块稳固与局部生动笔意之间取得协调平衡。"
+        },
+        {
+          "id": "bscale-broad",
+          "zh": "宽大笔触",
+          "en": "Broad brushstrokes",
+          "concept": "以大号宽扁笔刷或大刮刀大幅扫涂，用极少笔数果断概括大块光影与体面结构。",
+          "visualEffect": "色块豪放磅礴、概括力强，寥寥数笔即撑起宏大形体气势与酣畅写意张力。"
+        }
+      ]
+    },
+    {
+      "id": "brushstroke_visibility",
+      "name": {
+        "zh": "笔触可见程度",
+        "en": "Brushstroke Visibility"
+      },
+      "layer": "visual_expression",
+      "categoryId": "l4-painting-techniques",
+      "type": "O",
+      "applicableMedia": [
+        "painting_2d",
+        "mixed_media"
+      ],
+      "applicableScopes": [
+        "global",
+        "subject",
+        "background"
+      ],
+      "entries": [
+        {
+          "id": "bvis-invisible",
+          "zh": "不可见笔触",
+          "en": "Invisible brushstrokes",
+          "concept": "借精细揉擦、薄罩多层或软笔晕扫将单笔痕迹彻底消融，令观者聚焦于物象真实质感而非作画过程。",
+          "visualEffect": "表面如瓷釉或照片般平滑无缝，光影明暗连贯流转，完全看不出运笔起止痕迹。"
+        },
+        {
+          "id": "bvis-subtle",
+          "zh": "细微笔触",
+          "en": "Subtle brushstrokes",
+          "concept": "整体追求柔和衔接与形体完整，仅在亮部高光或转折边缘保留轻淡克制的笔刷走向暗示。",
+          "visualEffect": "远观温润平滑，近看可见轻柔细微的刷丝肌理，既具手工温度又不喧宾夺主。"
+        },
+        {
+          "id": "bvis-visible",
+          "zh": "明显笔触",
+          "en": "Visible brushstrokes",
+          "concept": "刻意保留每一笔的落笔形状、方向与交界，以清晰可辨的笔触结构作为画面重要的视觉语言。",
+          "visualEffect": "色块与笔痕清晰历历在目，笔法节奏鲜明灵动，散发浓郁手绘现场感与绘画性。"
+        },
+        {
+          "id": "bvis-pronounced",
+          "zh": "强烈笔触",
+          "en": "Pronounced brushwork",
+          "concept": "极度强化颜料堆叠厚度与运笔力度，使豪放粗砺的笔触肌理跃升为画面最主导的表现力与情绪载体。",
+          "visualEffect": "笔脊高耸、笔锋狂放凌厉，颜料堆痕与拉扯肌理形成强烈的触觉冲击与情感张力。"
+        }
+      ]
+    },
+    {
+      "id": "brushstroke_organization",
+      "name": {
+        "zh": "笔触组织",
+        "en": "Brushstroke Organization"
+      },
+      "layer": "visual_expression",
+      "categoryId": "l4-painting-techniques",
+      "type": "M",
+      "applicableMedia": [
+        "painting_2d",
+        "mixed_media"
+      ],
+      "applicableScopes": [
+        "global",
+        "subject",
+        "background"
+      ],
+      "entries": [
+        {
+          "id": "borg-parallel",
+          "zh": "平行笔触",
+          "en": "Parallel strokes",
+          "concept": "令相邻笔触保持相近倾角与均匀间距并列排布，借高度统一的排列规律构建简洁有序的平面节奏。",
+          "visualEffect": "呈现整齐明快的方向韵律与装饰性条纹肌理，赋予画面克制、稳定或流动的秩序感。"
+        },
+        {
+          "id": "borg-interwoven",
+          "zh": "交错笔触",
+          "en": "Interwoven strokes",
+          "concept": "多角度反复交错叠压笔触，使不同色相与笔痕彼此穿插咬合，形成致密而富于变化的肌理织网。",
+          "visualEffect": "色彩在交织网纹间微光闪烁、层次厚实，呈现宛如织锦般绵密温润的视觉肌理。"
+        },
+        {
+          "id": "borg-directional",
+          "zh": "方向性笔触",
+          "en": "Directional strokes",
+          "concept": "将全画或局部笔触统一引导至特定风向、光束或动势轴线，以运笔流向强化视觉导引与运动速度感。",
+          "visualEffect": "画面涌动出强烈的气流牵引与奔涌动势，观者视线顺笔触流线迅速聚焦主体。"
+        },
+        {
+          "id": "borg-contour",
+          "zh": "随形笔触",
+          "en": "Contour-following strokes",
+          "concept": "使每一笔均顺应物体三维曲面的起伏转折与解剖结构走向运笔，以笔触方向本身暗示体积凹凸。",
+          "visualEffect": "笔触如等高线般紧贴形体包绕旋转，极大增强物象的雕塑体积感与空间纵深。"
+        },
+        {
+          "id": "borg-short",
+          "zh": "短促笔触",
+          "en": "Short strokes",
+          "concept": "以短促果断的碎笔频繁起落点刷，避免长线拖曳，擅长捕捉瞬息万变的光色颤动与繁杂碎景。",
+          "visualEffect": "画面跳动着密集灵动的碎色光斑，质感蓬松鲜活，充满印象派般的空气颤动感。"
+        },
+        {
+          "id": "borg-sweeping",
+          "zh": "长扫笔触",
+          "en": "Sweeping strokes",
+          "concept": "运腕挥臂拖出连贯舒展的长距离扫笔，一气呵成横贯大片天空、水面、衣褶或宏大构图动线。",
+          "visualEffect": "笔痕修长飘逸且气势贯通，呈现风驰电掣的流畅动感与潇洒大气的抒情节奏。"
+        },
+        {
+          "id": "borg-dabbing",
+          "zh": "点状笔触",
+          "en": "Dabbing strokes",
+          "concept": "以笔锋垂直轻点或戳按画底，借密集分散的圆点或短块累积明暗与冷暖，近似点彩或树叶点戳技法。",
+          "visualEffect": "画面密布细碎点状色粒，远观汇融成柔和光雾，近看充满颗粒律动与生机气息。"
+        }
+      ]
+    },
+    {
+      "id": "color_blending",
+      "name": {
+        "zh": "色彩混合程度",
+        "en": "Color Blending"
+      },
+      "layer": "visual_expression",
+      "categoryId": "l4-painting-techniques",
+      "type": "O",
+      "applicableMedia": [
+        "painting_2d",
+        "graphic_art",
+        "mixed_media"
+      ],
+      "applicableScopes": [
+        "global",
+        "subject",
+        "background"
+      ],
+      "entries": [
+        {
+          "id": "blend-unblended",
+          "zh": "独立色块",
+          "en": "Unblended color patches",
+          "concept": "将各色块独立并置铺设而不做边缘揉混，依靠色相、明度与形状的直接相邻关系构建造型与空间。",
+          "visualEffect": "色块彼此分明、色彩纯净不脏，呈现干脆爽朗的色面拼接感与高辨识度平面张力。"
+        },
+        {
+          "id": "blend-partial",
+          "zh": "局部混合",
+          "en": "Partially blended colors",
+          "concept": "仅在需要柔和转折的局部柔化色彩交界，而在结构关键处保留清晰未揉笔触，兼顾立体感与生动笔意。",
+          "visualEffect": "画面虚实相间，既有温润顺滑的过渡面，又不失明快跳跃的局部鲜活色块对比。"
+        },
+        {
+          "id": "blend-soft",
+          "zh": "柔和融合",
+          "en": "Soft color blending",
+          "concept": "通过反复轻扫、湿叠揉合或软刷过渡，将相邻色域的交界充分柔和化，弱化色块之间的突变界限。",
+          "visualEffect": "光影与色彩衔接温润绵长，氛围柔美静谧，物体转折圆融柔和而无生硬切割感。"
+        },
+        {
+          "id": "blend-seamless",
+          "zh": "无缝渐变",
+          "en": "Seamless gradients",
+          "concept": "利用喷枪、多次罩染或精密羽化实现像素级连续色阶过渡，彻底消除任何肉眼可见的色带断层或笔痕。",
+          "visualEffect": "色相与明暗如绸缎般丝滑流淌，呈现极致洁净、高度理想化的连续光学渐变效果。"
+        }
+      ]
+    },
+    {
+      "id": "painting_edge_softness",
+      "name": {
+        "zh": "绘画边缘软硬",
+        "en": "Painting Edge Softness"
+      },
+      "layer": "visual_expression",
+      "categoryId": "l4-painting-techniques",
+      "type": "O",
+      "applicableMedia": [
+        "painting_2d",
+        "mixed_media"
+      ],
+      "applicableScopes": [
+        "global",
+        "subject",
+        "background"
+      ],
+      "entries": [
+        {
+          "id": "pedge-lost",
+          "zh": "消失边缘",
+          "en": "Lost edges",
+          "concept": "令主体局部轮廓的明度与色相趋近相邻背景，刻意使其消融隐没，借观者心理完形补足空间虚实。",
+          "visualEffect": "形体边缘若隐若现融入暗影或光雾，极大增强画面空气神秘感与深邃立体纵深。"
+        },
+        {
+          "id": "pedge-soft",
+          "zh": "柔和边缘",
+          "en": "Soft edges",
+          "concept": "通过揉擦、湿画晕散或低硬度笔刷将形体边界宽幅羽化，常用于表现受光曲面、焦外虚化与柔软材质。",
+          "visualEffect": "轮廓温润朦胧、转折绵长柔和，营造出舒适呼吸感、景深错觉与梦幻柔和氛围。"
+        },
+        {
+          "id": "pedge-semi-hard",
+          "zh": "半硬边缘",
+          "en": "Semi-hard edges",
+          "concept": "保留清晰可辨的形体界线但对边缘做极轻微柔化，避免刀切般冰冷锐利，符合自然肉眼观察物象的常态。",
+          "visualEffect": "边缘稳固自然且不显生硬，在确保结构扎实清晰的同时维系画面的整体和谐透气。"
+        },
+        {
+          "id": "pedge-hard",
+          "zh": "锐利边缘",
+          "en": "Hard edges",
+          "concept": "以果断实笔、遮蔽胶带或矢量切边刻画零羽化的明确轮廓，常用于强调视觉焦点、硬质反光与图形张力。",
+          "visualEffect": "边界如刀裁般利落锋锐，主次分离极强，瞬间锁定视线并赋予画面硬朗精炼质感。"
+        }
+      ]
+    },
+    {
+      "id": "line_presence",
+      "name": {
+        "zh": "线条存在状态",
+        "en": "Line Presence"
+      },
+      "layer": "visual_expression",
+      "categoryId": "l4-line-graphic",
+      "type": "S",
+      "applicableMedia": [
+        "painting_2d",
+        "graphic_art",
+        "printmaking",
+        "mixed_media"
+      ],
+      "applicableScopes": [
+        "global",
+        "subject",
+        "background"
+      ],
+      "tier": "quick",
+      "entries": [
+        {
+          "id": "line-lineless",
+          "zh": "无线条表现",
+          "en": "Lineless rendering",
+          "concept": "彻底摒弃外轮廓勾线，纯粹依靠色块明度差、冷暖对比与光影边缘界定物体形状与前后遮挡关系。",
+          "visualEffect": "画面整体如实景或厚涂油画般浑然一体，边界自然融入光影，极具沉浸写实氛围。"
+        },
+        {
+          "id": "line-contour",
+          "zh": "轮廓线",
+          "en": "Contour lines",
+          "concept": "仅沿物象外沿与主要重叠交界勾勒简洁轮廓线，框定形体剪影而不额外堆砌繁杂内部结构线。",
+          "visualEffect": "主体轮廓鲜明醒目、辨识度极高，呈现类似漫画或装饰插画般清爽利落的平面感。"
+        },
+        {
+          "id": "line-construction",
+          "zh": "结构线",
+          "en": "Construction lines",
+          "concept": "在成稿中刻意保留透视辅助线、几何切分线与解剖中轴等起稿结构线索，凸显空间推演与理性建构感。",
+          "visualEffect": "线条交错穿插并常超出交点出头，散发出工业设计草图般严谨灵动的手绘思维张力。"
+        },
+        {
+          "id": "line-full-art",
+          "zh": "完整线稿",
+          "en": "Line art",
+          "concept": "以完整精密的线条体系统筹外轮廓、衣褶转折、材质纹理与阴影界线，使线描本身成为核心视觉骨架。",
+          "visualEffect": "线条疏密有致、叙事细节丰沛，即便不施色彩亦能清晰传达立体结构与丰富质感。"
+        }
+      ]
+    },
+    {
+      "id": "line_thickness",
+      "name": {
+        "zh": "线条粗细",
+        "en": "Line Thickness"
+      },
+      "layer": "visual_expression",
+      "categoryId": "l4-line-graphic",
+      "type": "O",
+      "applicableMedia": [
+        "painting_2d",
+        "graphic_art",
+        "printmaking",
+        "mixed_media"
+      ],
+      "applicableScopes": [
+        "global",
+        "subject"
+      ],
+      "entries": [
+        {
+          "id": "lthick-hairline",
+          "zh": "极细线条",
+          "en": "Hairline strokes",
+          "concept": "以发丝般极细微的线宽进行精微勾勒，常使用针管笔、蚀刻细针或高分辨率硬细笔刷精细雕琢。",
+          "visualEffect": "线条纤若游丝、精致脆弱，远观轻盈通透，近看密布惊人的微缩工艺细节。"
+        },
+        {
+          "id": "lthick-fine",
+          "zh": "细线条",
+          "en": "Fine lines",
+          "concept": "采用纤细克制的线宽勾勒轮廓与内部细节，使线条保持清晰可读的同时不压倒色彩与明暗表现。",
+          "visualEffect": "画面清秀细腻、轻快优雅，轮廓精准利落且赋予整体画面轻盈灵巧的精致气息。"
+        },
+        {
+          "id": "lthick-medium",
+          "zh": "中等线宽",
+          "en": "Medium-weight lines",
+          "concept": "选用与画面尺幅比例适中的常规线宽，兼顾结构稳固度与细节容纳力，常见于连环画与标准插画。",
+          "visualEffect": "线条清晰稳重、易读性高，在图形装饰感与细部叙事刻画之间取得均衡平衡。"
+        },
+        {
+          "id": "lthick-bold",
+          "zh": "粗线条",
+          "en": "Bold lines",
+          "concept": "以明显加粗的醒目墨线概括形体轮廓，强化图形剪影重量与视觉冲击，常见于美式漫画与海报设计。",
+          "visualEffect": "轮廓厚重有力、对比强烈，主体仿佛跃出纸面，呈现硬朗醒目的潮流张力。"
+        },
+        {
+          "id": "lthick-heavy",
+          "zh": "极粗线条",
+          "en": "Heavy lines",
+          "concept": "采用极粗宽的浓重墨线或木刻般粗犷黑带切割色面，极度压缩细碎刻画而突出强烈的表现主义情绪。",
+          "visualEffect": "黑色线带极具压迫感与装饰重量，如彩色玻璃铅框般牢牢锁住鲜明色块。"
+        }
+      ]
+    },
+    {
+      "id": "line_weight_variation",
+      "name": {
+        "zh": "线宽变化",
+        "en": "Line-Weight Variation"
+      },
+      "layer": "visual_expression",
+      "categoryId": "l4-line-graphic",
+      "type": "O",
+      "applicableMedia": [
+        "painting_2d",
+        "graphic_art",
+        "printmaking",
+        "mixed_media"
+      ],
+      "applicableScopes": [
+        "global",
+        "subject"
+      ],
+      "entries": [
+        {
+          "id": "lvar-uniform",
+          "zh": "均匀线宽",
+          "en": "Uniform line weight",
+          "concept": "全程保持恒定一致的线宽，无明显提按粗细变化，如针管笔、工程制图或欧洲清线漫画的经典做法。",
+          "visualEffect": "画面理性工整、冷静典雅，呈现高度克制的几何平面秩序与精密图解美学。"
+        },
+        {
+          "id": "lvar-subtle",
+          "zh": "轻微线宽变化",
+          "en": "Subtle line-weight variation",
+          "concept": "在转折重叠或背光暗侧对线宽做温和微调，既维持整体线稿的统一洁净，又暗含微弱的体量与主次。",
+          "visualEffect": "线条温润自然且隐含呼吸起伏，比等宽线更具生命力与空间前后层次暗示。"
+        },
+        {
+          "id": "lvar-expressive",
+          "zh": "明显线宽变化",
+          "en": "Expressive line-weight variation",
+          "concept": "借笔尖弹性或压感剧烈变化提按力度，在同一笔画内实现由纤细游丝到浓重粗锋的大幅顿挫转折。",
+          "visualEffect": "线条充满书法般的抑扬顿挫与速度张力，仅凭粗细对比便能勾勒受光背光与重量感。"
+        }
+      ]
+    },
+    {
+      "id": "line_continuity",
+      "name": {
+        "zh": "线条连续性",
+        "en": "Line Continuity"
+      },
+      "layer": "visual_expression",
+      "categoryId": "l4-line-graphic",
+      "type": "S",
+      "secondaryTypes": [
+        "M"
+      ],
+      "exclusiveInScope": false,
+      "applicableMedia": [
+        "painting_2d",
+        "graphic_art",
+        "printmaking",
+        "mixed_media"
+      ],
+      "applicableScopes": [
+        "global",
+        "subject"
+      ],
+      "entries": [
+        {
+          "id": "lcont-continuous",
+          "zh": "连续线",
+          "en": "Continuous lines",
+          "concept": "一笔连贯不断地沿轮廓行进到底，尽量减少中途停顿与拼接，追求流畅完整、一气呵成的线性韵律。",
+          "visualEffect": "线条顺滑圆融、节奏舒展，主体轮廓饱满封闭，散发优雅从容的艺术流畅度。"
+        },
+        {
+          "id": "lcont-broken",
+          "zh": "断续线",
+          "en": "Broken lines",
+          "concept": "在强光受光面或次要边缘刻意断开轮廓线，留出透气缺口，借观者视觉自动连贯闭合形体。",
+          "visualEffect": "轮廓轻盈透气、避免死板框死，断口处仿佛被强烈光线融化，增添灵动空气感。"
+        },
+        {
+          "id": "lcont-sketchy",
+          "zh": "草稿式线条",
+          "en": "Sketchy lines",
+          "concept": "以多道重叠探索的短促复线快速捕捉动态与形态，不刻意擦除修正痕迹，保留即兴速写的原始活力。",
+          "visualEffect": "线条蓬松毛躁且充满动感颤动，透出画家现场捕捉灵感的鲜活随性与手工温度。"
+        },
+        {
+          "id": "lcont-clean-precise",
+          "zh": "清晰精确线条",
+          "en": "Clean precise lines",
+          "concept": "经过严谨清稿或矢量描摹，彻底剔除多余毛刺与反复接笔，使每条曲线与端点皆精准平滑落位。",
+          "visualEffect": "线稿极度利落锐利、无瑕工整，呈现高度专业精致的工业级或出版级视觉质感。"
+        }
+      ]
+    },
+    {
+      "id": "hatching_stippling",
+      "name": {
+        "zh": "排线与点状塑形",
+        "en": "Hatching & Stippling"
+      },
+      "layer": "visual_expression",
+      "categoryId": "l4-line-graphic",
+      "type": "M",
+      "applicableMedia": [
+        "painting_2d",
+        "graphic_art",
+        "printmaking",
+        "mixed_media"
+      ],
+      "applicableScopes": [
+        "global",
+        "subject",
+        "background"
+      ],
+      "entries": [
+        {
+          "id": "hatch-parallel",
+          "zh": "平行排线",
+          "en": "Parallel hatching",
+          "concept": "以单向平行排列的细线疏密变化来模拟灰阶明暗，线条间距越窄、越粗则对应画面越暗的阴影区域。",
+          "visualEffect": "阴影呈现干净利落的斜纹肌理与古典铜版画般的理性调子，层次清爽不显凌乱。"
+        },
+        {
+          "id": "hatch-cross",
+          "zh": "交叉排线",
+          "en": "Cross-hatching",
+          "concept": "在第一层平行排线之上以不同夹角叠加多层交叉斜线，通过网眼密度与层数累积深厚丰富的暗部灰阶。",
+          "visualEffect": "形成细密编织的网状阴影肌理，明暗跨度深沉扎实，兼具复古版画与钢笔素描韵味。"
+        },
+        {
+          "id": "hatch-contour",
+          "zh": "随形排线",
+          "en": "Contour hatching",
+          "concept": "将排线弯曲成贴合物体表面三维起伏的弧线群，使线条疏密表达明暗的同时，以弧度直接揭示曲面凹凸。",
+          "visualEffect": "阴影仿佛包裹形体的立体经纬网，极大强化人物肌肉、衣褶与器物的浑厚雕塑感。"
+        },
+        {
+          "id": "hatch-stippling",
+          "zh": "点描",
+          "en": "Stippling",
+          "concept": "完全放弃连续线条，仅借成千上万独立细点的疏密聚散分布来构筑形体轮廓、细腻灰阶与表面质感。",
+          "visualEffect": "画面呈现如砂砾般细腻柔和的颗粒渐变，过渡极其平滑绵密且蕴含沉静工艺之美。"
+        }
+      ]
+    },
+    {
+      "id": "color_block_organization",
+      "name": {
+        "zh": "色块组织",
+        "en": "Color Block Organization"
+      },
+      "layer": "visual_expression",
+      "categoryId": "l4-line-graphic",
+      "type": "M",
+      "applicableMedia": [
+        "painting_2d",
+        "graphic_art",
+        "printmaking",
+        "mixed_media"
+      ],
+      "applicableScopes": [
+        "global",
+        "subject",
+        "background"
+      ],
+      "entries": [
+        {
+          "id": "cblock-large",
+          "zh": "大面积色块",
+          "en": "Large color blocks",
+          "concept": "将画面归整为少数几块占据主导面积的大色域，剔除琐碎细节干扰，以大块色彩呼应统领整体构图。",
+          "visualEffect": "视觉冲击直截了当，画面大气简洁、留白呼吸充沛，极易在远距离瞬间抓人眼球。"
+        },
+        {
+          "id": "cblock-geometric",
+          "zh": "几何色块",
+          "en": "Geometric color blocks",
+          "concept": "以直线、多边形、圆弧与锐利折角将物象与光影切割为高度秩序化的理性色面，常见于立体主义与平面设计。",
+          "visualEffect": "色块棱角分明、结构硬朗现代，透出鲜明的建筑构成感、科技节奏与图形美感。"
+        },
+        {
+          "id": "cblock-organic",
+          "zh": "有机色块",
+          "en": "Organic color blocks",
+          "concept": "以自由流动的曲线、不规则弧瓣与自然舒展的轮廓划分色域，贴合云雾、水波、植物与肌体等生命形态。",
+          "visualEffect": "色块温婉柔润、蜿蜒灵动，画面散发自然松弛的韵律美与富有生机的装饰流动感。"
+        },
+        {
+          "id": "cblock-fragmented",
+          "zh": "碎片化色块",
+          "en": "Fragmented color patches",
+          "concept": "把连续的色彩与光影打散为大量错落跳动的细碎色片，借高密度色彩拼缀营造纷繁律动与斑斓视觉。",
+          "visualEffect": "画面宛如万花筒或马赛克般璀璨跳动，充满细密碎光颤动与紧张丰富的节奏感。"
+        }
+      ]
+    },
+    {
+      "id": "graphic_techniques",
+      "name": {
+        "zh": "平面图形技法",
+        "en": "Graphic Art Techniques"
+      },
+      "layer": "visual_expression",
+      "categoryId": "l4-line-graphic",
+      "type": "M",
+      "applicableMedia": [
+        "graphic_art",
+        "printmaking",
+        "mixed_media"
+      ],
+      "applicableScopes": [
+        "global",
+        "subject",
+        "background"
+      ],
+      "tier": "quick",
+      "entries": [
+        {
+          "id": "gfx-silhouette",
+          "zh": "剪影图形",
+          "en": "Silhouette graphics",
+          "concept": "将主体内部细节压缩为单一纯色或深暗平涂，仅依靠高度概括的外部轮廓剪影传达姿势、身份与戏剧张力。",
+          "visualEffect": "黑白或纯色对比极端锐利，造型轮廓一目了然，自带悬疑神秘感与强海报辨识度。"
+        },
+        {
+          "id": "gfx-collage",
+          "zh": "拼贴",
+          "en": "Collage",
+          "concept": "将剪裁或撕裂的摄影照片、印刷纸片、织物或数字素材跨媒介拼合重组于同一画面，制造语境碰撞。",
+          "visualEffect": "呈现毛糙撕纸边、错位比例与多元材质混搭的奇趣张力，充满实验性与拼贴趣味。"
+        },
+        {
+          "id": "gfx-paper-cut",
+          "zh": "剪纸艺术",
+          "en": "Paper-cut art",
+          "concept": "通过镂空剪刻多层色纸并错落叠放，依靠真实纸张厚度、镂空图案与层间微弱投影塑造立体浮雕层次。",
+          "visualEffect": "边缘干净锋利，每层色纸边缘投下柔和自然微影，呈现精致温润的手工舞台剧景深。"
+        },
+        {
+          "id": "gfx-halftone",
+          "zh": "网点印刷效果",
+          "en": "Halftone",
+          "concept": "商业胶印中将连续色调转换为规律排列、大小随明暗变化的微细圆点矩阵，借人眼空间混合还原灰阶与复色。",
+          "visualEffect": "画面布满整齐清晰的复古印刷网点阵列，带有浓郁老漫画、旧报纸与波普艺术气质。"
+        },
+        {
+          "id": "gfx-pixelation",
+          "zh": "像素化",
+          "en": "Pixelation",
+          "concept": "刻意降低空间采样分辨率并以可见方形像素网格逐格填色，还原早期电子屏幕的离散块状成像美学。",
+          "visualEffect": "轮廓呈鲜明锯齿阶梯状，色彩经抖动网纹过渡，散发怀旧复古游戏机的硬朗像素魅力。"
+        },
+        {
+          "id": "gfx-posterization",
+          "zh": "色阶分离",
+          "en": "Posterization",
+          "concept": "将平滑连续的亮度与色彩梯度强制量化压缩为极少数离散色阶，彻底消除细腻中间过渡以强化海报平面感。",
+          "visualEffect": "光影凝结为边界清晰的等高线状色带色块，色彩浓烈醒目，极具复古丝印海报张力。",
+          "secondaryCategoryIds": [
+            "l5-post-fx"
+          ]
+        },
+        {
+          "id": "gfx-vector-contours",
+          "zh": "矢量化轮廓",
+          "en": "Vector-style contours",
+          "concept": "以数学贝塞尔曲线精确构建无损缩放的闭合路径与纯净色域，彻底剥离手绘抖动与噪点肌理。",
+          "visualEffect": "曲线如几何仪绘制般极致平滑锋锐，色面匀净无瑕，呈现利落现代的平面商业质感。"
+        },
+        {
+          "id": "gfx-figure-ground",
+          "zh": "图底反转",
+          "en": "Figure–ground reversal",
+          "concept": "巧妙设计正形主体与负形背景的共用共享轮廓线，使两种互锁图形在观者视知觉中交替互换为主角与底色。",
+          "visualEffect": "正负空间紧密咬合、一形双义，视觉上产生巧妙的知觉翻转趣味与极简智慧美感。"
+        }
+      ]
+    },
+    {
+      "id": "printmaking_process",
+      "name": {
+        "zh": "版画与印刷工艺类别",
+        "en": "Printmaking Process"
+      },
+      "layer": "visual_expression",
+      "categoryId": "l4-printmaking",
+      "type": "H",
+      "secondaryTypes": [
+        "M"
+      ],
+      "applicableMedia": [
+        "printmaking",
+        "graphic_art",
+        "mixed_media"
+      ],
+      "applicableScopes": [
+        "global",
+        "subject",
+        "background"
+      ],
+      "isProductionProcess": true,
+      "tier": "quick",
+      "entries": [
+        {
+          "id": "print-woodcut",
+          "zh": "木刻",
+          "en": "Woodcut",
+          "concept": "沿木板顺纹方向以凿刀剔除留白部分、保留凸起图文滚墨压印的古老凸版工艺，木质纤维阻力塑造刚健刀味。",
+          "visualEffect": "黑白对比强烈粗犷，线条硬朗挺拔且留有木纹肌理与犀利刀痕，饱含质朴力量感。",
+          "hierarchyGroup": {
+            "zh": "凸版 Relief",
+            "en": "Relief printing"
+          }
+        },
+        {
+          "id": "print-linocut",
+          "zh": "油毡版画",
+          "en": "Linocut",
+          "concept": "使用质地均匀柔软、无纤维方向限制的亚麻油毡替代木板进行雕刻的凸版工艺，运刀顺滑自由、易于大块剔刻。",
+          "visualEffect": "色块平整厚实、边缘圆润爽利，不见木纹干扰，呈现饱满奔放的现代装饰黑白张力。",
+          "hierarchyGroup": {
+            "zh": "凸版 Relief",
+            "en": "Relief printing"
+          }
+        },
+        {
+          "id": "print-wood-engraving",
+          "zh": "木口木刻",
+          "en": "Wood engraving",
+          "concept": "在黄杨等致密硬木的横截面端面用金属推刀精雕极细白线的凸版工艺，可承受极高密度排线而不崩裂。",
+          "visualEffect": "在深邃漆黑底面上浮现银丝般纤细璀璨的白线灰阶，精细典雅如古籍插图珍本。",
+          "hierarchyGroup": {
+            "zh": "凸版 Relief",
+            "en": "Relief printing"
+          }
+        },
+        {
+          "id": "print-engraving",
+          "zh": "雕刀凹版",
+          "en": "Engraving",
+          "concept": "以菱形锋刃金属推刀直接推刻铜板或钢板，铲除金属屑形成深浅渐变的储墨V形凹槽，经高压凹版机压印。",
+          "visualEffect": "线条极其挺拔犀利、两头尖细中间饱满，油墨微凸纸面，散发古典严谨的雕凿精密感。",
+          "hierarchyGroup": {
+            "zh": "凹版 Intaglio",
+            "en": "Intaglio"
+          }
+        },
+        {
+          "id": "print-etching",
+          "zh": "蚀刻版画",
+          "en": "Etching",
+          "concept": "在覆有防腐蜡层的金属板上用针自由刻画露底，再浸入酸液腐蚀出深浅不一的储墨凹槽并反复试印的凹版工艺。",
+          "visualEffect": "线条流转灵动如手绘钢笔，线端圆钝微带酸蚀毛边，深浅层次丰富且富于叙事抒情味。",
+          "hierarchyGroup": {
+            "zh": "凹版 Intaglio",
+            "en": "Intaglio"
+          }
+        },
+        {
+          "id": "print-drypoint",
+          "zh": "干刻",
+          "en": "Drypoint",
+          "concept": "不经酸液腐蚀，直接以钢针或钻石针在铜板强力划刻，令凹槽旁翻起能够额外吸附油墨的金属毛刺再压印。",
+          "visualEffect": "线条边缘晕开天鹅绒般浓黑毛茸的绒状墨晕，粗犷感性且带有不可复制的手工温度。",
+          "hierarchyGroup": {
+            "zh": "凹版 Intaglio",
+            "en": "Intaglio"
+          }
+        },
+        {
+          "id": "print-aquatint",
+          "zh": "飞尘腐蚀法",
+          "en": "Aquatint",
+          "concept": "在金属版面均匀撒布松香细粉并加热融结成抗酸微点，经酸液分段腐蚀形成密集微孔以储墨的凹版调子技法。",
+          "visualEffect": "呈现宛如水墨洗染般的连续颗粒灰调与层阶明暗，质感温润细密，弥补纯线蚀刻局限。",
+          "hierarchyGroup": {
+            "zh": "凹版 Intaglio",
+            "en": "Intaglio"
+          }
+        },
+        {
+          "id": "print-mezzotint",
+          "zh": "美柔汀",
+          "en": "Mezzotint",
+          "concept": "先用弧形齿状摇刀将整块铜板轧满均匀毛刺呈全黑底面，再以刮刀与压光刀由黑向白逐层刮磨提亮的凹版工艺。",
+          "visualEffect": "暗部深邃如黑天鹅绒，亮部光雾般平滑柔和浮现，无生硬线条，戏剧光影如油画般醇厚。",
+          "hierarchyGroup": {
+            "zh": "凹版 Intaglio",
+            "en": "Intaglio"
+          }
+        },
+        {
+          "id": "print-lithography",
+          "zh": "石版印刷",
+          "en": "Lithography",
+          "concept": "基于石灰石版面油水相斥的化学原理，用油性脂笔或解墨在平整石面直接作画，经酸液固定后润水滚墨平印。",
+          "visualEffect": "忠实还原蜡笔粗粝颗粒、毛笔晕染与炭笔柔和调子，呈现自然手绘肌理与温雅平版墨韵。",
+          "hierarchyGroup": {
+            "zh": "平版 Planographic",
+            "en": "Planographic printing"
+          }
+        },
+        {
+          "id": "print-offset",
+          "zh": "胶印",
+          "en": "Offset printing",
+          "concept": "工业化平版间接印刷工艺，油墨先从PS印版转移至弹性橡皮布滚筒，再均匀压印于纸面，适合四色网点高速量产。",
+          "visualEffect": "画面套印精准、四色微细网点平整细腻，色彩还原稳定顺滑，呈现典型出版印刷品相。",
+          "hierarchyGroup": {
+            "zh": "平版 Planographic",
+            "en": "Planographic printing"
+          }
+        },
+        {
+          "id": "print-screen",
+          "zh": "丝网印刷",
+          "en": "Screen printing",
+          "concept": "通过感光制版在张紧的精细丝网上封闭非图文网孔，用刮板将厚实油墨强力挤透镂空网眼漏印至承印物。",
+          "visualEffect": "专色色层厚实饱满、遮盖力极强且边缘利落，多色叠压处散发鲜明的波普平面冲击力。",
+          "hierarchyGroup": {
+            "zh": "孔版 Stencil",
+            "en": "Stencil printing"
+          }
+        },
+        {
+          "id": "print-risograph",
+          "zh": "蜡纸孔版印刷",
+          "en": "Risograph printing",
+          "concept": "使用热敏制版在香蕉纤维蜡纸版膜穿孔，套于滚筒以半透明大豆油墨逐色套印的半自动孔版印刷工艺。",
+          "visualEffect": "自带高饱和荧光专色、微妙套印错位、细腻油墨颗粒与叠印混色，复古独立出版味十足。",
+          "aliases": [
+            "RISO",
+            "孔版印刷",
+            "kongban"
+          ],
+          "hierarchyGroup": {
+            "zh": "孔版 Stencil",
+            "en": "Stencil printing"
+          }
+        }
+      ]
+    },
+    {
+      "id": "print_visual_traits",
+      "name": {
+        "zh": "印刷视觉特征",
+        "en": "Print Visual Characteristics"
+      },
+      "layer": "visual_expression",
+      "categoryId": "l4-printmaking",
+      "type": "M",
+      "applicableMedia": [
+        "printmaking",
+        "graphic_art",
+        "mixed_media"
+      ],
+      "applicableScopes": [
+        "global",
+        "background"
+      ],
+      "entries": [
+        {
+          "id": "ptrait-ink-grain",
+          "zh": "油墨颗粒",
+          "en": "Ink grain",
+          "concept": "印刷油墨受纸纤维凹凸起伏、滚筒压印力与油墨黏度影响，未能完全填平微孔而留下的细密着墨颗粒。",
+          "visualEffect": "实色区域布满自然细碎的粉雾状油墨噪点，打破冰冷平滑感，增添浓郁纸本物理触感。"
+        },
+        {
+          "id": "ptrait-misregistration",
+          "zh": "套色偏移",
+          "en": "Color misregistration",
+          "concept": "多色套版分次印刷时因走纸误差、纸张伸缩或人工对位微偏，导致各色版图文边缘未能严丝合缝重合。",
+          "visualEffect": "图形边缘错出细窄的异色亮边或漏白缝隙，营造鲜活的手工复古版画趣味与错位动感。"
+        },
+        {
+          "id": "ptrait-halftone",
+          "zh": "网点肌理",
+          "en": "Halftone texture",
+          "concept": "在印刷灰阶与渐变过渡区直接呈现清晰可辨的规律网点排列肌理，使机械制版的微观结构成为显性装饰元素。",
+          "visualEffect": "明暗渐变由疏密有致的圆点或菱形点阵构成，近观颗粒节奏强烈，洋溢复古波普印刷韵味。"
+        },
+        {
+          "id": "ptrait-ink-bleeding",
+          "zh": "油墨渗化",
+          "en": "Ink bleeding",
+          "concept": "流动性较强的油墨在接触疏松吸墨纸张时，沿植物纤维毛细通道向线条与色块轮廓之外产生轻微扩散渗透。",
+          "visualEffect": "文字与墨线边缘微显毛糙洇开，呈现温润柔和的旧报刊渗墨韵味与真实纸墨交融感。"
+        },
+        {
+          "id": "ptrait-uneven-ink",
+          "zh": "不均匀着墨",
+          "en": "Uneven ink coverage",
+          "concept": "因手工滚墨不均、版面微损或局部压印力度起伏，造成同一墨色块内出现浓淡不一的斑驳着墨差异。",
+          "visualEffect": "实色面呈现深浅斑驳的局部漏底与压痕起伏，散发出历经岁月或纯手工印制的质朴粗粝感。"
+        },
+        {
+          "id": "ptrait-overprinting",
+          "zh": "叠印效果",
+          "en": "Overprinting",
+          "concept": "将两层及以上半透明专色油墨直接重叠印刷而不做镂空避让，借物理减色混合在交叠区自然生成第三种复合色。",
+          "visualEffect": "色块交叠处透出深沉浓郁的第三色相与通透叠层感，丰富有限专色印品的色彩表现力。"
+        }
+      ]
+    },
+    {
+      "id": "modeling_aesthetic",
+      "name": {
+        "zh": "三维造型语言",
+        "en": "3D Modeling Language"
+      },
+      "layer": "visual_expression",
+      "categoryId": "l4-3d-modeling",
+      "type": "M",
+      "applicableMedia": [
+        "cg_3d",
+        "physical_sculpture",
+        "mixed_media"
+      ],
+      "applicableScopes": [
+        "global",
+        "subject",
+        "character",
+        "props",
+        "environment"
+      ],
+      "defaultScope": "subject",
+      "tier": "quick",
+      "entries": [
+        {
+          "id": "mod-organic",
+          "zh": "三维有机造型",
+          "en": "Organic modeling",
+          "concept": "面向生物肌体、植物地貌与织物褶皱的三维曲面造形语言，强调连续平滑曲率、非对称比例与自然生长韵律。",
+          "visualEffect": "形体线条柔和流畅、起伏富有生命张力，高光沿柔和曲面连贯滑动而无机械生硬棱角。"
+        },
+        {
+          "id": "mod-hard-surface",
+          "zh": "硬表面造型",
+          "en": "Hard-surface modeling aesthetic",
+          "concept": "针对机械装备、载具建筑与工业产品的三维造型美学，注重严密倒角、接缝刻线、铆钉结构与精确几何比例。",
+          "visualEffect": "块面挺括锐利、金属折边高光犀利清晰，结构咬合精密严谨，尽显工业机械力量感。",
+          "aliases": [
+            "硬表面",
+            "yingbiaomian",
+            "hard surface modeling",
+            "hard-surface modeling"
+          ]
+        },
+        {
+          "id": "mod-sculptural",
+          "zh": "雕塑式造型",
+          "en": "Sculptural forms",
+          "concept": "借鉴传统泥塑与石雕的体量归纳与刀凿塑造语言，在三维形体中刻意强调厚重块面转折与手工雕琢印迹。",
+          "visualEffect": "物体表面保留微妙起伏的泥痕刀面与凝练体积感，光影落于块面呈现庄重艺术雕塑气质。"
+        },
+        {
+          "id": "mod-low-poly",
+          "zh": "低多边形造型",
+          "en": "Low-poly forms",
+          "concept": "以极精简的多边形面数高度概括三维形体，放弃曲面平滑插值，主动将三角或四边折面作为核心风格化语言。",
+          "visualEffect": "主体由鲜明锐利的几何折面拼合而成，色块如折纸宝石般明快清爽，简约而富有现代感。",
+          "aliases": [
+            "low poly"
+          ]
+        },
+        {
+          "id": "mod-high-res-smooth",
+          "zh": "高精度曲面",
+          "en": "High-resolution smooth surfaces",
+          "concept": "依托极高面数细分或精密参数曲面消除一切多边形棱角，连极小倒角与微弧转折皆保持数学级丝滑连续。",
+          "visualEffect": "表面如汽车烤漆或精工镜面般极致顺滑无瑕，反光曲线连贯流畅，呈现高端影视工业水准。"
+        }
+      ]
+    },
+    {
+      "id": "mesh_visual_mode",
+      "name": {
+        "zh": "网格视觉表现",
+        "en": "Mesh Visual Appearance"
+      },
+      "layer": "visual_expression",
+      "categoryId": "l4-3d-modeling",
+      "type": "S",
+      "applicableMedia": [
+        "cg_3d",
+        "mixed_media"
+      ],
+      "applicableScopes": [
+        "global",
+        "subject",
+        "props"
+      ],
+      "defaultScope": "subject",
+      "entries": [
+        {
+          "id": "mesh-smooth",
+          "zh": "平滑表面网格",
+          "en": "Smooth mesh appearance",
+          "concept": "通过对多边形顶点法线进行连续平滑插值，使离散的三角或四边网格在光照计算中呈现浑然一体的无缝曲面。",
+          "visualEffect": "表面不见多边形折痕与接缝，明暗与高光过渡圆润连续，宛如真实平滑实体。"
+        },
+        {
+          "id": "mesh-faceted",
+          "zh": "可见多边形切面",
+          "en": "Visible polygonal facets",
+          "concept": "关闭网格法线平滑插值，令每一个独立多边形平面保持各自恒定法线朝向，使几何切面结构在光照下全然显露。",
+          "visualEffect": "表面呈现清晰锐利的钻石切面般明暗阶跃，每块多边形亮度独立分明，几何立体感强烈。"
+        },
+        {
+          "id": "mesh-wireframe",
+          "zh": "线框展示",
+          "en": "Wireframe visualization",
+          "concept": "直接渲染三维模型的拓扑边线与顶点骨架结构，可呈全透明透视网架或叠加于实体表面以展示布线密度。",
+          "visualEffect": "物体化为纵横交错的精密发光或单色线条网架，极具数字工程感、科幻全息与技术美感。"
+        },
+        {
+          "id": "mesh-voxelized",
+          "zh": "体素化几何",
+          "en": "Voxelized geometry",
+          "concept": "以三维空间均匀规则排列的微小立方体体素作为基本构建单元，将连续形体离散化为像素级立体积木结构。",
+          "visualEffect": "所有曲面与斜边均化为阶梯状立体小方块，呈现俏皮规整、类似像素积木的微缩趣味质感。",
+          "aliases": [
+            "体素"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "modeling_process_method",
+      "name": {
+        "zh": "三维建模方法（制作工艺）",
+        "en": "3D Modeling Method (Process)"
+      },
+      "layer": "visual_expression",
+      "categoryId": "l4-3d-modeling",
+      "type": "M",
+      "applicableMedia": [
+        "cg_3d",
+        "mixed_media"
+      ],
+      "applicableScopes": [
+        "subject",
+        "props",
+        "environment"
+      ],
+      "defaultScope": "subject",
+      "isProductionProcess": true,
+      "entries": [
+        {
+          "id": "mproc-polygon",
+          "zh": "多边形建模",
+          "en": "Polygon modeling",
+          "concept": "通过直接推拉挤出、切分与焊接顶点、边和四边多边形面构建可控拓扑网架，是游戏与通用三维制作的核心基础。",
+          "visualEffect": "拓扑布线规整高效，能精准控制锐利硬边与流畅曲面转折，结构边界干净利落。"
+        },
+        {
+          "id": "mproc-sculpting",
+          "zh": "数字雕刻",
+          "en": "Digital sculpting",
+          "concept": "如同揉捏数字黏土，在高密度动态网格上使用笔刷推拉、隆起、雕凿皱纹与微细肌理，专注自由艺术形态塑造。",
+          "visualEffect": "富含细腻自然的毛孔、布纹、伤痕与手工泥塑起伏，极难用传统拉点建模复现的丰富细节。"
+        },
+        {
+          "id": "mproc-subdivision",
+          "zh": "细分曲面建模",
+          "en": "Subdivision modeling",
+          "concept": "以结构简洁的低面数控制笼为基底，通过迭代细分算法将粗糙棱角实时平滑演化为高阶连续光滑曲面的建模法。",
+          "visualEffect": "兼顾清晰可控的倒角支撑边与柔和连贯的工业弧面，曲面过渡优雅流畅且无破面畸变。"
+        },
+        {
+          "id": "mproc-curve",
+          "zh": "曲线建模",
+          "en": "Curve modeling",
+          "concept": "先在三维空间绘制样条曲线定义轮廓轨迹，再经放样、扫掠或旋转成型生成平滑连续管状、发丝与流线形体。",
+          "visualEffect": "造型流线修长优美、弧度精准顺滑，极适合刻画飘逸缎带、藤蔓、电缆与优雅流线壳体。"
+        },
+        {
+          "id": "mproc-nurbs",
+          "zh": "NURBS 建模",
+          "en": "NURBS modeling",
+          "concept": "基于非均匀有理 B 样条数学方程的参数化曲面建模，以控制点与权重精确控制曲率连续性，广泛用于工业设计。",
+          "visualEffect": "曲面达到极高阶数学平滑度，反光斑马纹流畅无波纹，边缘修剪精准锋锐如精密模具制品。"
+        },
+        {
+          "id": "mproc-boolean",
+          "zh": "布尔建模",
+          "en": "Boolean modeling",
+          "concept": "对多个基础几何体执行并集、交集与差集等集合运算，快速切割挖孔、拼合凹槽并生成复杂硬表面机械结构。",
+          "visualEffect": "呈现出干脆利落的机械切削凹槽、穿孔阶梯与强烈工业体块穿插，造型硬朗充满设计感。"
+        },
+        {
+          "id": "mproc-procedural",
+          "zh": "程序化建模",
+          "en": "Procedural modeling",
+          "concept": "借助节点规则、数学函数与噪声算法自动批量生成并动态演化几何结构，常用于地形、城市、植被与分形奇观。",
+          "visualEffect": "呈现出人力难以手建的宏大重复秩序、自然随机演化细节或精密奇幻的几何分形韵律。"
+        },
+        {
+          "id": "mproc-voxel",
+          "zh": "体素建模",
+          "en": "Voxel modeling",
+          "concept": "在三维体素网格中像堆砌或雕刻体积像素般直接增减体积密度，无需顾虑传统多边形拓扑布线限制。",
+          "visualEffect": "既可呈现标志性阶梯方块积木风，经平滑重建后亦可生成奇特多孔、无缝融合的有机异形。"
+        }
+      ]
+    },
+    {
+      "id": "render_target_goal",
+      "name": {
+        "zh": "最终成像目标",
+        "en": "Render Imaging Goal"
+      },
+      "layer": "visual_expression",
+      "categoryId": "l4-3d-rendering",
+      "type": "S",
+      "applicableMedia": [
+        "cg_3d",
+        "mixed_media"
+      ],
+      "applicableScopes": [
+        "global",
+        "subject",
+        "background",
+        "environment"
+      ],
+      "tier": "quick",
+      "description": "控制最终三维成像风格目标，不强制绑定人体比例、几何结构或计算算法。",
+      "entries": [
+        {
+          "id": "rend-photorealistic",
+          "zh": "照片级写实渲染",
+          "en": "Photorealistic rendering",
+          "concept": "以真实世界光学物理与实拍摄影机成像规律为基准，追求三维渲染结果与现实照片在光影材质上难分真假。",
+          "visualEffect": "光影衰减自然、材质微瑕真实且镜头景深可信，观感宛如现场实拍的高品质摄影作品。"
+        },
+        {
+          "id": "rend-hyperrealistic",
+          "zh": "超写实三维表现",
+          "en": "Hyperrealistic rendering",
+          "concept": "在照片写实基础上进一步放大微观细节密度、材质反差与锐利清晰度，呈现超越日常肉眼所见的极致高清实感。",
+          "visualEffect": "皮肤毛孔、灰尘绒毛与金属划痕纤毫毕现，画面极具逼近感、锐利张力与震撼视觉密度。",
+          "aliases": [
+            "超写实3D",
+            "chaoxieshi3d"
+          ]
+        },
+        {
+          "id": "rend-stylized-realism",
+          "zh": "风格化写实渲染",
+          "en": "Stylized realism",
+          "concept": "将艺术化夸张比例、概括色彩与真实物理级光影材质巧妙融合，常见于现代高端三维动画电影与次世代风格化游戏。",
+          "visualEffect": "造型简练富于童趣或插画韵味，同时表面质感与全局柔光温暖可信，兼具艺术感与真实触感。"
+        },
+        {
+          "id": "rend-npr",
+          "zh": "非写实渲染表现",
+          "en": "Non-photorealistic rendering",
+          "concept": "主动突破照片写实目标，通过定制着色器与描边算法将三维模型转译为赛璐珞动画、水彩、版画或素描等艺术形态。",
+          "visualEffect": "呈现鲜明的平面手绘笔触、硬边阴影或印刷肌理，兼具二维艺术美感与三维镜头自由度。",
+          "aliases": [
+            "NPR",
+            "三渲二"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shading_style",
+      "name": {
+        "zh": "明暗着色方式",
+        "en": "Shading Style"
+      },
+      "layer": "visual_expression",
+      "categoryId": "l4-3d-rendering",
+      "type": "S",
+      "secondaryTypes": [
+        "M"
+      ],
+      "exclusiveInScope": false,
+      "applicableMedia": [
+        "cg_3d",
+        "mixed_media"
+      ],
+      "applicableScopes": [
+        "global",
+        "subject",
+        "background"
+      ],
+      "tier": "quick",
+      "entries": [
+        {
+          "id": "shade-flat",
+          "zh": "平面着色",
+          "en": "Flat shading",
+          "concept": "不计算多边形面内部的法线插值与光照渐变，每个独立网格面整体赋予单一均匀明暗色值。",
+          "visualEffect": "物体由棱角分明的单色切面组成，视觉硬朗明快、极简现代，类似折纸雕塑或几何拼面。"
+        },
+        {
+          "id": "shade-smooth",
+          "zh": "平滑渐变着色",
+          "en": "Smooth shading",
+          "concept": "依据表面连续变化的法线与光照入射角计算平滑渐进的明暗过渡，展现自然圆润的三维体量起伏。",
+          "visualEffect": "受光面至暗部过渡细腻柔和、无阶跃断层，高光随曲面柔和滑移，立体感自然饱满。"
+        },
+        {
+          "id": "shade-cel",
+          "zh": "赛璐珞着色",
+          "en": "Cel shading",
+          "concept": "将连续明暗概括为清晰硬边缘的 2～3 阶色块阴影，源于传统赛璐珞动画并广泛用于二维插画与三维非真实感渲染。",
+          "visualEffect": "亮部、暗部与高光以利落色阶界线截然分开，色块纯净鲜亮，呈现典型日式赛璐珞动画质感。",
+          "aliases": [
+            "赛璐璐",
+            "赛璐珞",
+            "二分明暗",
+            "cel shading"
+          ],
+          "secondaryCategoryIds": [
+            "l4-painting-techniques"
+          ],
+          "applicableMedia": [
+            "painting_2d",
+            "graphic_art",
+            "cg_3d",
+            "mixed_media"
+          ]
+        },
+        {
+          "id": "shade-painterly",
+          "zh": "绘画式着色",
+          "en": "Painterly shading",
+          "concept": "在三维着色过程中引入手绘法线扰动、笔触贴图与色彩偏移，使光照过渡模拟传统油画或水粉的刷痕节奏。",
+          "visualEffect": "明暗交界不再机械平滑，而是流露出斑驳灵动的笔触块面与温润丰富的手绘色彩肌理。"
+        },
+        {
+          "id": "shade-hatching",
+          "zh": "排线式着色",
+          "en": "Hatching-based shading",
+          "concept": "依据表面光照暗度动态驱动不同密度的实时排线纹理贴图，以素描或版画线条疏密取代常规连续暗部灰阶。",
+          "visualEffect": "暗部自然浮现随形延展的平行或交叉墨线网纹，将三维立体场景化为灵动的手绘线描插画。"
+        },
+        {
+          "id": "shade-stippled",
+          "zh": "点描式着色",
+          "en": "Stippled shading",
+          "concept": "将三维表面受光亮度实时映射为离散点阵的疏密分布，借点描着色器再现经典点画或粗网点印刷的明暗语言。",
+          "visualEffect": "形体阴影由绵密柔和的细点群聚构成，亮部疏朗透气，呈现复古细腻的颗粒点彩质感。"
+        }
+      ]
+    },
+    {
+      "id": "shading_framework",
+      "name": {
+        "zh": "材质与光照计算框架（制作技术）",
+        "en": "Shading Framework (Tech)"
+      },
+      "layer": "visual_expression",
+      "categoryId": "l4-3d-rendering",
+      "type": "M",
+      "applicableMedia": [
+        "cg_3d",
+        "mixed_media"
+      ],
+      "applicableScopes": [
+        "global",
+        "subject"
+      ],
+      "isProductionProcess": true,
+      "entries": [
+        {
+          "id": "fw-pbr",
+          "zh": "物理基础渲染",
+          "en": "Physically based rendering",
+          "concept": "遵循能量守恒、菲涅尔反射与微表面散射等真实光学方程的着色体系，以粗糙度与金属度统一描述各类材质。",
+          "visualEffect": "无论置于何种环境光照下，金属、玻璃与粗糙织物皆呈现可信自然的高光衰减与反射质感。",
+          "aliases": [
+            "PBR",
+            "physically based materials",
+            "physically-based materials",
+            "PBR materials"
+          ],
+          "relations": {
+            "conflictsWith": [
+              "fw-non-physical"
+            ]
+          }
+        },
+        {
+          "id": "fw-non-physical",
+          "zh": "非物理着色",
+          "en": "Non-physical shading",
+          "concept": "摆脱真实能量守恒与物理光学约束，允许艺术家按审美直觉自由设定彩色阴影、夸张高光与反常光照响应。",
+          "visualEffect": "光影色彩极具主观戏剧张力与梦幻插画感，可实现反物理的明快暗部与奇幻荧光效果。",
+          "relations": {
+            "conflictsWith": [
+              "fw-pbr"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "light_transport_method",
+      "name": {
+        "zh": "成像及光照计算方法（制作技术）",
+        "en": "Light Transport Algorithm"
+      },
+      "layer": "visual_expression",
+      "categoryId": "l4-3d-rendering",
+      "type": "M",
+      "applicableMedia": [
+        "cg_3d",
+        "mixed_media"
+      ],
+      "applicableScopes": [
+        "global",
+        "subject"
+      ],
+      "isProductionProcess": true,
+      "description": "路径追踪属于光线追踪技术分支，保持关联而非生硬互斥。",
+      "entries": [
+        {
+          "id": "algo-rasterization",
+          "zh": "光栅化",
+          "en": "Rasterization",
+          "concept": "将三维三角形几何快速投影并离散化为二维屏幕像素逐一着色的实时管线，需配合阴影贴图等近似方案模拟光照。",
+          "visualEffect": "成像利落高效，但默认镜面反射、软阴影与多次漫反射间接光相对简化，偶见近似痕迹。"
+        },
+        {
+          "id": "algo-ray-tracing",
+          "zh": "光线追踪",
+          "en": "Ray tracing",
+          "concept": "从虚拟摄像机向场景反向发射光线，精确追踪光线与物体的相交、阴影遮挡以及镜面反射与透明折射路径。",
+          "visualEffect": "呈现几何精准的锐利或柔化阴影、如实映照环境的清澈镜面反射以及逼真玻璃水体折射。",
+          "relations": {
+            "related": [
+              "algo-path-tracing"
+            ]
+          }
+        },
+        {
+          "id": "algo-path-tracing",
+          "zh": "路径追踪",
+          "en": "Path tracing",
+          "concept": "光线追踪的蒙特卡洛统计进阶分支，随机采样海量光线并追踪多次漫反射弹射，以物理无偏方式求解完整光传输。",
+          "visualEffect": "全局柔光、色彩溢色与微妙软阴影极其真实自然，低采样时呈细微噪点，高采样时宛如实拍。",
+          "parentEntryId": "algo-ray-tracing",
+          "relations": {
+            "related": [
+              "algo-ray-tracing"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "visible_render_lighting_fx",
+      "name": {
+        "zh": "可见光照渲染效果",
+        "en": "Visible Lighting Effects"
+      },
+      "layer": "visual_expression",
+      "categoryId": "l4-3d-rendering",
+      "type": "M",
+      "applicableMedia": [
+        "cg_3d",
+        "mixed_media"
+      ],
+      "applicableScopes": [
+        "global",
+        "subject",
+        "environment"
+      ],
+      "entries": [
+        {
+          "id": "rfx-indirect-illum",
+          "zh": "间接照明",
+          "en": "Indirect illumination",
+          "concept": "光线经由墙面、地面或物体表面反射后再照亮背光阴影区域的二次及多次弹射照明现象。",
+          "visualEffect": "暗部不再死黑干瘪，而是浸润着周围环境反弹的柔和微光与细腻冷暖色偏，空间温润通透。"
+        },
+        {
+          "id": "rfx-global-illum",
+          "zh": "全局光照表现",
+          "en": "Global illumination",
+          "concept": "将直接光源照明与场景内所有表面间反复弹射的间接漫反射光线统一求解，完整还原空间内光的能量流转。",
+          "visualEffect": "亮部与暗部自然呼应，彩色物体向邻近白墙柔和溢色，整幅画面浑然一体、真实感倍增。",
+          "aliases": [
+            "GI"
+          ]
+        },
+        {
+          "id": "rfx-contact-shadows",
+          "zh": "接触阴影",
+          "en": "Contact shadows",
+          "concept": "物体紧贴地面或其他支撑面时，在极窄接缝夹角处阻挡所有环境光线而形成的细密深暗投影。",
+          "visualEffect": "物体底部边缘紧扣深沉微细黑边，彻底消除悬空漂浮感，令主体稳稳扎根于空间平面。"
+        },
+        {
+          "id": "rfx-ambient-occlusion",
+          "zh": "环境遮蔽效果",
+          "en": "Ambient occlusion",
+          "concept": "估算物体缝隙、折角与彼此靠近区域被周围几何体遮挡环境漫射光的程度，以突出细微结构的立体深度。",
+          "visualEffect": "墙角、衣褶凹槽与物件交界处自然沉降出柔和渐深的灰暗阴影，大幅增强体量扎实感。",
+          "aliases": [
+            "AO"
+          ]
+        },
+        {
+          "id": "rfx-specular-reflections",
+          "zh": "镜面反射",
+          "en": "Specular reflections",
+          "concept": "光线在光滑金属、水面、玻璃或漆面上按入射角等于反射角定向反弹，清晰映射出周围环境与光源影像。",
+          "visualEffect": "表面跃动着锐利明亮的高光斑与清晰或微朦的环境倒影，瞬间凸显光滑坚硬材质档次。"
+        },
+        {
+          "id": "rfx-caustics",
+          "zh": "焦散效果",
+          "en": "Caustics",
+          "concept": "光线经水波、玻璃杯、钻石等弯曲透明体折射或曲面金属反射后，在邻近受光面上重新汇聚成高密度亮纹。",
+          "visualEffect": "池底、桌面或墙面跃动着璀璨网状亮斑与微弱彩虹色散光带，极富剔透灵动的光学魔力。"
+        },
+        {
+          "id": "rfx-volumetric-scattering",
+          "zh": "体积散射",
+          "en": "Volumetric scattering",
+          "concept": "光线穿越悬浮于空气中的尘埃、雾气、烟云或水汽微粒时发生散射，令原本透明的光路在三维空间中具象显形。",
+          "visualEffect": "空间浮现梦幻绵长的丁达尔光柱、朦胧空气辉光与层次分明的远近大气透视纵深。"
+        }
+      ]
+    },
+    {
+      "id": "render_output_pass",
+      "name": {
+        "zh": "渲染输出通道",
+        "en": "Render Output Pass"
+      },
+      "layer": "visual_expression",
+      "categoryId": "l4-3d-rendering",
+      "type": "S",
+      "applicableMedia": [
+        "cg_3d",
+        "mixed_media"
+      ],
+      "applicableScopes": [
+        "global"
+      ],
+      "entries": [
+        {
+          "id": "pass-beauty",
+          "zh": "综合渲染图",
+          "en": "Beauty render",
+          "concept": "汇集全部材质反照率、直接与间接光照、反射折射及大气散射计算结果的最终完整综合成像输出通道。",
+          "visualEffect": "呈现色泽光影齐全、材质质感完整的最终成片画面，可直接用于展示或后期调色微调。"
+        },
+        {
+          "id": "pass-normal",
+          "zh": "法线图",
+          "en": "Normal pass",
+          "concept": "将三维表面各像素点在空间中的法线朝向矢量分别编码映射为红、绿、蓝三通道色彩值的辅助技术图像。",
+          "visualEffect": "画面通体呈现标志性的青蓝、品红与粉紫霓虹渐变，直观清晰地揭示每一处表面凹凸倾角。"
+        },
+        {
+          "id": "pass-depth",
+          "zh": "深度图",
+          "en": "Depth pass",
+          "concept": "按场景各点与摄像机之间的远近距离映射为单色灰度值的 Z 深度缓冲通道，常用于后期景深与雾效合成。",
+          "visualEffect": "全图化为纯净黑白灰阶轮廓，由近及远平滑明暗渐变，彻底抽离色彩纹理而凸显纯粹纵深。"
+        },
+        {
+          "id": "pass-ao",
+          "zh": "环境遮蔽图",
+          "en": "Ambient occlusion pass",
+          "concept": "单独剥离并输出场景中仅受几何遮挡关系决定的环境遮蔽黑白图，不含任何直接光源、色彩与材质反光信息。",
+          "visualEffect": "画面宛如素雅白模素描，开阔处洁白纯净，缝隙折角沉降柔和炭灰阴影，结构层次极明晰。"
+        },
+        {
+          "id": "pass-albedo",
+          "zh": "基础色图",
+          "en": "Albedo pass",
+          "concept": "仅记录物体表面固有漫反射基色与纹理图案、彻底剔除阴影明暗与高光反射干扰的纯净固有色通道。",
+          "visualEffect": "色彩平整明快且毫无立体光影起伏，物体宛如平贴色纸般均匀显色，便于精准调色查验。"
+        },
+        {
+          "id": "pass-wireframe",
+          "zh": "线框图",
+          "en": "Wireframe view",
+          "concept": "将模型的几何多边形拓扑边线单独渲染输出的工程预览通道，用于检视建模布线合理性与面数分布密度。",
+          "visualEffect": "表面覆盖清晰规整的几何网格线框，展现精密数字工程结构感与独特的极客线条美感。"
+        }
+      ]
+    },
+    {
+      "id": "material_override_mode",
+      "name": {
+        "zh": "材质替代模式",
+        "en": "Material Override Mode"
+      },
+      "layer": "visual_expression",
+      "categoryId": "l4-3d-rendering",
+      "type": "S",
+      "applicableMedia": [
+        "cg_3d",
+        "mixed_media"
+      ],
+      "applicableScopes": [
+        "global",
+        "subject"
+      ],
+      "entries": [
+        {
+          "id": "override-original",
+          "zh": "保留材质",
+          "en": "Original materials",
+          "concept": "完整保留场景内每个模型各自绑定的真实着色器与贴图，不施加全局统一材质替换的标准渲染状态。",
+          "visualEffect": "金属、木石、织物与皮肤各展本色与差异反光，呈现丰富多样的真实材质质感对比。"
+        },
+        {
+          "id": "override-neutral",
+          "zh": "统一中性材质",
+          "en": "Neutral material override",
+          "concept": "临时将全场景物体统一覆盖为标准漫反射中性灰材质，排除色相与花纹干扰以专注检验布光关系与曝光平衡。",
+          "visualEffect": "整幅画面化为素净协调的中性灰雕塑世界，光比分布、明暗主次与空间层次一目了然。"
+        },
+        {
+          "id": "override-clay",
+          "zh": "黏土材质预览",
+          "en": "Clay render",
+          "concept": "将全场景模型统一替换为微带粗糙磨砂感与柔和漫反射的哑光灰白或陶土材质，常用于雕塑与造型评估展示。",
+          "visualEffect": "画面宛如精雕石膏或手工陶泥白模，细微体积起伏与环境柔影温润清晰，极具雕塑展品感。",
+          "aliases": [
+            "白模"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "photo_medium_type",
+      "name": {
+        "zh": "摄影媒介",
+        "en": "Photographic Medium"
+      },
+      "layer": "visual_expression",
+      "categoryId": "l4-photography-process",
+      "type": "S",
+      "applicableMedia": [
+        "photography",
+        "mixed_media"
+      ],
+      "applicableScopes": [
+        "global"
+      ],
+      "tier": "quick",
+      "entries": [
+        {
+          "id": "photo-digital",
+          "zh": "数字摄影",
+          "en": "Digital photography",
+          "concept": "以 CMOS 或 CCD 光电传感器将镜头光信号直接量化为数字像素矩阵并经机内算法记录的现代摄影媒介。",
+          "visualEffect": "成像洁净锐利、宽容度宽广且色彩准确可控，低感光度下几乎无颗粒噪点，细节解析极高。"
+        },
+        {
+          "id": "photo-film",
+          "zh": "胶片摄影",
+          "en": "Film photography",
+          "concept": "借涂布于透明片基的卤化银感光乳剂记录潜影，再经化学药水显影定影成像的传统模拟摄影媒介。",
+          "visualEffect": "呈现有机随机的银盐颗粒、柔和顺滑的高光滚落与独特化学色偏，饱含温润复古电影质感。",
+          "aliases": [
+            "胶片"
+          ]
+        },
+        {
+          "id": "photo-instant",
+          "zh": "即时成像摄影",
+          "en": "Instant photography",
+          "concept": "拍摄后借相纸内置显影药包经滚轴挤压扩散，在数分钟内现场自动完成化学显影成像的一体化即时相片工艺。",
+          "visualEffect": "自带标志性白框、微朦焦点与独特青暖复古偏色，对比柔化且透出随性温暖的怀旧手工感。",
+          "aliases": [
+            "拍立得",
+            "宝丽来"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "historical_photo_process",
+      "name": {
+        "zh": "历史摄影工艺",
+        "en": "Historical Photographic Process"
+      },
+      "layer": "visual_expression",
+      "categoryId": "l4-photography-process",
+      "type": "H",
+      "secondaryTypes": [
+        "M"
+      ],
+      "applicableMedia": [
+        "photography",
+        "printmaking",
+        "mixed_media"
+      ],
+      "applicableScopes": [
+        "global"
+      ],
+      "isProductionProcess": true,
+      "entries": [
+        {
+          "id": "hphoto-cyanotype",
+          "zh": "蓝晒工艺",
+          "en": "Cyanotype",
+          "concept": "1842年发明的铁盐日光印相法，涂布柠檬酸铁铵与铁氰化钾敏化液，经紫外曝光水洗后显影为普鲁士蓝单色影像。",
+          "visualEffect": "画面通体呈现深邃浓郁的普鲁士蓝与纸底留白反差，笔刷涂布边沿清晰，散发清新复古蓝图美感。",
+          "aliases": [
+            "蓝晒"
+          ]
+        },
+        {
+          "id": "hphoto-daguerreotype",
+          "zh": "银版摄影",
+          "en": "Daguerreotype",
+          "concept": "1839年达盖尔首创的无底片直接正像工艺，在高度抛光镀银铜板上碘化感光、水银蒸汽显影，每幅独一无二。",
+          "visualEffect": "表面如银镜般随视角在正负像间闪烁，细节解析惊人纤毫毕现，暗部冷冽深邃且带岁月氧化边。"
+        },
+        {
+          "id": "hphoto-wet-plate",
+          "zh": "湿版摄影",
+          "en": "Wet plate collodion",
+          "concept": "19世纪火棉胶湿版工艺，将含卤化物火棉胶趁湿倾涂于玻璃或黑铁板，浸入硝酸银敏化后须趁湿拍摄显影。",
+          "visualEffect": "呈现出迷人浅景深、边缘药液流挂与斑驳化学瑕迹，蓝色过度敏感使瞳孔与天空泛出幽秘银灰。"
+        },
+        {
+          "id": "hphoto-salted-paper",
+          "zh": "盐纸印相",
+          "en": "Salted paper print",
+          "concept": "塔尔博特开创的早期无涂布纸基印相工艺，将棉纸先后浸渍食盐与硝酸银溶液，由底片接触日光直接晒印显影。",
+          "visualEffect": "影像直接渗入纸纤维呈完全哑光质感，色调为温润红棕至暖褐色，暗部柔和且透出清晰棉纸肌理。"
+        },
+        {
+          "id": "hphoto-albumen",
+          "zh": "蛋白银印相",
+          "en": "Albumen print",
+          "concept": "19世纪最盛行的蛋白相纸工艺，以蛋清与盐混合液涂布薄纸形成封闭乳剂层，再敏化硝酸银并常作氯化金调色。",
+          "visualEffect": "纸面泛出柔和蛋壳半光泽，细节比盐纸更锐利清晰，常呈优雅紫褐至暖棕色调并偶见细密龟裂纹。"
+        },
+        {
+          "id": "hphoto-gelatin-silver",
+          "zh": "明胶银盐印相",
+          "en": "Gelatin silver print",
+          "concept": "以明胶悬浮卤化银颗粒涂布于硫酸钡纸基的经典黑白暗房工艺，经底片放大曝光与暗房化学显影定影而成。",
+          "visualEffect": "黑白灰阶跨度极宽、暗部深沉如漆、亮部洁净通透，呈现权威典雅的经典纪实黑白银盐质感。"
+        },
+        {
+          "id": "hphoto-platinum",
+          "zh": "铂金印相",
+          "en": "Platinum print",
+          "concept": "将铂盐与铁盐感光液手刷于纯棉美术纸并经紫外接触曝光显影，贵金属微粒直接沉着于纸纤维内部永不褪色。",
+          "visualEffect": "拥有无与伦比的绵长中间灰调、温润暖黑哑光质地与如天鹅绒般绵密立体感，手工刷痕别具雅韵。"
+        },
+        {
+          "id": "hphoto-chromogenic",
+          "zh": "显色印相",
+          "en": "Chromogenic print",
+          "concept": "又称 C-Print，通过感红绿蓝三层卤化银乳剂在彩色显影时偶合生成青品黄染料层，是传统彩色暗房标准印相。",
+          "visualEffect": "色彩过渡连续润泽、饱和度丰盈自然，呈现经典20世纪彩色胶片相纸特有的柔润色泽与复古影调。"
+        }
+      ]
+    },
+    {
+      "id": "photo_capture_method",
+      "name": {
+        "zh": "成像记录方式",
+        "en": "Capture Method"
+      },
+      "layer": "visual_expression",
+      "categoryId": "l4-photography-process",
+      "type": "S",
+      "applicableMedia": [
+        "photography",
+        "mixed_media"
+      ],
+      "applicableScopes": [
+        "global"
+      ],
+      "entries": [
+        {
+          "id": "cap-lens-based",
+          "zh": "常规镜头成像",
+          "en": "Lens-based photography",
+          "concept": "依靠多层光学玻璃镜片组折射汇聚光线并精准合焦于感光平面的常规摄影成像机制，可灵活控制光圈与焦段。",
+          "visualEffect": "焦内解析锐利扎实、焦外自然虚化分离，空间透视符合常规光学镜头的清晰实拍观感。"
+        },
+        {
+          "id": "cap-pinhole",
+          "zh": "针孔成像",
+          "en": "Pinhole photography",
+          "concept": "摒弃一切光学玻璃镜片，仅令光线穿过暗箱前端微米级微小针孔直线投影成像，通常需较长时间曝光记录。",
+          "visualEffect": "全画面由近至远具近乎无限景深，整体呈朦胧柔和的衍射软焦、强烈自然暗角与流动时间拖影。"
+        },
+        {
+          "id": "cap-photogram",
+          "zh": "无相机物影",
+          "en": "Photogram",
+          "concept": "完全不用相机与镜头，直接将实物、植物或半透明材质摆放于感光相纸上曝光，凭遮挡与透光率显影成像。",
+          "visualEffect": "呈现纯白镂空剪影、幽灵般半透明叠影与浓黑底色的强烈反差，充满超现实实验暗房诗意。"
+        }
+      ]
+    },
+    {
+      "id": "image_grain_intensity",
+      "name": {
+        "zh": "画面颗粒强度",
+        "en": "Image Grain Intensity"
+      },
+      "layer": "visual_expression",
+      "categoryId": "l4-photography-process",
+      "type": "O",
+      "applicableMedia": [
+        "photography",
+        "cg_3d",
+        "mixed_media"
+      ],
+      "applicableScopes": [
+        "global"
+      ],
+      "entries": [
+        {
+          "id": "grain-clean",
+          "zh": "洁净成像",
+          "en": "Clean image",
+          "concept": "在充足光照与极低感光度下实现的高信噪比纯净成像，将胶片银盐颗粒与数字传感器噪点抑制至肉眼难察。",
+          "visualEffect": "大面积纯色与暗部极致顺滑无瑕、细节清澈通透，呈现高度现代精致的商业广告级画面质感。",
+          "secondaryCategoryIds": [
+            "l5-post-fx"
+          ]
+        },
+        {
+          "id": "grain-fine",
+          "zh": "轻微颗粒",
+          "en": "Fine grain",
+          "concept": "保留低感光度中画幅胶片或克制后期添加的极细密均匀颗粒层，在不折损细节的前提下赋予画面轻微物理纹理。",
+          "visualEffect": "表面覆着一层几乎隐形的丝绒微粒，消解数码冰冷塑料感，同时维持高清晰度与温润影调。",
+          "secondaryCategoryIds": [
+            "l5-post-fx"
+          ]
+        },
+        {
+          "id": "grain-moderate",
+          "zh": "中等颗粒",
+          "en": "Moderate grain",
+          "concept": "对应常规 400 度 35mm 胶片或中度胶片模拟的显性颗粒密度，使颗粒结构成为构图影调与氛围的有机组成部分。",
+          "visualEffect": "中灰与暗部清晰跃动着生动有机颗粒，削弱边缘生硬锐利感，注入浓郁纪实人文与电影温度。",
+          "secondaryCategoryIds": [
+            "l5-post-fx"
+          ]
+        },
+        {
+          "id": "grain-heavy",
+          "zh": "粗重颗粒",
+          "en": "Heavy grain",
+          "concept": "源于高感光度胶片迫冲或极端暗光放大裁剪产生的粗大团簇银粒，主动以强烈粗砺质感宣泄原始情绪张力。",
+          "visualEffect": "画面布满粗重跳跃的砂砾斑点，轮廓微融于粗糙颗粒之中，散发粗粝叛逆、生猛直接的街头冲击力。",
+          "secondaryCategoryIds": [
+            "l5-post-fx"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "image_sharpness",
+      "name": {
+        "zh": "成像清晰度",
+        "en": "Image Sharpness"
+      },
+      "layer": "visual_expression",
+      "categoryId": "l4-photography-process",
+      "type": "O",
+      "applicableMedia": [
+        "photography",
+        "cg_3d",
+        "mixed_media"
+      ],
+      "applicableScopes": [
+        "global"
+      ],
+      "entries": [
+        {
+          "id": "sharp-soft-focus",
+          "zh": "柔焦清晰度",
+          "en": "Soft focus",
+          "concept": "借未完全校正球面像差的老镜头、柔光滤镜或薄纱漫射光线，令锐利核心轮廓外围包裹一层轻柔漫射光晕。",
+          "visualEffect": "高光柔美晕开、肤质与边缘如梦似幻，呈现浪漫朦胧的古典肖像气息而不流于单纯失焦模糊。"
+        },
+        {
+          "id": "sharp-moderate",
+          "zh": "适度清晰",
+          "en": "Moderate sharpness",
+          "concept": "保留自然克制的成像反差与适中边缘解析力，不施加强烈数码锐化，贴近人眼在自然光下柔和舒适的观感。",
+          "visualEffect": "细节清晰耐看且边缘温润不刺眼，毫无过度锐化带来的生硬白边，观感松弛耐品且具胶片韵味。"
+        },
+        {
+          "id": "sharp-sharp",
+          "zh": "锐利聚焦",
+          "en": "Sharp focus",
+          "concept": "依靠精密对焦与高解析现代光学镜头，使合焦平面内的材质纹理与细微轮廓均清晰锁定、反差扎实利落。",
+          "visualEffect": "焦点主体轮廓分明、毛发织物清清楚楚，与柔和背景形成干脆的虚实对比，尽显专业摄影水准。"
+        },
+        {
+          "id": "sharp-crisp",
+          "zh": "高度锐利",
+          "en": "Crisp detail",
+          "concept": "结合高像素传感器、顶级定焦微反差与精细微锐化，将画面各级纹理细节解析度与边缘紧致感推至极致高峰。",
+          "visualEffect": "发丝、水珠与建筑砖缝纤毫毕现、如刀刻般清脆通透，带来极度通透震撼的超高清晰度视觉冲击。"
+        }
+      ]
+    },
+    {
+      "id": "optical_imaging_artifacts",
+      "name": {
+        "zh": "光学及成像瑕疵",
+        "en": "Optical & Imaging Artifacts"
+      },
+      "layer": "visual_expression",
+      "categoryId": "l4-photography-process",
+      "type": "M",
+      "applicableMedia": [
+        "photography",
+        "cg_3d",
+        "mixed_media"
+      ],
+      "applicableScopes": [
+        "global"
+      ],
+      "entries": [
+        {
+          "id": "opt-chromatic-aberration",
+          "zh": "色差",
+          "en": "Chromatic aberration",
+          "concept": "镜头玻璃对不同波长色光折射率存在差异，致使红、绿、蓝三色光线无法精确汇聚于同一焦点而产生边缘错位。",
+          "visualEffect": "逆光高反差边缘与画面四角浮现细窄红青或紫绿彩边，自带复古老镜头光学真实感或赛博迷幻味。",
+          "secondaryCategoryIds": [
+            "l5-post-fx"
+          ]
+        },
+        {
+          "id": "opt-vignetting",
+          "zh": "暗角",
+          "en": "Vignetting",
+          "concept": "受镜头桶身机械遮挡或斜射光线边缘衰减规律影响，画面中心通光量显著高于四周边缘的光学亮度递减现象。",
+          "visualEffect": "画面四角自然柔和压暗收拢，将观者视线稳稳凝聚于中心主体，增添怀旧胶片氛围与叙事聚焦感。",
+          "secondaryCategoryIds": [
+            "l5-post-fx"
+          ]
+        },
+        {
+          "id": "opt-halation",
+          "zh": "光晕",
+          "en": "Halation",
+          "concept": "强光穿透胶片感光乳剂后在片基背面反射回射，再次激发底层红色感光层而产生的经典胶片光学扩散现象。",
+          "visualEffect": "霓虹灯、车灯或高反差亮缘向外晕开迷人的橘红或猩红色柔光光环，充满浓郁复古电影胶片灵魂。",
+          "secondaryCategoryIds": [
+            "l5-post-fx"
+          ],
+          "relations": {
+            "requires": [
+              "photo-film"
+            ]
+          }
+        },
+        {
+          "id": "opt-light-leaks",
+          "zh": "漏光",
+          "en": "Light leaks",
+          "concept": "因胶片相机后背密封海绵老化或暗盒缝隙漏入意外杂散光线，在胶片局部造成不规则额外化学曝光的偶然瑕疵。",
+          "visualEffect": "画面边缘或局部斜掠过温暖浓烈的橘红、琥珀或亮白雾状光斑，赋予瞬间强烈的怀旧浪漫随性感。"
+        },
+        {
+          "id": "opt-film-scratches",
+          "zh": "胶片划痕",
+          "en": "Film scratches",
+          "concept": "胶片在相机过片卷轴、冲印滚轮或扫描片夹摩擦牵拉下，在乳剂层或片基表面留下的细长物理划痕与微尘印迹。",
+          "visualEffect": "画面浮现细窄笔直的白色或黑色纵向丝线与零星斑点，瞬间唤起老电影胶片放映与岁月档案记忆。"
+        },
+        {
+          "id": "opt-digital-noise",
+          "zh": "数字噪点",
+          "en": "Digital noise",
+          "concept": "数字图像传感器在高感光度增益放大或暗部强提亮时，因光电热信号随机波动产生的亮度与彩色杂讯干扰。",
+          "visualEffect": "暗部区域浮现细碎杂乱的红绿紫彩色斑点与粗糙明暗雪花，呈现抓拍夜拍纪实感或低保真监控质感。"
+        },
+        {
+          "id": "opt-highlight-bloom",
+          "zh": "过曝溢光",
+          "en": "Highlight bloom",
+          "concept": "极端高亮度光源超出镜头防反射能力或感光介质承载上限，在镜片内散射并向邻近暗区溢出柔白光雾的效应。",
+          "visualEffect": "强光源与反光高光处如融雪般向外弥散出璀璨柔和的柔白光晕，极大强化炽热圣洁或梦幻电影光感。"
+        }
+      ]
+    }
+  ]
+}

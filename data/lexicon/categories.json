@@ -1,0 +1,622 @@
+{
+  "version": "2.0.0",
+  "categories": [
+    {
+      "id": "l1-subject-content",
+      "layer": "content",
+      "sectionCode": "1.1",
+      "name": {
+        "zh": "主体与对象关系",
+        "en": "Subject & Object Relations"
+      },
+      "description": "主体类型层级与对象之间的空间及交互关系",
+      "order": 110,
+      "applicableMedia": "all"
+    },
+    {
+      "id": "l1-character-base",
+      "layer": "content",
+      "sectionCode": "1.2",
+      "name": {
+        "zh": "角色基础属性",
+        "en": "Character Base Attributes"
+      },
+      "description": "年龄阶段、外观性别气质与身体状态",
+      "order": 120,
+      "applicableMedia": "all",
+      "applicableScopes": [
+        "subject",
+        "character",
+        "body"
+      ]
+    },
+    {
+      "id": "l1-hair-design",
+      "layer": "content",
+      "sectionCode": "1.3",
+      "name": {
+        "zh": "头发设计",
+        "en": "Hair Design"
+      },
+      "description": "发长、发丝形态、发量、发型结构、刘海与分缝（发色复用基础颜色系统）",
+      "order": 130,
+      "applicableMedia": "all",
+      "applicableScopes": [
+        "hair",
+        "character",
+        "face",
+        "subject"
+      ]
+    },
+    {
+      "id": "l1-face-design",
+      "layer": "content",
+      "sectionCode": "1.4",
+      "name": {
+        "zh": "面部设计",
+        "en": "Facial Design"
+      },
+      "description": "脸型、眼眉鼻唇、下颌颧骨与皮肤特征（肤色与质感复用第四、五层）",
+      "order": 140,
+      "applicableMedia": "all",
+      "applicableScopes": [
+        "face",
+        "skin",
+        "character",
+        "subject"
+      ]
+    },
+    {
+      "id": "l1-garment-object",
+      "layer": "content",
+      "sectionCode": "1.5",
+      "name": {
+        "zh": "服装对象",
+        "en": "Garment Design"
+      },
+      "description": "服装品类、用途、穿着层级、松量、下缘、轮廓、领袖、工艺与装饰",
+      "order": 150,
+      "applicableMedia": "all",
+      "applicableScopes": [
+        "outfit",
+        "accessories",
+        "character",
+        "subject"
+      ]
+    },
+    {
+      "id": "l1-action-pose",
+      "layer": "content",
+      "sectionCode": "1.6",
+      "name": {
+        "zh": "动作与姿态",
+        "en": "Action & Pose"
+      },
+      "description": "身体基础姿态、运动行为、承重、躯干、朝向、头臂手动作与姿态审美",
+      "order": 160,
+      "applicableMedia": "all",
+      "applicableScopes": [
+        "subject",
+        "character",
+        "body"
+      ]
+    },
+    {
+      "id": "l1-gaze-expression",
+      "layer": "content",
+      "sectionCode": "1.7",
+      "name": {
+        "zh": "视线与表情",
+        "en": "Gaze & Expression"
+      },
+      "description": "注视目标、视线偏转、眼睑状态、表情情绪、强度与面部局部动作",
+      "order": 170,
+      "applicableMedia": "all",
+      "applicableScopes": [
+        "face",
+        "character",
+        "subject"
+      ]
+    },
+    {
+      "id": "l1-environment-scene",
+      "layer": "content",
+      "sectionCode": "1.8",
+      "name": {
+        "zh": "环境与场景",
+        "en": "Environment & Scene"
+      },
+      "description": "自然/人工/幻想环境、建筑风格、季节时段、云量降水、雾气环境状态与风力",
+      "order": 180,
+      "applicableMedia": "all",
+      "applicableScopes": [
+        "global",
+        "environment",
+        "background"
+      ]
+    },
+    {
+      "id": "l1-garment-shortcuts",
+      "layer": "content",
+      "sectionCode": "6.2",
+      "name": {
+        "zh": "服装快捷复合词",
+        "en": "Garment Shortcuts"
+      },
+      "description": "成熟款式语义快捷词（支持一键展开为品类+廓形+下缘/工艺原子参数）",
+      "order": 190,
+      "applicableMedia": "all",
+      "applicableScopes": [
+        "outfit",
+        "character",
+        "subject"
+      ],
+      "isCompositeCategory": true
+    },
+    {
+      "id": "l2-historical-movements",
+      "layer": "art_direction",
+      "sectionCode": "2.1",
+      "name": {
+        "zh": "历史艺术风格与运动",
+        "en": "Historical Art Movements"
+      },
+      "description": "从古典主义至超写实主义的完整西方美术史核心流派与运动",
+      "order": 210,
+      "applicableMedia": "all"
+    },
+    {
+      "id": "l2-regional-traditions",
+      "layer": "art_direction",
+      "sectionCode": "2.2",
+      "name": {
+        "zh": "地域艺术传统",
+        "en": "Regional Art Traditions"
+      },
+      "description": "按具体文化、时代与艺术媒介细分的东亚、波斯、印度及中世纪艺术传统",
+      "order": 220,
+      "applicableMedia": "all"
+    },
+    {
+      "id": "l2-comics-animation",
+      "layer": "art_direction",
+      "sectionCode": "2.3",
+      "name": {
+        "zh": "漫画与动画美学",
+        "en": "Comics & Animation"
+      },
+      "description": "日漫、美漫、欧漫清线、赛璐璐、三维动画、定格与黏土动画美学",
+      "order": 230,
+      "applicableMedia": "all"
+    },
+    {
+      "id": "l2-illustration-traditions",
+      "layer": "art_direction",
+      "sectionCode": "2.4",
+      "name": {
+        "zh": "插画与商业美术传统",
+        "en": "Illustration Traditions"
+      },
+      "description": "古典书籍、童话绘本、黄金时代、复古广告、奇幻与海报插画传统",
+      "order": 240,
+      "applicableMedia": "all"
+    },
+    {
+      "id": "l2-digital-game-aesthetics",
+      "layer": "art_direction",
+      "sectionCode": "2.5",
+      "name": {
+        "zh": "数字艺术与游戏美学",
+        "en": "Digital & Game Aesthetics"
+      },
+      "description": "像素、矢量、体素、低多边形、故障与各世代游戏美术高阶检索入口",
+      "order": 250,
+      "applicableMedia": "all"
+    },
+    {
+      "id": "l2-worldview-subculture",
+      "layer": "art_direction",
+      "sectionCode": "2.6",
+      "name": {
+        "zh": "世界观与亚文化美学",
+        "en": "Worldview & Subculture"
+      },
+      "description": "科幻朋克谱系、奇幻体系、哥特、梦核/阈限空间、蒸汽波与千禧美学",
+      "order": 260,
+      "applicableMedia": "all"
+    },
+    {
+      "id": "l2-fashion-aesthetics",
+      "layer": "art_direction",
+      "sectionCode": "2.7",
+      "name": {
+        "zh": "时尚与服装审美",
+        "en": "Fashion Aesthetics"
+      },
+      "description": "经典、街头、极简、极繁、先锋解构、机能、工装、高定与未来感时尚",
+      "order": 270,
+      "applicableMedia": "all"
+    },
+    {
+      "id": "l2-sculpture-product",
+      "layer": "art_direction",
+      "sectionCode": "2.8",
+      "name": {
+        "zh": "雕塑与产品造型美学",
+        "en": "Sculpture & Product Design"
+      },
+      "description": "古典/现代雕塑、仿生与生物形态、硬表面工业、流线现代、潮玩与微缩美学",
+      "order": 280,
+      "applicableMedia": "all"
+    },
+    {
+      "id": "l2-mood-atmosphere",
+      "layer": "art_direction",
+      "sectionCode": "2.9",
+      "name": {
+        "zh": "整体气氛与情绪方向",
+        "en": "Mood & Atmosphere"
+      },
+      "description": "作品整体情绪基调与观感气氛方向",
+      "order": 290,
+      "applicableMedia": "all"
+    },
+    {
+      "id": "l3-representation-level",
+      "layer": "form_structure",
+      "sectionCode": "3.1",
+      "name": {
+        "zh": "再现与造型程度",
+        "en": "Representation & Stylization"
+      },
+      "description": "造型再现程度、夸张程度与形体概括程度（独立于成像媒介）",
+      "order": 310,
+      "applicableMedia": "all"
+    },
+    {
+      "id": "l3-shape-language",
+      "layer": "form_structure",
+      "sectionCode": "3.2",
+      "name": {
+        "zh": "形体语言与轮廓",
+        "en": "Shape Language & Silhouette"
+      },
+      "description": "形体倾向、线面、基础几何体、变形、体量、结构构成、对称、棱边与轮廓",
+      "order": 320,
+      "applicableMedia": "all"
+    },
+    {
+      "id": "l3-human-anatomy",
+      "layer": "form_structure",
+      "sectionCode": "3.3",
+      "name": {
+        "zh": "人体造型与比例",
+        "en": "Human Proportions & Build"
+      },
+      "description": "面部造型风格、头身比、纵横比、腿身比、肩髋比、腰部收束、体脂与肌肉表现",
+      "order": 330,
+      "applicableMedia": "all",
+      "applicableScopes": [
+        "subject",
+        "character",
+        "body",
+        "face"
+      ]
+    },
+    {
+      "id": "l3-complexity-detail",
+      "layer": "form_structure",
+      "sectionCode": "3.4",
+      "name": {
+        "zh": "结构复杂度与细节",
+        "en": "Complexity & Detail"
+      },
+      "description": "结构复杂度、细节密度与大/中/微细节尺度",
+      "order": 340,
+      "applicableMedia": "all"
+    },
+    {
+      "id": "l4-painting-materials",
+      "layer": "visual_expression",
+      "sectionCode": "4.2",
+      "name": {
+        "zh": "平面绘画材料与载体",
+        "en": "2D Painting Media & Supports"
+      },
+      "description": "油画、水彩、丙烯、墨水、粉彩等绘画颜料及画布/纸张/丝绢载体",
+      "order": 420,
+      "applicableMedia": [
+        "painting_2d",
+        "mixed_media"
+      ]
+    },
+    {
+      "id": "l4-painting-techniques",
+      "layer": "visual_expression",
+      "sectionCode": "4.3",
+      "name": {
+        "zh": "绘画技法与笔触",
+        "en": "Painting Techniques & Brushwork"
+      },
+      "description": "颜料铺设、工具、笔触尺度/可见度/组织、色彩混合与边缘软硬",
+      "order": 430,
+      "applicableMedia": [
+        "painting_2d",
+        "mixed_media"
+      ]
+    },
+    {
+      "id": "l4-line-graphic",
+      "layer": "visual_expression",
+      "sectionCode": "4.4",
+      "name": {
+        "zh": "线条与平面图形",
+        "en": "Line Art & Graphic Techniques"
+      },
+      "description": "线条状态/粗细/线宽变化/连续性、排线点描、色块组织与平面技法",
+      "order": 440,
+      "applicableMedia": [
+        "painting_2d",
+        "graphic_art",
+        "printmaking",
+        "mixed_media"
+      ]
+    },
+    {
+      "id": "l4-printmaking",
+      "layer": "visual_expression",
+      "sectionCode": "4.5",
+      "name": {
+        "zh": "印刷与版画工艺",
+        "en": "Printmaking & Press"
+      },
+      "description": "凸版、凹版、平版、孔版印刷工艺及油墨颗粒/套色偏移等视觉特征",
+      "order": 450,
+      "applicableMedia": [
+        "printmaking",
+        "graphic_art",
+        "mixed_media"
+      ]
+    },
+    {
+      "id": "l4-3d-modeling",
+      "layer": "visual_expression",
+      "sectionCode": "4.6",
+      "name": {
+        "zh": "三维造型表现与工艺",
+        "en": "3D Modeling & Geometry"
+      },
+      "description": "三维造型语言、网格视觉表现与制作工艺建模方法",
+      "order": 460,
+      "applicableMedia": [
+        "cg_3d",
+        "physical_sculpture",
+        "mixed_media"
+      ]
+    },
+    {
+      "id": "l4-3d-rendering",
+      "layer": "visual_expression",
+      "sectionCode": "4.7",
+      "name": {
+        "zh": "渲染表现与着色",
+        "en": "Rendering & Shading"
+      },
+      "description": "成像目标、着色方式、渲染框架、光照算法、可见光照效果与通道模式",
+      "order": 470,
+      "applicableMedia": [
+        "cg_3d",
+        "mixed_media"
+      ]
+    },
+    {
+      "id": "l4-photography-process",
+      "layer": "visual_expression",
+      "sectionCode": "4.8",
+      "name": {
+        "zh": "摄影媒介与成像工艺",
+        "en": "Photographic Media & Process"
+      },
+      "description": "数码/胶片/即时成像、历史印相工艺、记录方式、颗粒度、清晰度与成像瑕疵",
+      "order": 480,
+      "applicableMedia": [
+        "photography",
+        "mixed_media"
+      ]
+    },
+    {
+      "id": "l4-base-materials",
+      "layer": "visual_expression",
+      "sectionCode": "4.9",
+      "name": {
+        "zh": "对象基础材质",
+        "en": "Base Materials"
+      },
+      "description": "金属、石材、陶瓷、玻璃、晶体、木材、纤维、皮革、聚合物、建材等纯基材",
+      "order": 490,
+      "applicableMedia": "all"
+    },
+    {
+      "id": "l4-textile-structure",
+      "layer": "visual_expression",
+      "sectionCode": "4.10",
+      "name": {
+        "zh": "织物结构",
+        "en": "Textile Construction"
+      },
+      "description": "机织/针织/非织造构造、机织组织、针织结构与织物表面绒毛网眼",
+      "order": 500,
+      "applicableMedia": "all"
+    },
+    {
+      "id": "l4-processing-finish",
+      "layer": "visual_expression",
+      "sectionCode": "4.11",
+      "name": {
+        "zh": "材料加工与表面处理",
+        "en": "Processing & Coatings"
+      },
+      "description": "成型工艺、拉丝/抛光/磨砂/锤击表面加工、施釉/镀层/金箔涂层与覆盖状态",
+      "order": 510,
+      "applicableMedia": "all"
+    },
+    {
+      "id": "l4-surface-visual",
+      "layer": "visual_expression",
+      "sectionCode": "4.12",
+      "name": {
+        "zh": "表面视觉属性与磨损",
+        "en": "Surface Optics, Texture & Wear"
+      },
+      "description": "粗糙度、光泽、镜面清晰度、透光性、光学现象、表面肌理、尺度与老化磨损",
+      "order": 520,
+      "applicableMedia": "all"
+    },
+    {
+      "id": "l4-material-mechanics",
+      "layer": "visual_expression",
+      "sectionCode": "4.13",
+      "name": {
+        "zh": "材料形态与力学表现",
+        "en": "Material Mechanics & Form"
+      },
+      "description": "柔性程度、弹性程度、厚度倾向与实心/中空/多孔结构表现",
+      "order": 530,
+      "applicableMedia": "all"
+    },
+    {
+      "id": "l4-ornament-patterns",
+      "layer": "visual_expression",
+      "sectionCode": "4.14",
+      "name": {
+        "zh": "装饰纹样",
+        "en": "Decorative Patterns"
+      },
+      "description": "纹样母题、基本图案、排列方式、纹样尺度与形成工艺",
+      "order": 540,
+      "applicableMedia": "all"
+    },
+    {
+      "id": "l4-material-shortcuts",
+      "layer": "visual_expression",
+      "sectionCode": "6.1",
+      "name": {
+        "zh": "材质快捷复合词",
+        "en": "Material Shortcuts"
+      },
+      "description": "拉丝金属、釉面陶瓷、磨砂玻璃等高频复合材质（支持展开为基材+加工+属性）",
+      "order": 550,
+      "applicableMedia": "all",
+      "isCompositeCategory": true
+    },
+    {
+      "id": "l4-painting-render-shortcuts",
+      "layer": "visual_expression",
+      "sectionCode": "6.3",
+      "name": {
+        "zh": "绘画与渲染快捷复合词",
+        "en": "Painting & Render Shortcuts"
+      },
+      "description": "厚涂油画、透明水彩、超写实CG、赛璐璐三维等成熟复合表现入口",
+      "order": 560,
+      "applicableMedia": "all",
+      "isCompositeCategory": true
+    },
+    {
+      "id": "l5-light-sources",
+      "layer": "composition_presentation",
+      "sectionCode": "5.1",
+      "name": {
+        "zh": "光源设计",
+        "en": "Light Sources"
+      },
+      "description": "光源角色、发光来源、光源形态、调制方式、水平/垂直方位、软硬、强度与色温",
+      "order": 610,
+      "applicableMedia": "all"
+    },
+    {
+      "id": "l5-lighting-relations",
+      "layer": "composition_presentation",
+      "sectionCode": "5.2",
+      "name": {
+        "zh": "光影关系与布光方案",
+        "en": "Lighting Relations & Schemes"
+      },
+      "description": "整体明暗对比、阴影深度与边缘、均匀度、光线空间效果及经典布光方案",
+      "order": 620,
+      "applicableMedia": "all"
+    },
+    {
+      "id": "l5-base-color",
+      "layer": "composition_presentation",
+      "sectionCode": "5.3",
+      "name": {
+        "zh": "基础颜色系统",
+        "en": "Base Color System"
+      },
+      "description": "可复用于对象、材质、服装、头发与光源的基础色相、饱和度、明度与冷暖倾向",
+      "order": 630,
+      "applicableMedia": "all"
+    },
+    {
+      "id": "l5-palette-grading",
+      "layer": "composition_presentation",
+      "sectionCode": "5.4",
+      "name": {
+        "zh": "画面整体配色与色板",
+        "en": "Color Palettes & Grading"
+      },
+      "description": "配色结构法则、色彩数量、明调、冷暖主导、色彩对比、准确性与常用色板分级",
+      "order": 640,
+      "applicableMedia": "all"
+    },
+    {
+      "id": "l5-composition",
+      "layer": "composition_presentation",
+      "sectionCode": "5.5",
+      "name": {
+        "zh": "构图设计",
+        "en": "Composition Design"
+      },
+      "description": "主体位置、均衡方式、构图结构、视觉动线、负空间、框景、焦点数量与空间组织",
+      "order": 650,
+      "applicableMedia": "all"
+    },
+    {
+      "id": "l5-camera-view",
+      "layer": "composition_presentation",
+      "sectionCode": "5.6",
+      "name": {
+        "zh": "观察视角与镜头",
+        "en": "Viewpoint & Camera Lens"
+      },
+      "description": "空间投影、透视结构、水平方位、俯仰、横滚、景别、视野、景深、运动模糊与特殊镜头",
+      "order": 660,
+      "applicableMedia": "all"
+    },
+    {
+      "id": "l5-post-fx",
+      "layer": "composition_presentation",
+      "sectionCode": "5.7",
+      "name": {
+        "zh": "画面后期与成像效果",
+        "en": "Post-Processing & FX"
+      },
+      "description": "辉光、光斑、扩散、双色调、色阶分离、故障效果及后期强度等级",
+      "order": 670,
+      "applicableMedia": "all"
+    },
+    {
+      "id": "l5-purpose-format",
+      "layer": "composition_presentation",
+      "sectionCode": "5.8",
+      "name": {
+        "zh": "作品用途与呈现形式",
+        "en": "Purpose, Format & Aspect Ratio"
+      },
+      "description": "创作用途、作品呈现形式与画幅比例（与风格解耦）",
+      "order": 680,
+      "applicableMedia": "all"
+    }
+  ]
+}

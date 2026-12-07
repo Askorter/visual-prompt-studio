@@ -1,0 +1,1317 @@
+{
+  "$schema": "./lexicon-module.schema.json",
+  "module": "l1_subject_character",
+  "version": "2.0.0",
+  "dimensions": [
+    {
+      "id": "subject_type",
+      "name": {
+        "zh": "主体类型",
+        "en": "Subject Type"
+      },
+      "layer": "content",
+      "categoryId": "l1-subject-content",
+      "type": "H",
+      "applicableScopes": [
+        "subject",
+        "character",
+        "props",
+        "global"
+      ],
+      "defaultScope": "subject",
+      "tier": "quick",
+      "entries": [
+        {
+          "id": "subj-human",
+          "zh": "人类",
+          "en": "Human",
+          "aliases": [
+            "人物",
+            "renlei"
+          ],
+          "concept": "以真实或风格化人体解剖结构为基础的人物主体，包含面部神态、肢体比例与服饰叙事。",
+          "visualEffect": "画面自带情感共鸣与叙事重心，观众视线会优先锁定在人物五官、目光与肢体动作上。"
+        },
+        {
+          "id": "subj-animal",
+          "zh": "动物",
+          "en": "Animal",
+          "aliases": [
+            "dongwu"
+          ],
+          "concept": "现实自然界中存在的飞禽走兽或水生生灵，强调物种特有的骨骼比例、皮毛羽鳞与动态习性。",
+          "visualEffect": "呈现鲜活的自然生命力与野性美感，毛发、羽毛或鳞片肌理成为画面的视觉细节焦点。"
+        },
+        {
+          "id": "subj-plant",
+          "zh": "植物",
+          "en": "Plant",
+          "aliases": [
+            "zhiwu"
+          ],
+          "concept": "花卉、树木、藤蔓或菌藻等自然植被主体，由茎叶脉络、枝干分叉与有机生长形态构成。",
+          "visualEffect": "带来舒展有机的自然韵律与生机感，叶片透光、花瓣层叠与枝条剪影丰富画面层次。"
+        },
+        {
+          "id": "subj-creature",
+          "zh": "生物",
+          "en": "Creature",
+          "aliases": [
+            "shengwu"
+          ],
+          "concept": "涵盖现实罕见生命体、史前物种或异星生态的广义活体造型，注重生理构造的合理性。",
+          "visualEffect": "兼具陌生感与真实生物的鲜活质感，非对称肌理、特殊肢体或感官器官极易制造奇观。"
+        },
+        {
+          "id": "subj-fantasy-creature",
+          "zh": "幻想生物",
+          "en": "Fantasy creature",
+          "aliases": [
+            "奇幻生物"
+          ],
+          "parentEntryId": "subj-creature",
+          "concept": "源于神话传说或架空世界观的超自然生命，常融合多种动物解剖特征并赋予魔幻元素。",
+          "visualEffect": "具备强烈史诗感与奇幻辨识度，翼展、犄角、鳞甲或灵光剪影瞬间确立架空氛围。"
+        },
+        {
+          "id": "subj-robot",
+          "zh": "机器人",
+          "en": "Robot",
+          "aliases": [
+            "jiqiren"
+          ],
+          "concept": "具备人形或拟态结构的自主智能机械体，由金属装甲板、液压连杆、关节轴承与传感目镜构成。",
+          "visualEffect": "展现冷峻精准的工业科技美学，硬朗接缝、金属高光与指示灯点缀凸显未来感与秩序感。"
+        },
+        {
+          "id": "subj-machine",
+          "zh": "机械装置",
+          "en": "Machine",
+          "aliases": [
+            "jixie"
+          ],
+          "concept": "以工程功能为导向的非拟人化运转设备，包含齿轮组、活塞、管线与精密仪表等机械构件。",
+          "visualEffect": "呈现密集繁复的精密结构美与力量感，咬合齿牙、金属磨损与油渍痕迹强化硬核真实度。"
+        },
+        {
+          "id": "subj-vehicle",
+          "zh": "载具",
+          "en": "Vehicle",
+          "aliases": [
+            "交通工具",
+            "zaiju"
+          ],
+          "concept": "用于陆海空或星际通行的移动交通工具，讲究空气动力学流线外形、底盘结构与功能部件比例。",
+          "visualEffect": "车漆反光、硬朗腰线与轮毂翼面构成强烈速度张力，天生具有推进感与宏大尺度感。"
+        },
+        {
+          "id": "subj-architecture",
+          "zh": "建筑",
+          "en": "Architecture",
+          "aliases": [
+            "jianzhu"
+          ],
+          "concept": "由梁柱、墙体、穹顶或幕墙围合而成的空间构筑物，体现特定时代的营造法式与几何秩序。",
+          "visualEffect": "以稳固的透视纵深与体块光影主导构图，立面重复韵律与宏伟尺度营造庄严或静谧空间感。"
+        },
+        {
+          "id": "subj-everyday-object",
+          "zh": "日常物品",
+          "en": "Everyday object",
+          "aliases": [
+            "静物",
+            "wupin"
+          ],
+          "concept": "生活场景中常见的器皿、文具、家具或工具等静物主体，结构熟悉且承载日常使用记忆。",
+          "visualEffect": "赋予画面亲切的生活烟火气与触觉代入感，表面包浆、划痕与器物轮廓烘托细腻静物氛围。"
+        },
+        {
+          "id": "subj-natural-object",
+          "zh": "自然物体",
+          "en": "Natural object",
+          "aliases": [
+            "ziranwuti"
+          ],
+          "concept": "非生命态的自然造物，如岩石、水晶、浮木、贝壳或云团，形态完全由地质与气候侵蚀塑造。",
+          "visualEffect": "展现不规则却和谐的天然肌理与粗犷体量，断层纹理、矿石折光与风化轮廓尽显原始质朴。"
+        },
+        {
+          "id": "subj-abstract-form",
+          "zh": "抽象形体",
+          "en": "Abstract form",
+          "aliases": [
+            "chouxiang"
+          ],
+          "concept": "脱离具体物象指代的纯粹几何体、流体曲面或构成块面，专注探索点线面与体量的视觉关系。",
+          "visualEffect": "打破常规语义束缚，通过色彩碰撞、光影流动与空间张力直接唤起纯粹的审美情绪。"
+        }
+      ]
+    },
+    {
+      "id": "object_relation",
+      "name": {
+        "zh": "对象关系",
+        "en": "Object Relation"
+      },
+      "layer": "content",
+      "categoryId": "l1-subject-content",
+      "type": "R",
+      "applicableScopes": [
+        "subject",
+        "character",
+        "props",
+        "environment",
+        "global"
+      ],
+      "defaultScope": "subject",
+      "entries": [
+        {
+          "id": "rel-holding",
+          "zh": "持有",
+          "en": "Holding",
+          "aliases": [
+            "手持"
+          ],
+          "concept": "主体以单手或双手抓握、托举道具或物件的交互姿态，需准确刻画手指关节受力与物体重心。",
+          "visualEffect": "人物与道具形成紧密的叙事联动，手部姿态与物件朝向自然引导观众读懂角色身份与意图。"
+        },
+        {
+          "id": "rel-wearing",
+          "zh": "穿着",
+          "en": "Wearing",
+          "aliases": [
+            "佩戴"
+          ],
+          "concept": "服饰、甲胄或配饰贴合于身体或器物表面的穿戴关系，强调布料垂坠、接缝贴合与承重拉扯。",
+          "visualEffect": "织物褶皱随肢体起伏自然贴合，使服装配饰真正融入角色体块而非生硬浮贴在表面。"
+        },
+        {
+          "id": "rel-riding",
+          "zh": "骑乘",
+          "en": "Riding",
+          "concept": "角色跨坐或驾驭坐骑、载具之上的复合动态关系，涉及鞍座接触点、重心平衡与协同动势。",
+          "visualEffect": "人与坐骑构成高大稳固的整体剪影，高低落差与共同前进的动势大大增强画面气势与动感。"
+        },
+        {
+          "id": "rel-leaning-against",
+          "zh": "依靠",
+          "en": "Leaning against",
+          "concept": "主体将部分体重斜靠在墙面、柱体或另一对象上的支撑姿态，重心偏离垂直中轴线。",
+          "visualEffect": "倾斜的体态线条打破呆板站姿，传递出松弛、倦怠、防备或亲密依赖等微妙人物情绪。"
+        },
+        {
+          "id": "rel-touching",
+          "zh": "接触",
+          "en": "Touching",
+          "concept": "两个对象在局部表面发生轻触、按压或相抵的物理交汇，接触边缘常伴有细微形变与闭塞阴影。",
+          "visualEffect": "交汇处产生细腻的接触暗部与受力压痕，拉近元素间的心理距离，让互动显得克制而真实。"
+        },
+        {
+          "id": "rel-facing",
+          "zh": "面对",
+          "en": "Facing",
+          "concept": "主体正面朝向另一目标或观众站立的对峙与交流布局，双方躯干与面部朝向构成正向轴线。",
+          "visualEffect": "建立起直接而强烈的视觉对话或张力对峙，对称或呼应的朝向让画面叙事焦点高度集中。"
+        },
+        {
+          "id": "rel-looking-at",
+          "zh": "注视",
+          "en": "Looking at",
+          "concept": "主体通过转头、眼球聚焦与视线延伸锁定特定目标的无形连接，是构图中的隐性引导线。",
+          "visualEffect": "观者会本能顺着角色的目光方向移动视线，轻松串联起前景人物与远端目标之间的情感关联。"
+        },
+        {
+          "id": "rel-surrounding",
+          "zh": "环绕",
+          "en": "Surrounding",
+          "concept": "多个元素、粒子或物体呈环形分布并从四周包裹中心主体的空间排布方式。",
+          "visualEffect": "形成向心汇聚的包围感与仪式感，外围元素构成天然画框，将视觉焦点牢牢锁在画面核心。"
+        },
+        {
+          "id": "rel-inside",
+          "zh": "位于内部",
+          "en": "Inside",
+          "concept": "主体被置于容器、建筑腔体、罩壳或光影空间内部，受外部边界遮挡与内部反射光影响。",
+          "visualEffect": "外围框架形成强烈的窥视感与纵深层次，内外明暗对比凸显出包裹、隐秘或受困的氛围。"
+        },
+        {
+          "id": "rel-in-front-of",
+          "zh": "位于前方",
+          "en": "In front of",
+          "concept": "目标主体处于参考对象靠近镜头的一侧，形成明确的前景遮挡与透视近大远小关系。",
+          "visualEffect": "前置主体轮廓锐利突出，对后方物体产生局部遮挡，迅速拉开画面的前后景深与主次顺序。"
+        },
+        {
+          "id": "rel-behind",
+          "zh": "位于后方",
+          "en": "Behind",
+          "concept": "主体退居于前景物体之后的空间排布，部分身形被遮掩并受前景虚化或空气透视衬托。",
+          "visualEffect": "借由前景遮挡制造若隐若现的悬念感与偷窥视角，凸显出远近层次及潜在压迫或衬托关系。"
+        },
+        {
+          "id": "rel-above",
+          "zh": "位于上方",
+          "en": "Above",
+          "concept": "主体悬浮、矗立或高踞于参考物垂直高处的上下落差布局，常伴随仰视或高空重力感。",
+          "visualEffect": "居高临下的占位赋予上方元素支配感、神圣感或漂浮轻盈感，垂直轴线拉升画面空间张力。"
+        },
+        {
+          "id": "rel-below",
+          "zh": "位于下方",
+          "en": "Below",
+          "concept": "主体处于另一庞大物体、架构或阴影覆盖之下的低位空间关系，承接来自上方的投射阴影。",
+          "visualEffect": "上方体量对下方形成视觉庇护或强烈压迫感，高低对比让低处主体显得渺小、脆弱或沉稳。"
+        },
+        {
+          "id": "rel-overlapping",
+          "zh": "相互交叠",
+          "en": "Overlapping",
+          "concept": "多个物体或人物轮廓在二维成像平面上彼此部分遮挡穿插，是建立空间深度最直接的手段。",
+          "visualEffect": "消除元素各自孤立的扁平感，通过丰富的轮廓穿插与投影叠压织就紧凑立体的群像层次。"
+        }
+      ]
+    },
+    {
+      "id": "age_stage",
+      "name": {
+        "zh": "年龄阶段",
+        "en": "Age Stage"
+      },
+      "layer": "content",
+      "categoryId": "l1-character-base",
+      "type": "O",
+      "applicableScopes": [
+        "character",
+        "subject",
+        "face",
+        "body"
+      ],
+      "defaultScope": "character",
+      "tier": "quick",
+      "entries": [
+        {
+          "id": "age-infant",
+          "zh": "婴儿",
+          "en": "Infant",
+          "concept": "出生至两岁左右的婴幼儿阶段，头身比约三到四头身，五官紧凑偏下，肢体圆润短小。",
+          "visualEffect": "饱满脸颊、藕节般四肢与清澈大眼尽显稚嫩无邪，柔和圆润的体块瞬间唤起温和呵护感。"
+        },
+        {
+          "id": "age-child",
+          "zh": "儿童",
+          "en": "Child",
+          "concept": "三至十二岁左右的童年期，头身比约五到六头身，骨骼纤细、面部线条圆滑且尚无明显棱角。",
+          "visualEffect": "呈现轻快活泼的少年雏形，较大的眉眼占比与灵动舒展的体态传递出纯真与好奇心。"
+        },
+        {
+          "id": "age-teenager",
+          "zh": "青少年",
+          "en": "Teenager",
+          "concept": "十三至十九岁的青春发育期，四肢抽条修长、头身比接近成人，面部兼具青涩感与初显骨相。",
+          "visualEffect": "轮廓纤瘦利落而不失饱满胶原感，清澈眼神与略带锐气的下颌线折射出朝气与成长张力。"
+        },
+        {
+          "id": "age-young-adult",
+          "zh": "青年成人",
+          "en": "Young adult",
+          "concept": "二十至三十五岁左右的盛年阶段，骨骼与肌肉发育完全成熟，皮肤紧致、体态挺拔均衡。",
+          "visualEffect": "五官比例舒展立体、神态自信利落，整体散发精力充沛的现代魅力与明朗的生命巅峰感。"
+        },
+        {
+          "id": "age-middle-aged",
+          "zh": "中年成人",
+          "en": "Middle-aged adult",
+          "concept": "四十至六十岁左右的熟龄阶段，面部脂肪微减、骨相更加沉稳，眼角与法令纹处渐生岁月痕迹。",
+          "visualEffect": "细密表情纹与厚实沉稳的体态赋予人物阅历感与权威感，举手投足流露克制内敛的成熟魅力。"
+        },
+        {
+          "id": "age-older-adult",
+          "zh": "老年人",
+          "en": "Older adult",
+          "concept": "六十五岁以上的高龄阶段，皮肤松弛皱褶加深、毛发花白稀疏，脊背微驼且关节骨节更显突出。",
+          "visualEffect": "沟壑分明的皱纹、斑驳肤质与银白发丝自带厚重故事感，光影下尤为沧桑慈祥或威严睿智。"
+        }
+      ]
+    },
+    {
+      "id": "gender_presentation",
+      "name": {
+        "zh": "外观性别气质",
+        "en": "Gender Presentation"
+      },
+      "layer": "content",
+      "categoryId": "l1-character-base",
+      "type": "O",
+      "applicableScopes": [
+        "character",
+        "subject",
+        "face",
+        "body"
+      ],
+      "defaultScope": "character",
+      "tier": "quick",
+      "description": "仅表达外观视觉气质倾向，与具体角色身份独立。",
+      "entries": [
+        {
+          "id": "gender-feminine",
+          "zh": "女性化",
+          "en": "Feminine",
+          "concept": "偏向柔美曲线的外观视觉表达，通常体现为流畅柔和的面部轮廓、纤细颈肩线条与轻盈体态。",
+          "visualEffect": "整体剪影温婉流畅、边缘过渡柔润，五官与体态呈现优雅、灵动或明艳的柔美视觉印象。"
+        },
+        {
+          "id": "gender-androgynous",
+          "zh": "中性",
+          "en": "Androgynous",
+          "concept": "弱化传统二元性别特征的平衡外观表达，将清俊骨相与柔和线条融为一体，不偏向任一极端。",
+          "visualEffect": "呈现清冷疏离、潇洒俊美的高级模糊感，打破常规性别刻板印象并增强角色独特辨识度。"
+        },
+        {
+          "id": "gender-masculine",
+          "zh": "男性化",
+          "en": "Masculine",
+          "concept": "偏向硬朗阳刚的外观视觉表达，突出宽厚肩背、立体眉骨、清晰下颌角与偏直的体块转折。",
+          "visualEffect": "轮廓干练有力、光影明暗交界线分明，整体散发沉稳、英气或粗犷的力量感与可靠气场。"
+        }
+      ]
+    },
+    {
+      "id": "body_state",
+      "name": {
+        "zh": "身体状态",
+        "en": "Body State"
+      },
+      "layer": "content",
+      "categoryId": "l1-character-base",
+      "type": "M",
+      "applicableScopes": [
+        "character",
+        "subject",
+        "body"
+      ],
+      "defaultScope": "character",
+      "entries": [
+        {
+          "id": "state-relaxed",
+          "zh": "放松",
+          "en": "Relaxed",
+          "relations": {
+            "conflictsWith": [
+              "state-tense"
+            ]
+          },
+          "concept": "肌肉无明显发力、肩颈自然下沉且呼吸平缓的松弛生理状态，肢体关节呈自然微屈角度。",
+          "visualEffect": "身体曲线舒缓顺滑、姿态从容不迫，传递出安全、惬意、自在或毫无防备的平和氛围。"
+        },
+        {
+          "id": "state-tense",
+          "zh": "紧张",
+          "en": "Tense",
+          "relations": {
+            "conflictsWith": [
+              "state-relaxed"
+            ]
+          },
+          "concept": "肌肉绷紧、耸肩收腹、指节微攥的应激备战状态，颈部胸锁乳突肌与肌腱线条会隐约显现。",
+          "visualEffect": "姿态僵直紧凑且蕴含蓄势待发的动能，微妙的紧绷感令画面弥漫警觉、压抑或一触即发之势。"
+        },
+        {
+          "id": "state-exhausted",
+          "zh": "疲惫",
+          "en": "Exhausted",
+          "relations": {
+            "conflictsWith": [
+              "state-energetic"
+            ]
+          },
+          "concept": "体力或精力透支后的倦怠失力状态，表现为垂肩驼背、眼皮低垂、重心下沉及动作拖沓。",
+          "visualEffect": "垮塌的身姿轮廓、黯淡目光与略显凌乱的仪态直白传递出筋疲力尽的沉重感与脆弱情绪。"
+        },
+        {
+          "id": "state-energetic",
+          "zh": "充满活力",
+          "en": "Energetic",
+          "relations": {
+            "conflictsWith": [
+              "state-exhausted"
+            ]
+          },
+          "concept": "神经兴奋、体能充沛的昂扬动态状态，脊柱挺拔舒展，肢体摆动幅度大且重心轻盈上提。",
+          "visualEffect": "发丝与衣摆仿佛随动势飞扬，明亮有神的目光配合舒展大动作让画面充满感染力与蓬勃朝气。"
+        }
+      ]
+    },
+    {
+      "id": "hair_length",
+      "name": {
+        "zh": "头发长度",
+        "en": "Hair Length"
+      },
+      "layer": "content",
+      "categoryId": "l1-hair-design",
+      "type": "O",
+      "applicableScopes": [
+        "hair",
+        "character",
+        "face",
+        "subject"
+      ],
+      "defaultScope": "hair",
+      "entries": [
+        {
+          "id": "hair-len-bald",
+          "zh": "无发",
+          "en": "Bald",
+          "aliases": [
+            "光头"
+          ],
+          "concept": "头皮完全裸露无毛发覆盖的造型，直接展现颅骨穹顶弧度、太阳穴起伏与耳廓完整形状。",
+          "visualEffect": "剔除头发干扰后五官与头骨轮廓格外突出，头顶易形成光滑高光，显得干练冷峻或极具个性。"
+        },
+        {
+          "id": "hair-len-very-short",
+          "zh": "极短发",
+          "en": "Very short hair",
+          "concept": "紧贴头皮修剪至数毫米至数厘米的寸头或超短剪裁，头发几乎不形成下垂发束。",
+          "visualEffect": "紧密贴合头骨外缘，清晰勾勒头部比例与发际线，散发利落、硬朗、干脆的极简清爽气质。"
+        },
+        {
+          "id": "hair-len-ear",
+          "zh": "及耳短发",
+          "en": "Ear-length hair",
+          "concept": "发梢刚好垂落至耳垂或耳际附近的短发长度，保留一定顶部发量与轻巧的鬓角层次。",
+          "visualEffect": "露出修长脖颈与清晰下颌线，整体造型轻盈俏皮、飒爽干练，兼顾修饰脸型与清爽通透感。"
+        },
+        {
+          "id": "hair-len-chin",
+          "zh": "及下巴发长",
+          "en": "Chin-length hair",
+          "concept": "发尾齐平或微扣于下巴水平线的经典波波头长度，形成环绕面颊两侧的完整发框。",
+          "visualEffect": "内收或齐整的发尾紧紧框住下半张脸，自带复古摩登或乖巧知性气场，平衡颧骨与下颌比例。"
+        },
+        {
+          "id": "hair-len-shoulder",
+          "zh": "及肩发长",
+          "en": "Shoulder-length hair",
+          "concept": "头发下垂至锁骨与肩头位置的中长发，发尾易受肩部承托产生自然外翘或内弯弧度。",
+          "visualEffect": "兼具短发利落与长发柔美，随肩部起伏呈现随性灵动的动感层次，自然百搭且富有日常亲和力。"
+        },
+        {
+          "id": "hair-len-chest",
+          "zh": "及胸发长",
+          "en": "Chest-length hair",
+          "concept": "发梢披散至胸前中段的标准长发，具备充足的垂直垂坠分量与丰富的编织造型余地。",
+          "visualEffect": "大片流泻的发幕衬托出优雅温婉气质，顺滑光泽带与丰盈发尾在光影中形成鲜明柔美体量。"
+        },
+        {
+          "id": "hair-len-waist",
+          "zh": "及腰长发",
+          "en": "Waist-length hair",
+          "concept": "绵延披垂至腰际的超常规长发，在人物背部或身侧形成大面积连贯垂落的视觉帷幕。",
+          "visualEffect": "极具古典浪漫与仙逸仪式感，转身或迎风时大股发流划出华丽动线，增强画面的飘逸史诗感。"
+        },
+        {
+          "id": "hair-len-extra-long",
+          "zh": "超长发",
+          "en": "Extra-long hair",
+          "concept": "长度超过腰臀甚至垂及膝踝的戏剧化长发，多见于神话、古风或幻想系艺术角色塑造。",
+          "visualEffect": "瀑布般的夸张发量几乎成为独立构图元素，铺展拖曳或凌空飞舞时营造极致华丽与超现实气势。"
+        }
+      ]
+    },
+    {
+      "id": "hair_curl_pattern",
+      "name": {
+        "zh": "发丝形态",
+        "en": "Hair Curl Pattern"
+      },
+      "layer": "content",
+      "categoryId": "l1-hair-design",
+      "type": "O",
+      "applicableScopes": [
+        "hair",
+        "character",
+        "subject"
+      ],
+      "defaultScope": "hair",
+      "entries": [
+        {
+          "id": "hair-straight",
+          "zh": "直发",
+          "en": "Straight hair",
+          "concept": "发丝截面接近圆形、自然垂坠无明显弯曲的顺直毛发形态，发束整齐平行排列。",
+          "visualEffect": "表面平整易反射出连贯明亮的条状天使光环，线条干净利落，赋予角色清纯、冷艳或干练印象。"
+        },
+        {
+          "id": "hair-wavy",
+          "zh": "波浪发",
+          "en": "Wavy hair",
+          "concept": "发丝呈柔和舒缓的S形起伏弯曲，介于顺直与紧卷之间，弧度宽大且富有自然流动性。",
+          "visualEffect": "光影在起伏波峰波谷间柔和明暗交替，轮廓慵懒浪漫，散发法式随性、温柔丰盈的呼吸感。"
+        },
+        {
+          "id": "hair-curly",
+          "zh": "卷发",
+          "en": "Curly hair",
+          "concept": "发丝卷绕成清晰立体的螺旋状发卷或弹性圆环，发束间相互撑起产生明显三维厚度。",
+          "visualEffect": "形成跃动饱满的蓬松轮廓与繁复交错的细碎高光，传递出热情洋溢、华丽复古或俏皮鲜活质感。"
+        },
+        {
+          "id": "hair-coily",
+          "zh": "紧密卷发",
+          "en": "Coily hair",
+          "concept": "呈极高密度细小Z字形或紧缩弹簧状盘绕的卷曲发质，天然具有极强抗重力支撑力。",
+          "visualEffect": "呈现出云朵般厚实雕塑感的饱满外轮廓，表面光影呈细密漫反射颗粒感，极具原生张力。"
+        }
+      ]
+    },
+    {
+      "id": "hair_volume",
+      "name": {
+        "zh": "发量",
+        "en": "Hair Volume"
+      },
+      "layer": "content",
+      "categoryId": "l1-hair-design",
+      "type": "O",
+      "applicableScopes": [
+        "hair",
+        "character",
+        "subject"
+      ],
+      "defaultScope": "hair",
+      "entries": [
+        {
+          "id": "hair-vol-sparse",
+          "zh": "稀疏发量",
+          "en": "Sparse hair",
+          "concept": "单位面积毛囊密度较低、发丝偏细软的毛发分布状态，发缝较宽且隐约透出头皮底色。",
+          "visualEffect": "头发紧贴头皮显得单薄清瘦，常用于刻画年迈、病弱、沧桑或极度写实的自然人物状态。"
+        },
+        {
+          "id": "hair-vol-moderate",
+          "zh": "适中发量",
+          "en": "Moderate hair volume",
+          "concept": "密度均匀、厚薄合宜的常规健康发量，能自然覆盖头型且不会过度膨胀或扁塌。",
+          "visualEffect": "呈现真实克制的自然头包脸比例，发束层次清晰分明，适合绝大多数写实日常人物塑造。"
+        },
+        {
+          "id": "hair-vol-thick",
+          "zh": "浓密发量",
+          "en": "Thick hair",
+          "concept": "发丝粗韧、数量丰沛的高密度毛发状态，发束厚重饱满且具备较强的遮盖力与垂坠感。",
+          "visualEffect": "发际线与发尾显得充盈扎实，光影下呈现深邃厚实的明暗体块，洋溢旺盛年轻的生命力。"
+        },
+        {
+          "id": "hair-vol-voluminous",
+          "zh": "蓬松发量",
+          "en": "Voluminous hair",
+          "concept": "强调发根立挺、发束间充满空气支撑感的扩张型体积状态，外观轮廓显著大于真实头骨。",
+          "visualEffect": "营造出极具戏剧张力的宏大头身对比与华丽复古气场，反衬得脸型更加小巧精致、轻盈醒目。"
+        }
+      ]
+    },
+    {
+      "id": "hairstyle_structure",
+      "name": {
+        "zh": "发型结构",
+        "en": "Hairstyle Structure"
+      },
+      "layer": "content",
+      "categoryId": "l1-hair-design",
+      "type": "M",
+      "applicableScopes": [
+        "hair",
+        "character",
+        "subject"
+      ],
+      "defaultScope": "hair",
+      "entries": [
+        {
+          "id": "hair-loose",
+          "zh": "披发",
+          "en": "Loose hair",
+          "concept": "不经捆绑编束、任头发顺重力自然垂散于肩背或耳畔的开放式发型结构。",
+          "visualEffect": "轮廓自然随性、飘动感极强，大面积垂落的发丝柔化肩颈线条并营造温婉、慵懒或狂放氛围。"
+        },
+        {
+          "id": "hair-ponytail",
+          "zh": "马尾",
+          "en": "Ponytail",
+          "concept": "将全部或大部分头发向后脑收拢并束成单股垂坠发束的经典捆扎结构，按束位分高低马尾。",
+          "visualEffect": "干净露出额颊与脖颈线条，脑后甩动的发束构成鲜明动感尾巴，散发青春飒爽与敏捷活力感。"
+        },
+        {
+          "id": "hair-twin-tails",
+          "zh": "双马尾",
+          "en": "Twin tails",
+          "concept": "将头发沿中线均分为左右两股、分别扎束于头侧上方或耳下的对称式双束发型。",
+          "visualEffect": "两侧对称垂摆的发束极大拓展头部横向剪影，自带俏皮可爱、元气满满或鲜明二次元辨识度。"
+        },
+        {
+          "id": "hair-braided",
+          "zh": "辫发",
+          "en": "Braided hair",
+          "aliases": [
+            "编发"
+          ],
+          "concept": "将头发分成三股或多股按规律交叉编织锁紧的工艺化发型结构，涵盖麻花辫、鱼骨辫与贴头编发。",
+          "visualEffect": "呈现富有秩序感的交错几何纹路与立体浮雕明暗，传递出古典田园、精致匠心或民族风情。"
+        },
+        {
+          "id": "hair-updo",
+          "zh": "盘发",
+          "en": "Updo",
+          "aliases": [
+            "盘髻"
+          ],
+          "concept": "将长发整体向上挽起、折叠并固定于头顶或后脑的仪式感束发结构，常留有少量鬓发修饰。",
+          "visualEffect": "完整展现修长颈部与锁骨肩线，端庄高贵、雍容典雅，瞬间提升造型的正式度与雕塑美感。"
+        },
+        {
+          "id": "hair-bun",
+          "zh": "发髻",
+          "en": "Bun",
+          "concept": "将发束盘绕卷曲成紧凑圆形或团状球体并固定于头顶、后脑或双侧的丸子型结构。",
+          "visualEffect": "在头轮廓外增添圆润可爱的几何亮点，既可显露干练简洁日常感，也能呈现古典含蓄东方韵味。"
+        },
+        {
+          "id": "hair-slicked-back",
+          "zh": "背梳",
+          "en": "Slicked-back hair",
+          "aliases": [
+            "大背头"
+          ],
+          "concept": "借助发油或定型力将额前及顶部头发全部向后梳理贴合头型的向后流线结构。",
+          "visualEffect": "毫无遮挡地亮出整张额头与锋利眉眼，顺滑反光的向后发流散发凌厉、复古、强势或精英气场。"
+        },
+        {
+          "id": "hair-layered",
+          "zh": "层次剪发",
+          "en": "Layered haircut",
+          "concept": "通过长短错落的阶梯式修剪让不同区域的发尾在不同高度收束，减轻厚重感并增加轮廓变化。",
+          "visualEffect": "发尾轻盈灵动、参差错落，自带空气动感与立体羽毛状边缘，自然修饰脸颊与下颌线条。"
+        },
+        {
+          "id": "hair-undercut",
+          "zh": "削短侧发",
+          "en": "Undercut",
+          "concept": "将耳周及后颈下半部头发推剪极短甚至渐层剃薄，同时保留头顶较长发量的断层对比结构。",
+          "visualEffect": "上长下短形成犀利干脆的视觉反差，侧面轮廓极度利落现代，洋溢街头酷感、叛逆与硬朗个性。"
+        }
+      ]
+    },
+    {
+      "id": "bangs_structure",
+      "name": {
+        "zh": "刘海结构",
+        "en": "Bangs Structure"
+      },
+      "layer": "content",
+      "categoryId": "l1-hair-design",
+      "type": "S",
+      "applicableScopes": [
+        "hair",
+        "face",
+        "character"
+      ],
+      "defaultScope": "hair",
+      "entries": [
+        {
+          "id": "bangs-none",
+          "zh": "无刘海",
+          "en": "No bangs",
+          "concept": "额前不留短碎遮挡发丝，将前发全部向后梳起或自然向两侧分垂的露额设计。",
+          "visualEffect": "额头与眉眼完全坦露无遮，面部纵向比例更舒展，显得大气自信、成熟明朗且五官一览无余。"
+        },
+        {
+          "id": "bangs-blunt",
+          "zh": "齐刘海",
+          "en": "Blunt bangs",
+          "concept": "将额前发片修剪出平整厚实水平切线的封闭式刘海，长度通常落在眉上至睫毛之间。",
+          "visualEffect": "强有力的水平切割线缩短上庭视觉比例并聚焦双眼，呈现乖巧减龄、复古酷感或神秘冷艳气质。"
+        },
+        {
+          "id": "bangs-side-swept",
+          "zh": "侧分刘海",
+          "en": "Side-swept bangs",
+          "concept": "从发缝一侧斜向扫过额头并自然衔接至另一侧太阳穴的倾斜过渡式刘海。",
+          "visualEffect": "斜线打破面部绝对对称，巧妙修饰宽额或硬朗颧骨，营造出优雅知性、温润流畅的修饰效果。"
+        },
+        {
+          "id": "bangs-wispy",
+          "zh": "空气刘海",
+          "en": "Wispy bangs",
+          "concept": "发量极薄、发束呈细碎镂空分布的轻透型前刘海，透过发丝间隙隐约可见额头肤色。",
+          "visualEffect": "兼具遮额修饰力与轻盈呼吸感，发梢在眉眼间柔和拂动，散发清纯甜美、灵动减龄的柔和魅力。"
+        },
+        {
+          "id": "bangs-curtain",
+          "zh": "帘式刘海",
+          "en": "Curtain bangs",
+          "concept": "从额头中央向左右两侧对称弧形分开、形似微微拉开的八字窗帘的修饰型长刘海。",
+          "visualEffect": "露出额心三角区的同时顺颊柔和外翻，自然收敛太阳穴与颧弓宽度，尽显法式浪漫与复古慵懒感。"
+        }
+      ]
+    },
+    {
+      "id": "hair_parting",
+      "name": {
+        "zh": "头发分缝",
+        "en": "Hair Parting"
+      },
+      "layer": "content",
+      "categoryId": "l1-hair-design",
+      "type": "S",
+      "applicableScopes": [
+        "hair",
+        "character"
+      ],
+      "defaultScope": "hair",
+      "entries": [
+        {
+          "id": "part-middle",
+          "zh": "中分",
+          "en": "Middle part",
+          "concept": "沿头顶正中矢状轴划出笔直或微曲发缝，将左右发量均匀分垂于面颊两侧。",
+          "visualEffect": "强化面部镜像对称秩序感，纵向拉长圆脸视觉比例，呈现古典端庄、清冷大气或沉静优雅格调。"
+        },
+        {
+          "id": "part-side",
+          "zh": "侧分",
+          "en": "Side part",
+          "concept": "发缝偏向左或右眉峰上方位置，使一侧发量更丰盈并形成自然隆起的弧度跨度。",
+          "visualEffect": "不对称发量分布注入灵动节奏与蓬松高度，有效弱化面部左右差异，显得成熟利落、优雅大方。"
+        },
+        {
+          "id": "part-none",
+          "zh": "无明显分缝",
+          "en": "No defined part",
+          "concept": "头发整体向前披散、向后背梳或呈交叉蓬松生长，头皮表面不露出固定清晰的分界线。",
+          "visualEffect": "顶部线条浑然一体无割裂感，呈现随性自然、狂放不羁或极简整齐的整体发块轮廓。"
+        }
+      ]
+    },
+    {
+      "id": "face_shape",
+      "name": {
+        "zh": "脸部轮廓",
+        "en": "Face Shape"
+      },
+      "layer": "content",
+      "categoryId": "l1-face-design",
+      "type": "S",
+      "applicableScopes": [
+        "face",
+        "character"
+      ],
+      "defaultScope": "face",
+      "entries": [
+        {
+          "id": "face-round",
+          "zh": "圆形脸",
+          "en": "Round face",
+          "concept": "面部纵横比例接近一比一、颧颊软组织饱满且下颌转折圆弧无棱角的柔和脸型。",
+          "visualEffect": "外轮廓近似圆润弧线，视觉上极富幼态减龄感，传递出亲切可爱、温和无攻击性的好感印象。"
+        },
+        {
+          "id": "face-oval",
+          "zh": "椭圆形脸",
+          "en": "Oval face",
+          "concept": "又称鹅蛋脸，纵长略大于横宽，额部略宽于下颌，两侧弧线平顺收拢至圆润下巴的均衡脸型。",
+          "visualEffect": "比例和谐端正、几乎无视觉突兀点，显得温婉典雅、从容大方，对各类发型与视角均高度适配。"
+        },
+        {
+          "id": "face-square",
+          "zh": "方形脸",
+          "en": "Square face",
+          "concept": "额头、颧骨与下颌角宽度相近，下颌骨转折折角清晰、下巴平阔的硬朗几何感脸型。",
+          "visualEffect": "极具建筑结构美与力量稳定感，侧光下颌骨面清晰锐利，传递出坚毅、正气、干练与高级气场。"
+        },
+        {
+          "id": "face-oblong",
+          "zh": "长形脸",
+          "en": "Oblong face",
+          "concept": "面部纵向长度明显大于横向宽度，双颊线条平直狭长、额头与下颌宽度较为接近的修长脸型。",
+          "visualEffect": "呈现出修长清瘦的纵向拉伸感，自带冷静疏离、成熟知性或清癯孤傲的文艺气质。"
+        },
+        {
+          "id": "face-heart",
+          "zh": "心形脸",
+          "en": "Heart-shaped face",
+          "concept": "额头与颧骨相对宽阔饱满，自面颊向下急剧收窄至小巧尖俏下巴的倒三角型脸廓。",
+          "visualEffect": "上宽下窄的灵动轮廓突出眉眼与苹果肌，散发精致娇俏、灵气逼人或明艳动人的鲜活魅力。"
+        },
+        {
+          "id": "face-diamond",
+          "zh": "菱形脸",
+          "en": "Diamond-shaped face",
+          "concept": "颧弓为全脸最宽处，额头偏窄、下颌收尖，整体呈现上下收束中间突出的钻石多边形脸型。",
+          "visualEffect": "骨相立体锋利、光影转折极具戏剧张力，赋予人物孤傲、冷艳、神秘与极强的高级超模辨识度。"
+        }
+      ]
+    },
+    {
+      "id": "eye_shape",
+      "name": {
+        "zh": "眼睛轮廓",
+        "en": "Eye Shape"
+      },
+      "layer": "content",
+      "categoryId": "l1-face-design",
+      "type": "S",
+      "applicableScopes": [
+        "face",
+        "character"
+      ],
+      "defaultScope": "face",
+      "entries": [
+        {
+          "id": "eye-round",
+          "zh": "圆眼",
+          "en": "Round eyes",
+          "concept": "睑裂纵向高度偏大、上下眼睑呈饱满半圆弧线且黑眼球暴露充分的圆润眼型。",
+          "visualEffect": "眼神清亮水润、流露纯粹天真与情绪直白感，极易塑造活泼可爱、无辜或机敏的幼态角色。"
+        },
+        {
+          "id": "eye-almond",
+          "zh": "杏仁眼",
+          "en": "Almond-shaped eyes",
+          "concept": "眼裂横纵比均衡、内眼角微尖、外眼角圆滑收束如杏仁核般的经典标准眼型。",
+          "visualEffect": "线条优雅流畅、眼波含情且神采平衡，兼具温柔亲和与精致灵秀感，是最具古典美感的眼廓。"
+        },
+        {
+          "id": "eye-narrow",
+          "zh": "细长眼",
+          "en": "Narrow eyes",
+          "concept": "睑裂横向拉长、纵向开口偏窄、眼睑线条平直锐利的狭长型眼眶结构。",
+          "visualEffect": "目光深邃锐利且富于审视感，天然携带冷静、神秘、狡黠、魅惑或高冷疏离的戏剧气场。"
+        }
+      ]
+    },
+    {
+      "id": "eye_tilt",
+      "name": {
+        "zh": "眼尾倾向",
+        "en": "Eye Tilt"
+      },
+      "layer": "content",
+      "categoryId": "l1-face-design",
+      "type": "O",
+      "applicableScopes": [
+        "face",
+        "character"
+      ],
+      "defaultScope": "face",
+      "entries": [
+        {
+          "id": "eye-tilt-down",
+          "zh": "下垂眼尾",
+          "en": "Downturned eyes",
+          "concept": "外眼角位置略低于内眼角水平线、上眼睑外侧呈温和下斜弧度的眼轴倾斜姿态。",
+          "visualEffect": "眼神自带楚楚可怜、温顺无害或淡淡忧郁气质，大幅降低面部攻击性，显得亲和柔弱。"
+        },
+        {
+          "id": "eye-tilt-neutral",
+          "zh": "水平眼尾",
+          "en": "Neutral eye tilt",
+          "concept": "内外眼角基本位于同一水平轴线上，眼尾既不刻意挑高也不向下耷拉的端正眼轴。",
+          "visualEffect": "眼神显得坦率沉稳、客观克制，呈现自然舒展的端庄平衡感，情绪交由眉眼微动作主导。"
+        },
+        {
+          "id": "eye-tilt-up",
+          "zh": "上扬眼尾",
+          "en": "Upturned eyes",
+          "concept": "外眼角明显高于内眼角水平线、眼尾顺势斜向上挑起如丹凤或猫眼般的倾斜走向。",
+          "visualEffect": "赋予目光凌厉英气、冷艳妩媚或自信锋芒，视觉线条向上提拉令整张脸显得极具精神与气场。"
+        }
+      ]
+    },
+    {
+      "id": "eye_size",
+      "name": {
+        "zh": "眼睛大小",
+        "en": "Eye Size"
+      },
+      "layer": "content",
+      "categoryId": "l1-face-design",
+      "type": "O",
+      "applicableScopes": [
+        "face",
+        "character"
+      ],
+      "defaultScope": "face",
+      "entries": [
+        {
+          "id": "eye-size-small",
+          "zh": "小眼",
+          "en": "Small eyes",
+          "concept": "眼裂整体占面部面积比例较小、眼眶紧凑克制的写实小眼比例特征。",
+          "visualEffect": "眼神内敛聚光、情绪含蓄不外露，凸显出沉稳憨厚、精明冷峻或极具个人特色的写实辨识度。"
+        },
+        {
+          "id": "eye-size-medium",
+          "zh": "中等眼睛",
+          "en": "Medium-sized eyes",
+          "concept": "符合“三庭五眼”传统写实解剖比例的常规眼幅大小，眼宽约等于两眼间距。",
+          "visualEffect": "比例自然耐看、无夸张失真感，在写实肖像与日常叙事画面中最易建立真实可信的人物形象。"
+        },
+        {
+          "id": "eye-size-large",
+          "zh": "大眼",
+          "en": "Large eyes",
+          "concept": "睑裂宽大饱满、虹膜面积与眼部高光占比显著高于常人的明眸比例设计。",
+          "visualEffect": "双眼成为全脸最吸睛的视觉焦点，丰富眼神光极大增强青春甜美感、灵动活力与情感感染力。"
+        },
+        {
+          "id": "eye-size-exaggerated",
+          "zh": "夸张大眼",
+          "en": "Exaggerated large eyes",
+          "concept": "突破真实人类头骨比例、将眼部放大至占据面中大面积的动漫或卡通风格化比例。",
+          "visualEffect": "具有极强的萌感与情绪放大效应，多层星辰高光与夸张瞳色细节令角色拥有高度风格化魅力。"
+        }
+      ]
+    },
+    {
+      "id": "eyebrow_shape",
+      "name": {
+        "zh": "眉形",
+        "en": "Eyebrow Shape"
+      },
+      "layer": "content",
+      "categoryId": "l1-face-design",
+      "type": "S",
+      "applicableScopes": [
+        "face",
+        "character"
+      ],
+      "defaultScope": "face",
+      "entries": [
+        {
+          "id": "brow-straight",
+          "zh": "平直眉",
+          "en": "Straight eyebrows",
+          "concept": "从眉头到眉尾基本沿水平直线平铺延伸、几乎无明显眉峰起伏的直线条眉形。",
+          "visualEffect": "带来干脆利落、真诚耿直的清爽感，横向线条略微缩短脸长，显得英气沉静或减龄纯真。"
+        },
+        {
+          "id": "brow-arched",
+          "zh": "弧形眉",
+          "en": "Arched eyebrows",
+          "concept": "眉身先平滑上扬至明显高耸眉峰再顺势落向眉尾的经典高弓形眉廓。",
+          "visualEffect": "显著提拉眼周神采与立体骨感，赋予人物优雅明艳、自信果敢或复古好莱坞式的气场。"
+        },
+        {
+          "id": "brow-angled",
+          "zh": "棱角眉",
+          "en": "Angled eyebrows",
+          "concept": "眉头斜上直达尖锐转折的眉峰后干脆折下的硬朗折线型眉形，结构棱角分明。",
+          "visualEffect": "锋利的几何折角极大增强眉眼威慑力与英武锐气，凸显角色凌厉、精明、叛逆或强势性格。"
+        },
+        {
+          "id": "brow-soft-curved",
+          "zh": "柔和弯曲眉",
+          "en": "Softly curved eyebrows",
+          "concept": "眉峰极其平缓圆润、全眉呈新月般自然舒缓弯弧的温婉眉形，毫无尖锐折点。",
+          "visualEffect": "极大柔化面部硬朗骨骼感，传递出温柔娴静、亲切典雅与楚楚动人的古典柔美神韵。"
+        }
+      ]
+    },
+    {
+      "id": "eyebrow_thickness",
+      "name": {
+        "zh": "眉毛粗细",
+        "en": "Eyebrow Thickness"
+      },
+      "layer": "content",
+      "categoryId": "l1-face-design",
+      "type": "O",
+      "applicableScopes": [
+        "face",
+        "character"
+      ],
+      "defaultScope": "face",
+      "entries": [
+        {
+          "id": "brow-thin",
+          "zh": "细眉",
+          "en": "Thin eyebrows",
+          "concept": "眉体宽度窄纤、毛流感轻盈克制的精修细长眉型，眉眼间留白区域宽裕。",
+          "visualEffect": "显得精致纤巧、轻盈婉约，自带民国古典韵味、高冷疏离感或细腻精明的摩登神态。"
+        },
+        {
+          "id": "brow-medium",
+          "zh": "中等眉宽",
+          "en": "Medium eyebrows",
+          "concept": "宽窄适中、毛流自然浓淡得宜的标准原生眉宽，与常规五官体量协调匹配。",
+          "visualEffect": "呈现毫不造作的自然平衡感，既能稳妥托起眉骨光影又不抢夺眼部焦点，耐看大方。"
+        },
+        {
+          "id": "brow-thick",
+          "zh": "粗眉",
+          "en": "Thick eyebrows",
+          "concept": "眉形宽阔厚重、毛发茂密且毛流根根分明的浓眉特征，存在感极强。",
+          "visualEffect": "强烈加固眉弓阴影与面部阳刚张力，散发英气勃勃、率真浓郁的原生生命力与鲜明记忆点。"
+        }
+      ]
+    },
+    {
+      "id": "nose_bridge_profile",
+      "name": {
+        "zh": "鼻梁轮廓",
+        "en": "Nose Bridge Profile"
+      },
+      "layer": "content",
+      "categoryId": "l1-face-design",
+      "type": "S",
+      "applicableScopes": [
+        "face",
+        "character"
+      ],
+      "defaultScope": "face",
+      "entries": [
+        {
+          "id": "nose-straight",
+          "zh": "平直鼻梁",
+          "en": "Straight nose bridge",
+          "concept": "侧面观察从山根至鼻尖呈笔直斜线的鼻背轮廓，既无凹陷也无凸起结节，又称希腊直鼻。",
+          "visualEffect": "侧颜线条挺拔利落、干练大气，传递出古典雕塑般的端正理性美与高级清冷感。"
+        },
+        {
+          "id": "nose-concave",
+          "zh": "内凹鼻梁",
+          "en": "Concave nose bridge",
+          "concept": "鼻背中段微微向内轻凹、鼻尖顺势略微上翘的柔和弧线鼻型，又称微翘鼻或水滴弧鼻。",
+          "visualEffect": "侧面轮廓秀气灵巧、充满弧度柔美感，自带俏皮甜美、减龄少女感与柔和亲和力。"
+        },
+        {
+          "id": "nose-convex",
+          "zh": "外凸鼻梁",
+          "en": "Convex nose bridge",
+          "concept": "鼻梁中段骨节向外隆起形成微拱弧度、鼻尖偏向下扣的鹰钩或罗马鼻侧面轮廓。",
+          "visualEffect": "极具雕塑体块感与独特异域风情，侧光下鼻背转折分明，塑造出威严、深沉或桀骜的面孔。"
+        }
+      ]
+    },
+    {
+      "id": "nose_bridge_height",
+      "name": {
+        "zh": "鼻梁高度",
+        "en": "Nose Bridge Height"
+      },
+      "layer": "content",
+      "categoryId": "l1-face-design",
+      "type": "O",
+      "applicableScopes": [
+        "face",
+        "character"
+      ],
+      "defaultScope": "face",
+      "entries": [
+        {
+          "id": "nose-low",
+          "zh": "低鼻梁",
+          "en": "Low nose bridge",
+          "concept": "山根起点平缓、鼻背向前隆起高度较低的扁平柔和鼻部结构，面部中庭起伏较小。",
+          "visualEffect": "鼻影轻浅柔和、削弱面部锋锐感，呈现出质朴憨厚、稚嫩幼态或温润平易近人的亲和容貌。"
+        },
+        {
+          "id": "nose-medium",
+          "zh": "中等鼻梁",
+          "en": "Medium nose bridge",
+          "concept": "山根过渡自然、鼻背高度适度隆起的均衡鼻部立体度，兼具柔和度与清晰转折。",
+          "visualEffect": "正面鼻梁高光线细腻柔和，侧颜比例自然舒展，显得清秀端庄、真实耐看而不突兀。"
+        },
+        {
+          "id": "nose-high",
+          "zh": "高鼻梁",
+          "en": "High nose bridge",
+          "concept": "山根起点高挺、鼻背显著前凸并与深邃眼窝形成鲜明落差的高立体度骨相鼻。",
+          "visualEffect": "鼻背形成笔直锐利的狭长高光与深邃鼻侧影，极大强化面部三维立体感与冷艳深邃气场。"
+        }
+      ]
+    },
+    {
+      "id": "lip_fullness",
+      "name": {
+        "zh": "嘴唇厚度",
+        "en": "Lip Fullness"
+      },
+      "layer": "content",
+      "categoryId": "l1-face-design",
+      "type": "O",
+      "applicableScopes": [
+        "face",
+        "character"
+      ],
+      "defaultScope": "face",
+      "entries": [
+        {
+          "id": "lips-thin",
+          "zh": "薄唇",
+          "en": "Thin lips",
+          "concept": "上下唇红缘垂直厚度较窄、唇形紧致扁平且唇峰棱角分明的精瘦嘴唇形态。",
+          "visualEffect": "唇部体量克制利落，视觉上显得冷静理性、精明锐利、寡言高冷或富有古典文人清隽感。"
+        },
+        {
+          "id": "lips-medium",
+          "zh": "中等唇厚",
+          "en": "Medium lips",
+          "concept": "上下唇厚薄匀称、唇珠与唇谷起伏自然和谐的经典比例嘴唇，通常下唇略厚于上唇。",
+          "visualEffect": "轮廓柔和端庄、比例舒适得体，无论微笑或静默均显露优雅大方的自然美感。"
+        },
+        {
+          "id": "lips-full",
+          "zh": "丰厚嘴唇",
+          "en": "Full lips",
+          "concept": "上下唇软组织饱满厚实、唇面外凸圆润且具有丰盈水润体块感的厚唇结构。",
+          "visualEffect": "唇面宽大易承接饱满高光，散发浓郁热情、性感明艳或天真娇憨的强烈视觉吸引力。"
+        }
+      ]
+    },
+    {
+      "id": "jawline_shape",
+      "name": {
+        "zh": "下颌轮廓",
+        "en": "Jawline Contour"
+      },
+      "layer": "content",
+      "categoryId": "l1-face-design",
+      "type": "S",
+      "applicableScopes": [
+        "face",
+        "character"
+      ],
+      "defaultScope": "face",
+      "entries": [
+        {
+          "id": "jaw-rounded",
+          "zh": "圆润下颌",
+          "en": "Rounded jawline",
+          "concept": "下颌角转折平缓隐蔽、从耳下至下巴呈连续柔和圆弧过渡的丰润下庭轮廓。",
+          "visualEffect": "下半张脸几乎无尖锐边界，光影过渡平滑柔和，散发甜美温厚、幼态亲切与无防备柔润感。"
+        },
+        {
+          "id": "jaw-square",
+          "zh": "方正下颌",
+          "en": "Square jawline",
+          "concept": "下颌角折角接近直角、下颌体宽阔扎实且下巴平直有力的强骨骼型下庭结构。",
+          "visualEffect": "赋予人物坚实稳重的底座力量感，侧影与明暗交界线硬朗大气，彰显阳刚、果敢与坚毅品格。"
+        },
+        {
+          "id": "jaw-tapered",
+          "zh": "尖细下颌",
+          "en": "Tapered jawline",
+          "concept": "下颌边缘从耳下顺滑内收、急剧收束成纤细尖俏V字形下巴的轻巧轮廓。",
+          "visualEffect": "显著轻量化下半张脸体量，显得精致秀气、灵动轻盈，在时尚插画与二次元审美中尤为突出。"
+        },
+        {
+          "id": "jaw-angular",
+          "zh": "棱角分明下颌",
+          "en": "Angular jawline",
+          "concept": "下颌缘骨感清晰紧致、转折折点锐利且与颈部间形成深邃阴影切面的雕塑感下庭。",
+          "visualEffect": "刀削般的清晰下颌线切割出强烈光影明暗，瞬间拉满面部冷峻高级感、干练气质与超模气场。"
+        }
+      ]
+    },
+    {
+      "id": "cheekbone_prominence",
+      "name": {
+        "zh": "颧骨突出程度",
+        "en": "Cheekbone Prominence"
+      },
+      "layer": "content",
+      "categoryId": "l1-face-design",
+      "type": "O",
+      "applicableScopes": [
+        "face",
+        "character"
+      ],
+      "defaultScope": "face",
+      "entries": [
+        {
+          "id": "cheek-subtle",
+          "zh": "低颧骨",
+          "en": "Subtle cheekbones",
+          "concept": "颧骨体平缓内收、几乎不向外或向前突出，面颊由平滑软组织自然包裹的柔和骨相。",
+          "visualEffect": "面中线条流畅无凹凸起伏，灯光下过渡如丝顺滑，显得温柔乖巧、清甜减龄且极具亲和力。"
+        },
+        {
+          "id": "cheek-moderate",
+          "zh": "中等颧骨",
+          "en": "Moderate cheekbones",
+          "concept": "颧骨适度微隆、恰能承托苹果肌并保持面颊线条流畅的均衡中庭骨骼支撑。",
+          "visualEffect": "在侧光下形成恰到好处的微弱受光面与柔和投影，兼具饱满气色与克制的立体结构美。"
+        },
+        {
+          "id": "cheek-prominent",
+          "zh": "高颧骨",
+          "en": "Prominent cheekbones",
+          "concept": "颧骨与颧弓明显向前外侧隆起、在眼下形成饱满骨点且其下脸颊微显凹陷的强骨相特征。",
+          "visualEffect": "强烈的受光高光点与颧下深邃暗面形成鲜明雕塑感，塑造出高级冷艳、成熟硬朗的银幕面孔。"
+        }
+      ]
+    },
+    {
+      "id": "skin_features",
+      "name": {
+        "zh": "皮肤特征",
+        "en": "Skin Features"
+      },
+      "layer": "content",
+      "categoryId": "l1-face-design",
+      "type": "M",
+      "applicableScopes": [
+        "skin",
+        "face",
+        "body",
+        "character"
+      ],
+      "defaultScope": "skin",
+      "entries": [
+        {
+          "id": "skin-freckles",
+          "zh": "雀斑",
+          "en": "Freckles",
+          "concept": "零星散落于鼻梁与双颊颧骨上的浅褐色细小色素斑点，多由日晒或遗传形成的天然肤质印记。",
+          "visualEffect": "打破光滑皮肤的单调塑料感，赋予人物扑面而来的阳光自然气息、俏皮灵动与真实生活温度。"
+        },
+        {
+          "id": "skin-beauty-marks",
+          "zh": "痣",
+          "en": "Beauty marks",
+          "concept": "点缀于眼角、鼻侧、唇周或面颊等处的单个或少量深色色素点，常作为角色标志性外观锚点。",
+          "visualEffect": "宛若面部构图中的精妙点睛之笔，瞬间强化角色独特记忆点，增添妩媚、知性或神秘个人魅力。"
+        },
+        {
+          "id": "skin-wrinkles",
+          "zh": "皱纹",
+          "en": "Wrinkles",
+          "concept": "因年龄增长、日晒或长期表情牵拉在额头、眼尾、法令处形成的沟壑状皮肤折痕与细纹。",
+          "visualEffect": "光影掠过细密沟壑产生丰富的质感对比，直观刻画出岁月沉淀、真实情绪张力与沧桑故事感。"
+        },
+        {
+          "id": "skin-scars",
+          "zh": "疤痕",
+          "en": "Scars",
+          "concept": "皮肤创伤愈合后留下的线性凹陷、微隆增生或色素差异印记，是极具叙事性的身体经历符号。",
+          "visualEffect": "打破面部完整对称秩序，瞬间赋予角色战损经历、硬核反差与神秘过往，极大增强戏剧张力。"
+        },
+        {
+          "id": "skin-visible-pores",
+          "zh": "可见毛孔",
+          "en": "Visible pores",
+          "concept": "近景或特写下真实呈现于鼻翼、面颊与额头的微细皮肤凹孔、绒毛及皮脂漫反射微纹理。",
+          "visualEffect": "彻底消除磨皮失真感，在侧光下展现细腻真实的电影级皮肤触感，大幅提升写实渲染可信度。"
+        },
+        {
+          "id": "skin-rosy",
+          "zh": "红润肌肤",
+          "en": "Rosy skin",
+          "concept": "皮下微血管充盈、在双颊、鼻尖与耳廓透出温暖粉红血色的健康次表面散射肤色状态。",
+          "visualEffect": "肌肤仿佛由内而外透出鲜活暖意，直观传达年轻健康、微醺害羞、运动发热或寒风拂面的生动感。"
+        }
+      ]
+    }
+  ]
+}
