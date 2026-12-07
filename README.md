@@ -1,70 +1,72 @@
 # Visual Prompt Studio
 
-一个 **Local-First、模型无关** 的统一视觉艺术提示词工作台。  
-将二维绘画、平面图形、版画印刷、三维 CG、实体雕塑、摄影艺术与角色/服装/环境设计整合为一套结构化的视觉参数系统，兼顾**精准创作、艺术概念学习与可控变量研究**。
+**English** | [简体中文](./README.zh-CN.md)
 
-> 无需登录、无后端服务、零外部 API 依赖，打开浏览器即可离线完整运行。
+A **local-first, model-agnostic** visual art prompt workbench.  
+Unifies 2D painting, graphic art, printmaking, 3D CG, physical sculpture, photography, and character/garment/environment design into a structured visual parameter system—built for **precise creation, art learning, and controlled visual experimentation**.
 
----
-
-## 核心功能
-
-- **渐进式双模式工作台**：默认提供简洁的「快捷工作台」（8 大核心模块 + 7 套创作场景工作空间），日常创作几步即可完成；需要精细控制时一键切入「专业研究模式」，访问全部 222 个正交控制维度与 1,565 条中英文视觉术语。
-- **跨作用域精细绑定**：支持将不同表现媒介与材质绑定至不同实体区域（例如：`角色皮肤 → 釉面陶瓷`、`服装 → 亚麻`、`配饰 → 拉丝金属`、`主体 → 超写实三维`、`背景 → 印象派油画`），并支持自定义作用域节点。
-- **模块化预设 & 随机灵感旋钮**：支持全局或局部作用域叠加风格预设（带实时差异预览与锁定保护）；内置三档发散度的「随机灵感」旋钮与单模块局部摇骰，自动避让硬冲突并保留已锁定参数。
-- **文本提示词反解析导入**：直接粘贴现有中英文混合提示词（支持权重、作用域前缀与负向排除区），纯本地拆解为主体描述与可编辑的系统词条。
-- **确定性多格式编译 & 艺术概念学习**：支持 4 种格式（关键词 / 结构化 / 自然语言 / JSON）× 4 种语言（中文 / English / 中英双语 / 中文主体+英文术语）；全部 1,565 个词条均配备人工撰写的艺术概念解释与预期视觉效果。
+> No login, no backend, zero external API calls. Runs completely offline in your browser.
 
 ---
 
-## 快速开始
+## Key Features
 
-需要 Node.js 18+。
+- **Progressive Dual-Mode Workbench**: Starts in a calm **Quick Workbench** (8 core modules + 7 creation workspaces) for effortless daily creation; switch to **Pro Research Mode** in one click to access all 222 orthogonal control dimensions and 1,565 curated bilingual visual art terms.
+- **Scoped Cross-Media Control**: Bind distinct media and materials to separate regions of an entity scope tree (e.g., `skin → glazed ceramic`, `outfit → linen`, `accessories → brushed metal`, `subject → hyperrealistic 3D`, `background → Impressionist oil painting`), with support for custom scopes.
+- **Modular Style Presets & Inspiration Randomizer**: Apply presets globally or locally to specific scopes with live diff previews and locked-parameter protection; use the 3-level **Inspiration Randomizer** (`Coherent` / `Balanced` / `Wild`) or per-module dice to explore conflict-free combinations while preserving locked choices.
+- **Local Prompt Reverse-Parser**: Paste existing Chinese, English, or mixed prompts (with weights, scope prefixes, and negative clauses) to automatically split free-text subjects and match structured lexicon entries—100% locally.
+- **Deterministic Multi-Format Compiler & Built-in Art Glossary**: Compiles deterministically into 4 formats (`Keywords`, `Structured`, `Natural Language`, `JSON`) × 4 languages (`ZH`, `EN`, `Bilingual`, `ZH Subject + EN Terms`). All 1,565 entries include hand-authored art concept explanations and expected visual effects.
+
+---
+
+## Quick Start
+
+Requires Node.js 18+.
 
 ```bash
-# 安装依赖
+# Install dependencies
 npm install
 
-# 启动本地开发服务器
+# Start local dev server
 npm run dev
 ```
 
-### 常用命令
+### Common Commands
 
 ```bash
-npm run typecheck           # 严格 TypeScript 类型检查
-npm test                    # 运行自动化测试（41 项）
-npm run build               # 生产环境构建
+npm run typecheck           # Strict TypeScript check
+npm test                    # Run automated test suite (41 tests)
+npm run build               # Production build
 
-# 本地词库 CLI（纯 JSON 知识资产管理）
-npm run lexicon -- stats            # 查看词库分层与粒度统计
-npm run lexicon -- find 赛璐璐       # 跨文件快速定位词条所在 JSON 与维度
-npm run lexicon -- validate         # 校验全部 JSON 结构与引用完整性
-npm run lexicon -- export-csv       # 导出 UTF-8 CSV 供 Excel / Numbers 审校
+# Local pure-JSON lexicon CLI
+npm run lexicon -- stats            # View layer & granularity statistics
+npm run lexicon -- find cel         # Search across all JSON lexicon files
+npm run lexicon -- validate         # Validate JSON schema & referential integrity
+npm run lexicon -- export-csv       # Export UTF-8 CSV for Excel / Numbers review
 ```
 
 ---
 
-## 项目结构
+## Project Structure
 
 ```text
 visual-prompt-studio/
-├── data/lexicon/        # 纯 JSON 词库知识资产（9 个模块 + categories.json + JSON Schema）
-├── scripts/             # 本地词库检索、校验与导出 CLI 工具
+├── data/lexicon/        # Pure JSON lexicon assets (9 modules + categories.json + JSON Schema)
+├── scripts/             # Zero-dependency lexicon search, validation & CSV export CLI
 ├── src/
-│   ├── domain/          # 领域类型、Zod Schema、实体树作用域模型
-│   ├── lexicon/         # JSON 词库加载器、旧版 ID 兼容映射、索引检索
-│   ├── interaction/     # 交互视图配置层（快捷模块、工作空间、动态优先级、模块预设）
-│   ├── engine/          # 规则校验引擎、确定性编译引擎、提示词反解析器、随机灵感引擎
-│   ├── storage/         # IndexedDB 本地持久化与版本化 JSON 导入/导出
-│   ├── store/           # Zustand 状态管理（含配置级撤销/重做）
-│   └── components/      # 快捷工作台、专业模式与各类非阻塞抽屉/弹窗
-└── docs/                # 系统架构方案与词库维护规范
+│   ├── domain/          # Domain types, Zod schemas & entity scope tree model
+│   ├── lexicon/         # JSON lexicon loader, legacy v1.x migration & search registry
+│   ├── interaction/     # Progressive view config (quick modules, workspaces, priority, modular presets)
+│   ├── engine/          # Declarative rules engine, deterministic compiler, prompt parser & randomizer
+│   ├── storage/         # IndexedDB persistence & versioned JSON import/export
+│   ├── store/           # Zustand state store with config-level undo/redo
+│   └── components/      # Quick Workbench, Pro Mode & non-blocking drawers/modals
+└── docs/                # System architecture & lexicon authoring guide
 ```
 
 ---
 
-## 文档导航
+## Documentation
 
-- **系统架构与设计方案**：[docs/ARCHITECTURE.md](./docs/ARCHITECTURE.md)（五层参数体系、知识层与交互层解耦设计、冲突检测与编译管线）
-- **词库结构与维护指南**：[docs/LEXICON_GUIDE.md](./docs/LEXICON_GUIDE.md)（纯 JSON 编写规范、维度类型说明与质量门禁）
+- **Architecture & Design Spec**: [docs/ARCHITECTURE.md](./docs/ARCHITECTURE.md)
+- **Lexicon Authoring & Governance Guide**: [docs/LEXICON_GUIDE.md](./docs/LEXICON_GUIDE.md)
