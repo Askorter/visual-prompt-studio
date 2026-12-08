@@ -288,6 +288,70 @@ export const RightInspector: React.FC = () => {
                 </button>
               </div>
 
+              {/* Quick layered sub-scope presets */}
+              <div className="pt-1.5 border-t border-zinc-800/90 space-y-1.5">
+                <div className="flex items-center justify-between">
+                  <span className="text-[10px] text-zinc-400">快捷分层子作用域（精准绑色/材质）</span>
+                  <button
+                    type="button"
+                    onClick={() => {
+                      const outfitPresets = [
+                        { zh: '外套', en: 'outerwear', parentId: 'outfit' },
+                        { zh: '上装', en: 'top', parentId: 'outfit' },
+                        { zh: '下装', en: 'bottom', parentId: 'outfit' },
+                        { zh: '鞋袜', en: 'footwear and hosiery', parentId: 'outfit' },
+                      ];
+                      let added = 0;
+                      for (const p of outfitPresets) {
+                        const exists = config.scopes.some(
+                          (s) => s.parentId === p.parentId && s.name.zh === p.zh,
+                        );
+                        if (!exists) {
+                          addCustomScope(p.zh, p.en, p.parentId);
+                          added++;
+                        }
+                      }
+                      if (added > 0) {
+                        notify('success', `已添加 ${added} 个穿搭分层子作用域`);
+                      }
+                    }}
+                    className="text-[10px] text-indigo-400 hover:text-indigo-300 cursor-pointer"
+                  >
+                    + 一键全套穿搭分层
+                  </button>
+                </div>
+                <div className="flex flex-wrap gap-1">
+                  {[
+                    { zh: '外套', en: 'outerwear', parentId: 'outfit' },
+                    { zh: '上装', en: 'top', parentId: 'outfit' },
+                    { zh: '下装', en: 'bottom', parentId: 'outfit' },
+                    { zh: '鞋袜', en: 'footwear and hosiery', parentId: 'outfit' },
+                    { zh: '第二主体', en: 'second subject', parentId: 'global' },
+                  ].map((preset) => {
+                    const exists = config.scopes.some(
+                      (s) => s.parentId === preset.parentId && s.name.zh === preset.zh,
+                    );
+                    return (
+                      <button
+                        key={`${preset.parentId}:${preset.zh}`}
+                        type="button"
+                        disabled={exists}
+                        onClick={() => {
+                          addCustomScope(preset.zh, preset.en, preset.parentId);
+                        }}
+                        className={`text-[10px] px-1.5 py-0.5 rounded border transition-colors ${
+                          exists
+                            ? 'bg-zinc-900 border-zinc-800 text-zinc-600 cursor-default'
+                            : 'bg-zinc-950 border-zinc-800 text-zinc-300 hover:border-indigo-500/60 hover:text-indigo-200 cursor-pointer'
+                        }`}
+                      >
+                        {exists ? `✓ ${preset.zh}` : `+ ${preset.zh}`}
+                      </button>
+                    );
+                  })}
+                </div>
+              </div>
+
               {/* Existing custom scopes list */}
               {config.scopes.some((s) => !s.builtIn) && (
                 <div className="pt-1 border-t border-zinc-800 flex flex-wrap gap-1">

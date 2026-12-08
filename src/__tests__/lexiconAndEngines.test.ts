@@ -351,6 +351,249 @@ describe('Acceptance Scenario 6: Deterministic Compilation & Immutability across
 
     expect(JSON.stringify(preset)).toBe(snapshotBefore);
   });
+
+  it('groups same-scope parameters under a single scope prefix across layers in keywords and structured modes', () => {
+    const cfg = createEmptyPromptConfig();
+    cfg.content.subject = '一位年轻清秀的欧洲少女';
+    cfg.content.negativeFreeText = ['水印'];
+    cfg.parameters = [
+      // L1 face
+      {
+        uid: 'eye-almond@face',
+        entryId: 'eye-almond',
+        scopeId: 'face',
+        intensity: 'normal',
+        polarity: 'positive',
+        locked: false,
+        addedAt: 1,
+      },
+      {
+        uid: 'face-heart@face',
+        entryId: 'face-heart',
+        scopeId: 'face',
+        intensity: 'normal',
+        polarity: 'positive',
+        locked: false,
+        addedAt: 2,
+      },
+      // L1 hair + L5 hair color (different layers, same scope!)
+      {
+        uid: 'hair-curly@hair',
+        entryId: 'hair-curly',
+        scopeId: 'hair',
+        intensity: 'normal',
+        polarity: 'positive',
+        locked: false,
+        addedAt: 3,
+      },
+      {
+        uid: 'color-brown@hair',
+        entryId: 'color-brown',
+        scopeId: 'hair',
+        intensity: 'strong',
+        polarity: 'positive',
+        locked: false,
+        addedAt: 4,
+      },
+      // L1 accessories + L5 accessories color
+      {
+        uid: 'acc-tie@accessories',
+        entryId: 'acc-tie',
+        scopeId: 'accessories',
+        intensity: 'normal',
+        polarity: 'positive',
+        locked: false,
+        addedAt: 5,
+      },
+      {
+        uid: 'color-red@accessories',
+        entryId: 'color-red',
+        scopeId: 'accessories',
+        intensity: 'normal',
+        polarity: 'positive',
+        locked: false,
+        addedAt: 6,
+      },
+      // Global item stays unprefixed
+      {
+        uid: 'scheme-cinematic@global',
+        entryId: 'scheme-cinematic',
+        scopeId: 'global',
+        intensity: 'normal',
+        polarity: 'positive',
+        locked: false,
+        addedAt: 7,
+      },
+      // Scoped negatives also group cleanly
+      {
+        uid: 'face-square@face#neg',
+        entryId: 'face-square',
+        scopeId: 'face',
+        intensity: 'normal',
+        polarity: 'negative',
+        locked: false,
+        addedAt: 8,
+      },
+      {
+        uid: 'face-round@face#neg',
+        entryId: 'face-round',
+        scopeId: 'face',
+        intensity: 'normal',
+        polarity: 'negative',
+        locked: false,
+        addedAt: 9,
+      },
+    ];
+
+    const kwZh = compilePrompt(cfg, defaultLexicon, {
+      format: 'keywords',
+      language: 'zh',
+      includeWeights: true,
+    });
+    // Each scope prefix appears ONCE in positiveText, collecting cross-layer terms together
+    expect(kwZh.positiveText.match(/角色面部：/g)).toHaveLength(1);
+    expect(kwZh.positiveText.match(/角色头发：/g)).toHaveLength(1);
+    expect(kwZh.positiveText.match(/配饰：/g)).toHaveLength(1);
+    expect(kwZh.positiveText).toContain('角色面部：杏仁眼、心形脸');
+    expect(kwZh.positiveText).toContain('角色头发：卷发、(棕色:1.25)');
+    expect(kwZh.positiveText).toContain('配饰：领带、红色');
+    // Grouped negatives separated unambiguously from free-text negatives
+    expect(kwZh.negativeText).toContain('角色面部：');
+    expect(kwZh.negativeText).toContain('；水印');
+
+    const kwEn = compilePrompt(cfg, defaultLexicon, {
+      format: 'keywords',
+      language: 'en',
+      includeWeights: true,
+    });
+    expect(kwEn.positiveText.match(/character face:/gi)).toHaveLength(1);
+    expect(kwEn.positiveText.match(/character hair:/gi)).toHaveLength(1);
+    expect(kwEn.positiveText.match(/accessories:/gi)).toHaveLength(1);
+    expect(kwEn.positiveText).toContain('; ');
+    expect(kwEn.negativeText).toContain('; 水印');
+
+    const structZh = compilePrompt(cfg, defaultLexicon, {
+      format: 'structured',
+      language: 'zh',
+      includeWeights: true,
+    });
+    expect(structZh.positiveText.match(/角色面部：/g)).toHaveLength(1);
+    expect(structZh.positiveText).toContain('角色头发：卷发、(棕色:1.25)');
+  });
+
+  it('supports skin_tone, facial_makeup, @eyes scope binding, and multi-hue color combinations on the same scope with zero errors', () => {
+    const cfg = createEmptyPromptConfig();
+    expect(cfg.scopes.some((s) => s.id === 'eyes' && s.parentId === 'face')).toBe(true);
+
+    cfg.parameters = [
+      {
+        uid: 'skin-tone-porcelain@skin',
+        entryId: 'skin-tone-porcelain',
+        scopeId: 'skin',
+        intensity: 'normal',
+        polarity: 'positive',
+        locked: false,
+        addedAt: 1,
+      },
+      {
+        uid: 'makeup-red-lip@face',
+        entryId: 'makeup-red-lip',
+        scopeId: 'face',
+        intensity: 'normal',
+        polarity: 'positive',
+        locked: false,
+        addedAt: 2,
+      },
+      {
+        uid: 'makeup-smoky-eyes@face',
+        entryId: 'makeup-smoky-eyes',
+        scopeId: 'face',
+        intensity: 'normal',
+        polarity: 'positive',
+        locked: false,
+        addedAt: 3,
+      },
+      {
+        uid: 'color-chestnut@eyes',
+        entryId: 'color-chestnut',
+        scopeId: 'eyes',
+        intensity: 'normal',
+        polarity: 'positive',
+        locked: false,
+        addedAt: 4,
+      },
+      {
+        uid: 'hair-bob@hair',
+        entryId: 'hair-bob',
+        scopeId: 'hair',
+        intensity: 'normal',
+        polarity: 'positive',
+        locked: false,
+        addedAt: 5,
+      },
+      {
+        uid: 'acc-tie@accessories',
+        entryId: 'acc-tie',
+        scopeId: 'accessories',
+        intensity: 'normal',
+        polarity: 'positive',
+        locked: false,
+        addedAt: 6,
+      },
+      {
+        uid: 'color-crimson@accessories',
+        entryId: 'color-crimson',
+        scopeId: 'accessories',
+        intensity: 'normal',
+        polarity: 'positive',
+        locked: false,
+        addedAt: 7,
+      },
+      {
+        uid: 'color-gold@accessories',
+        entryId: 'color-gold',
+        scopeId: 'accessories',
+        intensity: 'normal',
+        polarity: 'positive',
+        locked: false,
+        addedAt: 8,
+      },
+      {
+        uid: 'acc-harness-holster@accessories',
+        entryId: 'acc-harness-holster',
+        scopeId: 'accessories',
+        intensity: 'normal',
+        polarity: 'positive',
+        locked: false,
+        addedAt: 9,
+      },
+      {
+        uid: 'close-open-front@outfit',
+        entryId: 'close-open-front',
+        scopeId: 'outfit',
+        intensity: 'normal',
+        polarity: 'positive',
+        locked: false,
+        addedAt: 10,
+      },
+    ];
+
+    const report = validatePromptConfig(cfg, defaultLexicon);
+    expect(report.counts.error).toBe(0);
+    expect(report.counts.warning).toBe(0);
+
+    const compiled = compilePrompt(cfg, defaultLexicon, {
+      format: 'keywords',
+      language: 'zh',
+    });
+    expect(compiled.positiveText).toContain('角色眼眸：暖栗棕色');
+    expect(compiled.positiveText).toContain('角色皮肤：瓷白冷白肤色');
+    expect(compiled.positiveText).toContain('角色面部：哑光正红唇妆、烟熏眼妆');
+    expect(compiled.positiveText).toContain('配饰：');
+    expect(compiled.positiveText).toContain('酒红深红');
+    expect(compiled.positiveText).toContain('金色');
+    expect(compiled.positiveText).toContain('服装：前襟敞开穿着');
+  });
 });
 
 describe('Acceptance Scenario 7: Negative Exclusions & Intensity Weights across All Modes', () => {

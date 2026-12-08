@@ -30,6 +30,7 @@ export type BuiltinScopeId =
   | 'subject'
   | 'character'
   | 'face'
+  | 'eyes'
   | 'skin'
   | 'hair'
   | 'body'

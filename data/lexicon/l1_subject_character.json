@@ -698,6 +698,66 @@
           "en": "Undercut",
           "concept": "将耳周及后颈下半部头发推剪极短甚至渐层剃薄，同时保留头顶较长发量的断层对比结构。",
           "visualEffect": "上长下短形成犀利干脆的视觉反差，侧面轮廓极度利落现代，洋溢街头酷感、叛逆与硬朗个性。"
+        },
+        {
+          "id": "hair-bob",
+          "zh": "波波头",
+          "en": "Bob cut",
+          "aliases": [
+            "波波头短发",
+            "齐下巴短发",
+            "bob"
+          ],
+          "concept": "发尾沿耳下至下颌线利落平齐或微内扣修剪的经典短发轮廓，贴合下颌转折包覆两侧脸颊。",
+          "visualEffect": "干脆利落的几何短发框架凸显颈线与五官辨识度，兼顾摩登干练、冷艳特工感与法式复古韵味。",
+          "tier": "quick"
+        },
+        {
+          "id": "hair-pixie",
+          "zh": "精灵短发",
+          "en": "Pixie cut",
+          "aliases": [
+            "超短碎发",
+            "pixie"
+          ],
+          "concept": "贴合后脑与耳际大幅剪短、仅在头顶与额前保留轻盈碎发层次的精巧超短发剪裁。",
+          "visualEffect": "彻底释放耳廓、天鹅颈与精致眉眼比例，散发灵动俏皮、中性飒爽与复古银幕精灵气质。"
+        },
+        {
+          "id": "hair-half-up",
+          "zh": "半扎发",
+          "en": "Half-up hairstyle",
+          "aliases": [
+            "公主头",
+            "半马尾",
+            "half-up"
+          ],
+          "concept": "将头顶与双耳上方半数发束向后拢起束扎或编系，下半部发丝依然自然披垂肩背的复合结构。",
+          "visualEffect": "上半部利落显露眉眼与耳饰，下半部保留长发垂坠柔美，兼具端庄古典与温婉灵动层次。",
+          "tier": "quick"
+        },
+        {
+          "id": "hair-hime-cut",
+          "zh": "公主切",
+          "en": "Hime cut",
+          "aliases": [
+            "姬发式",
+            "hime cut"
+          ],
+          "concept": "源自日本平安时代贵族的阶梯断层剪裁，双颊两侧保留齐平下颌的厚实切面发片，后发维持笔直长发。",
+          "visualEffect": "锐利对称的颊侧垂直切块强力收缩脸宽，赋予角色极高辨识度的古典幽玄、冷艳华丽或二次元魅惑感。"
+        },
+        {
+          "id": "hair-wolf-cut",
+          "zh": "狼尾剪发",
+          "en": "Wolf cut",
+          "aliases": [
+            "鲻鱼头",
+            "wolf cut",
+            "mullet"
+          ],
+          "concept": "顶部与头侧打薄高层次制造蓬松毛躁体量、后颈刻意留长形成细碎拖尾的现代复古层次短中发。",
+          "visualEffect": "张扬凌乱的发梢动势与轻盈发尾极具摇滚不羁张力，散发前卫中性、街头酷飒与反叛野性气息。"
         }
       ]
     },
@@ -1310,6 +1370,227 @@
           "en": "Rosy skin",
           "concept": "皮下微血管充盈、在双颊、鼻尖与耳廓透出温暖粉红血色的健康次表面散射肤色状态。",
           "visualEffect": "肌肤仿佛由内而外透出鲜活暖意，直观传达年轻健康、微醺害羞、运动发热或寒风拂面的生动感。"
+        }
+      ]
+    },
+    {
+      "id": "skin_tone",
+      "name": {
+        "zh": "肤色基调",
+        "en": "Skin Tone"
+      },
+      "layer": "content",
+      "categoryId": "l1-face-design",
+      "type": "S",
+      "applicableScopes": [
+        "skin",
+        "face",
+        "body",
+        "character"
+      ],
+      "defaultScope": "skin",
+      "description": "人物皮肤整体的明度深浅与冷暖色相基调，独立于雀斑、疤痕等局部皮肤特征",
+      "entries": [
+        {
+          "id": "skin-tone-porcelain",
+          "zh": "瓷白冷白肤色",
+          "en": "Porcelain fair skin",
+          "aliases": [
+            "冷白皮",
+            "瓷白肌肤"
+          ],
+          "concept": "极高明度且带微弱冷粉或冷象牙基调的细腻瓷白肤色，对高光反射纯净清透。",
+          "visualEffect": "在暗调或红黑撞色造型中形成极高反差焦点，烘托冷艳孤傲、古典雕塑感或高贵疏离气质。",
+          "tier": "quick"
+        },
+        {
+          "id": "skin-tone-fair",
+          "zh": "自然白皙肤色",
+          "en": "Fair skin",
+          "aliases": [
+            "白皙肌肤"
+          ],
+          "concept": "明度偏高、色温温和均衡的自然浅肤色，在柔和漫射光下透出清净柔和的肤质通透感。",
+          "visualEffect": "呈现清新明净、自然不失血色的优雅质感，适配广泛写实肖像与古典学院系角色塑造。",
+          "tier": "quick"
+        },
+        {
+          "id": "skin-tone-light-warm",
+          "zh": "暖米自然肤色",
+          "en": "Light warm skin",
+          "aliases": [
+            "自然黄调肤色",
+            "浅暖肤色"
+          ],
+          "concept": "带有柔和米黄与微桃暖调的中浅明度自然肤色，常见于东亚与暖调肌肤群体。",
+          "visualEffect": "在暖阳或电影胶片调色下显得温润贴近真实生活，消解惨白感并带来沉静细腻的亲和力。"
+        },
+        {
+          "id": "skin-tone-olive",
+          "zh": "橄榄肤色",
+          "en": "Olive skin",
+          "aliases": [
+            "橄榄皮",
+            "地中海肤色"
+          ],
+          "concept": "中等明度中潜藏微妙灰绿与暖金底调的复合肤色，常见于地中海、中东与拉美族群。",
+          "visualEffect": "在侧光与阴影过渡中呈现深邃沉稳的雕塑层次，自带异域风情、成熟大气与冷峻电影感。"
+        },
+        {
+          "id": "skin-tone-tan",
+          "zh": "小麦蜜糖肤色",
+          "en": "Sun-kissed tan skin",
+          "aliases": [
+            "小麦色肌肤",
+            "健康麦色"
+          ],
+          "concept": "经阳光日晒形成饱满金棕与暖蜜糖光泽的中等偏深健康肤色，体表暖高光鲜明。",
+          "visualEffect": "散发充沛的户外运动活力、夏日度假松弛感与明朗健美张力，肌肉与肩锁骨转折尤为立体。",
+          "tier": "quick"
+        },
+        {
+          "id": "skin-tone-warm-brown",
+          "zh": "暖棕肤色",
+          "en": "Warm brown skin",
+          "aliases": [
+            "古铜肤色",
+            "棕色肌肤"
+          ],
+          "concept": "富含焦糖、红棕与深金暖底调的中深棕色肤色，受光面易于浮现温润丝缎般的高光带。",
+          "visualEffect": "赋予人物厚重扎实的立体体积与浓郁温暖光泽，与金色、象牙白及大地色服饰相得益彰。"
+        },
+        {
+          "id": "skin-tone-deep",
+          "zh": "深棕黝黑肤色",
+          "en": "Deep dark skin",
+          "aliases": [
+            "深黑肤色",
+            "黑檀肌肤"
+          ],
+          "concept": "低明度、高饱和深棕至黑檀木色调的深邃肤色，在逆光与轮廓光下形成锐利丝滑的高光勾边。",
+          "visualEffect": "在明暗雕琢中展现极富震撼力的青铜雕塑感与高贵气场，让眼神与亮色服饰成为强烈视觉重心。"
+        }
+      ]
+    },
+    {
+      "id": "facial_makeup",
+      "name": {
+        "zh": "面部妆容",
+        "en": "Facial Makeup"
+      },
+      "layer": "content",
+      "categoryId": "l1-face-design",
+      "type": "M",
+      "applicableScopes": [
+        "face",
+        "skin",
+        "character"
+      ],
+      "defaultScope": "face",
+      "description": "眼唇颊部的彩妆风格或战损污迹修饰，用于精准区分角色气质、年龄感与叙事语境",
+      "entries": [
+        {
+          "id": "makeup-bare",
+          "zh": "素颜无妆",
+          "en": "Bare no-makeup look",
+          "aliases": [
+            "素颜",
+            "裸脸"
+          ],
+          "concept": "完全不施加粉底、眼影与唇彩修饰的纯原生面部状态，如实保留肤色不均、原生唇色与眉眼质感。",
+          "visualEffect": "彻底剥离人工精致滤镜，强化纪实电影感、青涩学生气、质朴自然或硬核写实可信度。",
+          "tier": "quick"
+        },
+        {
+          "id": "makeup-natural",
+          "zh": "清透自然妆",
+          "en": "Natural subtle makeup",
+          "aliases": [
+            "伪素颜",
+            "淡妆"
+          ],
+          "concept": "以轻薄均匀肤质、柔和原生眉流与低饱和豆沙/裸粉唇色构成的克制日常修饰妆容。",
+          "visualEffect": "不动声色地提亮气色与五官立体度而不显妆感厚重，传递清新知性、温婉得体的自然美感。",
+          "tier": "quick"
+        },
+        {
+          "id": "makeup-red-lip",
+          "zh": "哑光正红唇妆",
+          "en": "Matte red lipstick",
+          "aliases": [
+            "红唇",
+            "复古红唇"
+          ],
+          "concept": "以高显色度丝绒哑光正红色精准勾勒饱满唇峰与利落唇线，通常配以克制净透底妆突出双唇焦点。",
+          "visualEffect": "瞬间确立摩登复古、冷艳特工或银幕名伶气场，一抹红唇成为整张面孔极具杀伤力的视觉重音。",
+          "tier": "quick"
+        },
+        {
+          "id": "makeup-dark-lip",
+          "zh": "暗红浆果唇妆",
+          "en": "Deep berry dark lipstick",
+          "aliases": [
+            "酒红唇",
+            "暗红唇妆"
+          ],
+          "concept": "选用低明度酒红、梅子紫或深浆果色泽覆盖唇部，营造浓郁深沉且略带神秘冷感的唇妆层次。",
+          "visualEffect": "大幅拉升成熟度与危险疏离感，完美呼应秋冬暗黑、哥特华丽或成熟御姐角色定位。"
+        },
+        {
+          "id": "makeup-smoky-eyes",
+          "zh": "烟熏眼妆",
+          "en": "Smoky eye makeup",
+          "aliases": [
+            "小烟熏",
+            "深邃眼妆"
+          ],
+          "concept": "以炭黑、深灰或深棕眼影沿睫毛根部向外柔和晕染出渐变暗影，加深眼窝轮廓并隐去甜腻感。",
+          "visualEffect": "令眼神变得深邃犀利、冷峻迷离且富有电影压迫感，显著强化熟龄气场与暗黑戏剧张力。",
+          "tier": "quick"
+        },
+        {
+          "id": "makeup-winged-liner",
+          "zh": "锐利上扬眼线",
+          "en": "Sharp winged eyeliner",
+          "aliases": [
+            "猫眼妆",
+            "上挑眼线"
+          ],
+          "concept": "沿上睫毛根部精细描画并在外眼角顺势拉出尖锐上挑尾锋的黑色眼线修饰。",
+          "visualEffect": "显著拉长并提拉眼型走向，为目光注入精明果敢、妩媚锋利或复古时尚大片般的锐度。"
+        },
+        {
+          "id": "makeup-gothic",
+          "zh": "哥特暗黑妆容",
+          "en": "Gothic dark makeup",
+          "aliases": [
+            "暗黑妆",
+            "哥特妆"
+          ],
+          "concept": "以苍白高反差底妆结合浓重深黑眼廓晕染与黑紫/暗血红唇色打造的强烈哥特视觉妆容。",
+          "visualEffect": "赋予面孔浓郁的神秘颓废、暗夜华丽与反叛亚文化戏剧性，极具舞台与暗黑幻想辨识度。"
+        },
+        {
+          "id": "makeup-dewy-glow",
+          "zh": "水光清透妆感",
+          "en": "Dewy luminous makeup",
+          "aliases": [
+            "水光肌妆",
+            "清透光泽妆"
+          ],
+          "concept": "在颧骨、鼻梁与唇峰保留细腻水润高光反射与轻透腮红过渡的现代高光通透妆效。",
+          "visualEffect": "皮肤宛若浸润晨露般饱满弹润，在柔光与逆光下泛起细腻玻璃光泽，尽显时尚轻盈质感。"
+        },
+        {
+          "id": "makeup-grime-battle",
+          "zh": "战损污渍妆效",
+          "en": "Battle-worn grime and smudges",
+          "aliases": [
+            "战损妆",
+            "灰尘污迹"
+          ],
+          "concept": "在脸颊、额角与鼻梁散布烟灰尘土、汗湿痕迹与细微擦伤血痕的影视特效级写实风尘面容。",
+          "visualEffect": "瞬间打破棚拍洁净感并注入强烈生存叙事与危机临场感，常见于废土、战争与生存恐怖题材。"
         }
       ]
     }

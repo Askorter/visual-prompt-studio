@@ -305,6 +305,27 @@ describe('Progressive Interaction Architecture (Requirements 1–9)', () => {
     expect(negCyber?.polarity).toBe('negative');
     expect(parsedComplex.negativeFreeTexts).toEqual(['杂乱水印']);
 
+    // 2b. Grouped scoped keywords round-trip (both zh and en preserve scope across every grouped item)
+    const groupedZh =
+      '一位年轻少女，角色面部：杏仁眼、心形脸，角色头发：卷发、(棕色:1.25)，配饰：领带、红色\n排除项: 角色面部：方形脸、圆形脸；水印';
+    const parsedGroupedZh = parseRawPrompt(groupedZh, defaultLexicon, store.getState().config.scopes);
+    expect(parsedGroupedZh.subjectText).toBe('一位年轻少女');
+    expect(parsedGroupedZh.matchedParams.find((m) => m.entry.id === 'face-heart')?.scopeId).toBe('face');
+    expect(parsedGroupedZh.matchedParams.find((m) => m.entry.id === 'color-brown')?.scopeId).toBe('hair');
+    expect(parsedGroupedZh.matchedParams.find((m) => m.entry.id === 'color-brown')?.intensity).toBe('strong');
+    expect(parsedGroupedZh.matchedParams.find((m) => m.entry.id === 'color-red')?.scopeId).toBe('accessories');
+    expect(
+      parsedGroupedZh.matchedParams.find((m) => m.entry.id === 'face-round' && m.polarity === 'negative')?.scopeId,
+    ).toBe('face');
+    expect(parsedGroupedZh.negativeFreeTexts).toEqual(['水印']);
+
+    const groupedEn =
+      'A young girl; Character Hair: Curly hair, (Brown:1.25); Accessories: Tie, Red; Cinematic lighting';
+    const parsedGroupedEn = parseRawPrompt(groupedEn, defaultLexicon, store.getState().config.scopes);
+    expect(parsedGroupedEn.matchedParams.find((m) => m.entry.id === 'color-brown')?.scopeId).toBe('hair');
+    expect(parsedGroupedEn.matchedParams.find((m) => m.entry.id === 'color-red')?.scopeId).toBe('accessories');
+    expect(parsedGroupedEn.matchedParams.find((m) => m.entry.id === 'scheme-cinematic')?.scopeId).toBe('global');
+
     // 3. Import into store + single-step undo
     store.getState().applyParsedPromptImport({
       mode: 'replace',

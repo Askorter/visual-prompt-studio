@@ -122,9 +122,11 @@ export const WORKBENCH_MODULES: WorkbenchModuleConfig[] = [
       'garment_shortcut',
       'base_posture',
       'facial_emotion',
+      'skin_tone',
+      'facial_makeup',
+      'hairstyle_structure',
       'environment_type',
       'time_of_day',
-      'hairstyle_structure',
     ],
     curatedEntryIds: [
       'comp-fitted-suit',

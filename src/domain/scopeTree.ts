@@ -132,6 +132,14 @@ export function createDefaultScopeTree(): ScopeNode[] {
       compileLabel: { zh: '角色面部', en: 'character face' },
     },
     {
+      id: 'eyes',
+      name: { zh: '眼眸/虹膜', en: 'Eyes' },
+      parentId: 'face',
+      kind: 'eyes',
+      builtIn: true,
+      compileLabel: { zh: '角色眼眸', en: 'character eyes' },
+    },
+    {
       id: 'skin',
       name: { zh: '皮肤', en: 'Skin' },
       parentId: 'character',

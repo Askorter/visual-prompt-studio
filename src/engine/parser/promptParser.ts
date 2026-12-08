@@ -88,20 +88,23 @@ function detectScopePrefix(
   segment: string,
   scopes: ScopeNode[],
 ): { scopeId?: string; body: string } {
-  // Match "scope: term" or "作用域：词条"
-  const m = segment.match(/^([^:：]{1,20})[:：]\s*(.+)$/);
+  // Match "scope: term" or "作用域：词条" (including bilingual "角色面部/Character Face: ...")
+  const m = segment.match(/^([^:：]{1,40})[:：]\s*(.+)$/);
   if (!m) return { body: segment };
   const rawPrefix = normalizePhrase(m[1]!);
   const body = m[2]!.trim();
   if (!body) return { body: segment };
 
   for (const sc of scopes) {
+    const zhLabel = sc.compileLabel?.zh ?? sc.name.zh;
+    const enLabel = sc.compileLabel?.en ?? sc.name.en;
     const candidates = [
       sc.id,
       sc.name.zh,
       sc.name.en,
       sc.compileLabel?.zh ?? '',
       sc.compileLabel?.en ?? '',
+      `${zhLabel}/${enLabel}`,
     ]
       .filter(Boolean)
       .map(normalizePhrase);
@@ -112,7 +115,7 @@ function detectScopePrefix(
   return { body: segment };
 }
 
-function splitSegmentsRespectingParens(text: string): string[] {
+function splitByDelimitersRespectingParens(text: string, delimiters: Set<string>): string[] {
   const result: string[] = [];
   let cur = '';
   let depth = 0;
@@ -125,7 +128,7 @@ function splitSegmentsRespectingParens(text: string): string[] {
     } else if (ch === ')' || ch === '）') {
       depth = Math.max(0, depth - 1);
       cur += ch;
-    } else if (depth === 0 && (ch === ',' || ch === '，' || ch === '、' || ch === ';' || ch === '；' || ch === '\n')) {
+    } else if (depth === 0 && delimiters.has(ch)) {
       const trimmed = cur.trim();
       if (trimmed) result.push(trimmed);
       cur = '';
@@ -136,6 +139,63 @@ function splitSegmentsRespectingParens(text: string): string[] {
   const tail = cur.trim();
   if (tail) result.push(tail);
   return result;
+}
+
+interface ScopedRawSegment {
+  rawSegment: string;
+  body: string;
+  prefixedScope?: string;
+}
+
+/**
+ * Expand a prompt block into individual segments while preserving scope prefixes
+ * across grouped scope lists such as:
+ * - "角色面部：心形脸、杏仁眼、大眼，角色头发：卷发、(棕色:1.25)"
+ * - "Character Face: heart-shaped face, almond eyes; Character Hair: wavy hair, (brown:1.25)"
+ */
+function extractScopedSegments(text: string, scopes: ScopeNode[]): ScopedRawSegment[] {
+  const hasSemicolon = /[;；]/.test(text);
+  const outerDelims = hasSemicolon
+    ? new Set([';', '；', '，', '\n'])
+    : new Set([',', '，', ';', '；', '\n']);
+  const innerDelims = hasSemicolon
+    ? new Set([',', '，', '、'])
+    : new Set(['、']);
+
+  const outerChunks = splitByDelimitersRespectingParens(text, outerDelims);
+  const expanded: ScopedRawSegment[] = [];
+
+  for (const rawChunk of outerChunks) {
+    const cleaned = rawChunk.replace(/^[•·\-*]\s*/, '').trim();
+    if (!cleaned) continue;
+
+    const { scopeId: prefixedScope, body } = detectScopePrefix(cleaned, scopes);
+    if (prefixedScope) {
+      const subItems = splitByDelimitersRespectingParens(body, innerDelims);
+      for (const sub of subItems) {
+        const subClean = sub.trim();
+        if (!subClean) continue;
+        expanded.push({
+          rawSegment: subItems.length === 1 ? cleaned : subClean,
+          body: subClean,
+          prefixedScope,
+        });
+      }
+    } else {
+      // Unprefixed chunk: still split on inner delimiters (e.g. "柔和漫射光、平视视角" or "a, b")
+      const subItems = splitByDelimitersRespectingParens(cleaned, innerDelims);
+      for (const sub of subItems) {
+        const subClean = sub.trim();
+        if (!subClean) continue;
+        expanded.push({
+          rawSegment: subClean,
+          body: subClean,
+        });
+      }
+    }
+  }
+
+  return expanded;
 }
 
 interface LookupIndexes {
@@ -347,9 +407,9 @@ export function parseRawPrompt(
   const stripSectionHeaders = (block: string) =>
     block.replace(/^\[[^\]]+\]\s*/gm, '');
 
-  const posSegments = splitSegmentsRespectingParens(stripSectionHeaders(positiveRaw));
+  const posSegments = extractScopedSegments(stripSectionHeaders(positiveRaw), scopes);
   const negSegments = negativeRaw
-    ? splitSegmentsRespectingParens(stripSectionHeaders(negativeRaw))
+    ? extractScopedSegments(stripSectionHeaders(negativeRaw), scopes)
     : [];
 
   const indexes = getLookupIndexes(lexicon);
@@ -357,11 +417,10 @@ export function parseRawPrompt(
   const unmatchedPositives: string[] = [];
   const negativeFreeTexts: string[] = [];
 
-  const processSegment = (rawSeg: string, polarity: Polarity) => {
-    const cleaned = rawSeg.replace(/^[•·\-*]\s*/, '').trim();
-    if (!cleaned) return;
+  const processSegment = (seg: ScopedRawSegment, polarity: Polarity) => {
+    const { rawSegment: cleaned, body, prefixedScope } = seg;
+    if (!body) return;
 
-    const { scopeId: prefixedScope, body } = detectScopePrefix(cleaned, scopes);
     const { text: weightStripped, intensity } = parseWeightAndClean(body);
 
     // Try exact match BEFORE stripping English adjective prefix, then with stripped text

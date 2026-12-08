@@ -38,6 +38,7 @@ export const builtinScopeIdSchema = z.enum([
   'subject',
   'character',
   'face',
+  'eyes',
   'skin',
   'hair',
   'body',

@@ -52,21 +52,32 @@ export const universalModelAdapter: PromptModelAdapter = {
   ): string {
     if (negativeItems.length === 0) return '';
 
+    const hasZhGroupedScope = negativeItems.some((item) => item.includes('：') && item.includes('、'));
+    const hasEnGroupedScope = negativeItems.some((item) => item.includes(': ') && item.includes(', '));
+
     if (format === 'natural') {
       if (language === 'en') {
-        return `Exclude and avoid: ${negativeItems.join(', ')}.`;
+        return `Exclude and avoid: ${negativeItems.join(hasEnGroupedScope ? '; ' : ', ')}.`;
       }
       if (language === 'zh') {
-        return `画面中应明确排除：${negativeItems.join('、')}。`;
+        return `画面中应明确排除：${negativeItems.join(hasZhGroupedScope ? '；' : '、')}。`;
       }
       if (language === 'bilingual') {
         return `明确排除 / Avoid: ${negativeItems.join('; ')}.`;
       }
-      return `画面中应明确排除：${negativeItems.join(', ')}。`;
+      return `画面中应明确排除：${negativeItems.join(hasEnGroupedScope ? '; ' : ', ')}。`;
     }
 
     if (format === 'structured') {
-      return negativeItems.join(language === 'zh' ? '、' : ', ');
+      const sep =
+        language === 'zh'
+          ? hasZhGroupedScope
+            ? '，'
+            : '、'
+          : hasEnGroupedScope
+            ? '; '
+            : ', ';
+      return negativeItems.join(sep);
     }
 
     // keywords mode
@@ -78,6 +89,14 @@ export const universalModelAdapter: PromptModelAdapter = {
           : language === 'bilingual'
             ? '排除项 / Negative'
             : 'Negative / 排除项';
-    return `${label}: ${negativeItems.join(language === 'zh' ? '、' : ', ')}`;
+    const kwSep =
+      language === 'zh'
+        ? hasZhGroupedScope
+          ? '；'
+          : '、'
+        : hasEnGroupedScope
+          ? '; '
+          : ', ';
+    return `${label}: ${negativeItems.join(kwSep)}`;
   },
 };

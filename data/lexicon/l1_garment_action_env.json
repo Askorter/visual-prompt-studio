@@ -710,6 +710,110 @@
           "defaultScope": "accessories",
           "concept": "架于鼻梁与双耳的光学镜架或墨镜，通过镜框几何形状与镜片反光修饰面部。",
           "visualEffect": "在眼周建立利落框架焦点，赋予人物斯文知性、酷感神秘或复古摩登辨识度。"
+        },
+        {
+          "id": "acc-choker",
+          "zh": "颈链",
+          "en": "Choker",
+          "aliases": [
+            "项圈",
+            "choker"
+          ],
+          "hierarchyGroup": {
+            "zh": "配饰",
+            "en": "Accessories"
+          },
+          "defaultScope": "accessories",
+          "concept": "紧贴颈部中段环绕佩戴的窄带丝绒、皮革、蕾丝或金属饰圈，常缀小巧吊坠或金属环。",
+          "visualEffect": "在修长脖颈间横向切出精致高对比视觉焦点，强化哥特、叛逆潮酷或复古摩登魅力。"
+        },
+        {
+          "id": "acc-earrings",
+          "zh": "耳饰",
+          "en": "Earrings",
+          "aliases": [
+            "耳环",
+            "耳钉",
+            "耳坠"
+          ],
+          "hierarchyGroup": {
+            "zh": "配饰",
+            "en": "Accessories"
+          },
+          "defaultScope": "accessories",
+          "concept": "佩戴于耳垂或耳骨的金属耳钉、圆环耳圈或垂坠宝石流苏耳坠等耳部精细饰物。",
+          "visualEffect": "随侧脸转动在发丝与下颌间闪烁细碎高光，纵向修饰脸型并提升造型精致完成度。"
+        },
+        {
+          "id": "acc-necklace",
+          "zh": "项链",
+          "en": "Necklace",
+          "aliases": [
+            "吊坠项链",
+            "锁骨链"
+          ],
+          "hierarchyGroup": {
+            "zh": "配饰",
+            "en": "Accessories"
+          },
+          "defaultScope": "accessories",
+          "concept": "绕颈垂落至锁骨或前胸的贵金属链条、珍珠串链或主题吊坠挂饰。",
+          "visualEffect": "优雅填补领口与锁骨留白，以精致垂坠线条串联面部与服饰视觉重心并暗示身份背景。"
+        },
+        {
+          "id": "acc-harness-holster",
+          "zh": "战术背带与枪套",
+          "en": "Tactical harness and holster",
+          "aliases": [
+            "肩部枪套",
+            "枪套背带",
+            "皮革背带",
+            "holster"
+          ],
+          "hierarchyGroup": {
+            "zh": "配饰",
+            "en": "Accessories"
+          },
+          "defaultScope": "accessories",
+          "concept": "跨过双肩、腋下或绑缚于大腿外侧的皮革或尼龙战术背带、金属扣环与枪械快拔套组合。",
+          "visualEffect": "以利落交叉束带在柔软衣料上切割出强硬机能线条，瞬间确立特工、警探或动作硬核身份。",
+          "tier": "quick"
+        },
+        {
+          "id": "acc-bag",
+          "zh": "斜挎包与手提包",
+          "en": "Crossbody bag and handbag",
+          "aliases": [
+            "斜挎包",
+            "手提包",
+            "邮差包",
+            "背包"
+          ],
+          "hierarchyGroup": {
+            "zh": "配饰",
+            "en": "Accessories"
+          },
+          "defaultScope": "accessories",
+          "concept": "以皮革或帆布制成的斜挎邮差包、腋下手提包或单肩随身包具，配以肩带与金属搭扣。",
+          "visualEffect": "斜跨肩带自然分割衣身层次并丰富人物出行语境，增添都市通勤、旅行冒险或学院生活气息。"
+        },
+        {
+          "id": "acc-hair-accessory",
+          "zh": "发饰",
+          "en": "Hair accessory",
+          "aliases": [
+            "发卡",
+            "发带",
+            "发簪",
+            "蝴蝶结发饰"
+          ],
+          "hierarchyGroup": {
+            "zh": "配饰",
+            "en": "Accessories"
+          },
+          "defaultScope": "accessories",
+          "concept": "固定或点缀于发束间的发箍、丝带蝴蝶结、金属发夹或古典发簪等头部装饰件。",
+          "visualEffect": "在深浅大片发块中置入鲜明跳色或精致反光亮点，极大增强角色辨识度与年代风格归属。"
         }
       ]
     },
@@ -1521,6 +1625,41 @@
           "en": "Pullover construction",
           "concept": "省去门襟扣件、依托面料弹性或宽大领口直接由头顶套穿的完整封闭衣身。",
           "visualEffect": "正面布面连续完整无断层干扰，最大程度呈现图案印花与纯净简约的廓形。"
+        },
+        {
+          "id": "close-open-front",
+          "zh": "前襟敞开穿着",
+          "en": "Worn open-front",
+          "aliases": [
+            "敞开穿着",
+            "敞怀",
+            "open front"
+          ],
+          "concept": "外套、长袍、风衣或开衫不扣合门襟，任左右前片自然向两侧垂开以完整显露内部叠穿层次。",
+          "visualEffect": "制造清晰的纵向内外色彩层次与修长中轴通道，行进时衣摆飘逸极具潇洒叙事动感。",
+          "tier": "quick"
+        },
+        {
+          "id": "close-rolled-sleeves",
+          "zh": "挽起袖口",
+          "en": "Rolled-up sleeves",
+          "aliases": [
+            "卷袖",
+            "挽袖"
+          ],
+          "concept": "将衬衫、夹克或针织衫长袖整齐折叠或随性挽卷至前臂中段以露出手腕与小臂线条。",
+          "visualEffect": "打破长袖沉闷刻板感，自然展现手臂力量感与腕饰，传递干练投入、从容实干或休闲松弛气息。"
+        },
+        {
+          "id": "close-tucked-in",
+          "zh": "衣摆塞腰",
+          "en": "Tucked-in hem",
+          "aliases": [
+            "塞衣角",
+            "束腰穿法"
+          ],
+          "concept": "将衬衫、T恤或轻薄针织上衣下摆收塞进高腰裤或半身裙腰头内的利落穿法。",
+          "visualEffect": "明确抬高并锁定腰线位置，拉长下半身视觉比例并让腰带与褶裙轮廓清晰利落呈现。"
         }
       ]
     },

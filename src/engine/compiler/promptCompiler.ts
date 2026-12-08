@@ -117,18 +117,65 @@ function getScopePhrase(scope: ScopeNode, language: OutputLanguage): string {
   }
 }
 
-function formatScopedKeyword(
-  item: ResolvedItem,
+interface GroupedKeywordResult {
+  items: string[];
+  hasMultiItemScopeGroup: boolean;
+}
+
+/**
+ * Group non-global scoped keywords by scopeId while preserving deterministic
+ * canonical order (first-seen position of each scope and sorted order within it).
+ * Global items remain unprefixed in their original canonical slots.
+ */
+function groupScopedKeywords(
+  items: ResolvedItem[],
   language: OutputLanguage,
-): string {
-  if (item.scope.id === 'global') {
-    return item.formattedTerm;
+): GroupedKeywordResult {
+  type Slot =
+    | { kind: 'global'; term: string }
+    | { kind: 'scope'; scope: ScopeNode; terms: string[] };
+
+  const slots: Slot[] = [];
+  const scopeSlotMap = new Map<string, Extract<Slot, { kind: 'scope' }>>();
+
+  for (const item of items) {
+    if (item.scope.id === 'global') {
+      slots.push({ kind: 'global', term: item.formattedTerm });
+      continue;
+    }
+
+    let slot = scopeSlotMap.get(item.scope.id);
+    if (!slot) {
+      slot = { kind: 'scope', scope: item.scope, terms: [] };
+      scopeSlotMap.set(item.scope.id, slot);
+      slots.push(slot);
+    }
+    slot.terms.push(item.formattedTerm);
   }
-  const scopeLabel = getScopePhrase(item.scope, language);
-  if (language === 'zh') {
-    return `${scopeLabel}：${item.formattedTerm}`;
+
+  const innerSep = language === 'zh' ? '、' : ', ';
+  let hasMultiItemScopeGroup = false;
+  const formatted: string[] = [];
+
+  for (const slot of slots) {
+    if (slot.kind === 'global') {
+      formatted.push(slot.term);
+      continue;
+    }
+    const uniqueTerms = deduplicateStrings(slot.terms);
+    if (uniqueTerms.length === 0) continue;
+    if (uniqueTerms.length > 1) {
+      hasMultiItemScopeGroup = true;
+    }
+    const scopeLabel = getScopePhrase(slot.scope, language);
+    const joined = uniqueTerms.join(innerSep);
+    formatted.push(language === 'zh' ? `${scopeLabel}：${joined}` : `${scopeLabel}: ${joined}`);
   }
-  return `${scopeLabel}: ${item.formattedTerm}`;
+
+  return {
+    items: deduplicateStrings(formatted),
+    hasMultiItemScopeGroup,
+  };
 }
 
 function deduplicateStrings(items: string[]): string[] {
@@ -150,7 +197,7 @@ function isSubjectTreeScope(scopes: ScopeNode[], scopeId: string): boolean {
   if (scopeId === 'subject') return true;
   const node = getScopeById(scopes, scopeId);
   if (!node) return false;
-  if (['character', 'face', 'skin', 'hair', 'body', 'outfit', 'accessories', 'props'].includes(node.kind)) {
+  if (['character', 'face', 'eyes', 'skin', 'hair', 'body', 'outfit', 'accessories', 'props'].includes(node.kind)) {
     return true;
   }
   const ancestors = getScopeAncestors(scopes, scopeId);
@@ -315,9 +362,10 @@ export function compilePrompt(
   const positives = dedupeResolved(positiveResolved);
   const negatives = dedupeResolved(negativeResolved);
 
-  // Combine negative parameters + negative free text
+  // Combine negative parameters (grouped by scope) + negative free text
+  const groupedNegatives = groupScopedKeywords(negatives, options.language);
   const negativePhrases = deduplicateStrings([
-    ...negatives.map((item) => formatScopedKeyword(item, options.language)),
+    ...groupedNegatives.items,
     ...config.content.negativeFreeText.map((t) => t.trim()).filter(Boolean),
   ]);
 
@@ -347,17 +395,19 @@ export function compilePrompt(
     globalItems.push(item.formattedTerm);
   }
 
-  const subjectScopedItems = deduplicateStrings(
-    positives
-      .filter((i) => isSubjectTreeScope(config.scopes, i.scope.id))
-      .map((i) => formatScopedKeyword(i, options.language)),
+  const groupedSubjectScoped = groupScopedKeywords(
+    positives.filter((i) => isSubjectTreeScope(config.scopes, i.scope.id)),
+    options.language,
   );
+  const subjectScopedItems = groupedSubjectScoped.items;
 
+  const groupedEnvScoped = groupScopedKeywords(
+    positives.filter((i) => isEnvironmentScope(i.scope.id)),
+    options.language,
+  );
   const envBackgroundItems = deduplicateStrings([
     ...(content.environment ? [content.environment] : []),
-    ...positives
-      .filter((i) => isEnvironmentScope(i.scope.id))
-      .map((i) => formatScopedKeyword(i, options.language)),
+    ...groupedEnvScoped.items,
   ]);
 
   const artDirectionItems = deduplicateStrings(
@@ -398,12 +448,19 @@ export function compilePrompt(
   const sep = options.language === 'zh' ? '，' : ', ';
 
   if (options.format === 'keywords') {
+    const groupedPositives = groupScopedKeywords(positives, options.language);
     const orderedPositiveKeywords = deduplicateStrings([
       ...content.all,
       ...(mediumHeader ? [mediumHeader] : []),
-      ...positives.map((i) => formatScopedKeyword(i, options.language)),
+      ...groupedPositives.items,
     ]);
-    positiveText = orderedPositiveKeywords.join(sep);
+    const kwSep =
+      options.language === 'zh'
+        ? '，'
+        : groupedPositives.hasMultiItemScopeGroup
+          ? '; '
+          : ', ';
+    positiveText = orderedPositiveKeywords.join(kwSep);
     negativeText = adapter.formatNegativeBlock(negativePhrases, 'keywords', options.language);
     finalText = [positiveText, negativeText].filter(Boolean).join('\n');
   } else if (options.format === 'structured') {
@@ -417,7 +474,14 @@ export function compilePrompt(
       return sec.id === 'content' ? `[${sec.title.zh}]` : `[${sec.title.en}]`;
     };
 
-    const posLines = posSections.map((sec) => `${formatHeader(sec)} ${sec.items.join(sep)}`);
+    const getSectionSep = (sec: CompiledSection) => {
+      if (options.language === 'zh') return '，';
+      if (sec.id === 'subject_scopes' && groupedSubjectScoped.hasMultiItemScopeGroup) return '; ';
+      if (sec.id === 'env_background' && groupedEnvScoped.hasMultiItemScopeGroup) return '; ';
+      return ', ';
+    };
+
+    const posLines = posSections.map((sec) => `${formatHeader(sec)} ${sec.items.join(getSectionSep(sec))}`);
     positiveText = posLines.join('\n');
     negativeText = negSection
       ? `${formatHeader(negSection)} ${adapter.formatNegativeBlock(negSection.items, 'structured', options.language)}`
