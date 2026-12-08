@@ -16,6 +16,7 @@
 - **模块化预设 & 随机灵感旋钮**：支持全局或局部作用域叠加风格预设（带实时差异预览与锁定保护）；内置三档发散度的「随机灵感」旋钮与单模块局部摇骰，自动避让硬冲突并保留已锁定参数。
 - **文本提示词反解析导入**：直接粘贴现有中英文混合提示词（支持权重、作用域前缀与负向排除区），纯本地拆解为主体描述与可编辑的系统词条。
 - **确定性多格式编译 & 艺术概念学习**：支持 4 种格式（关键词 / 结构化 / 自然语言 / JSON）× 4 种语言（中文 / English / 中英双语 / 中文主体+英文术语）；全部 1,565 个词条均配备人工撰写的艺术概念解释与预期视觉效果。
+- **Agent 原生感知（`AGENTS.md` + Skill + CLI）**：内置 [AGENTS.md](./AGENTS.md) 与项目级技能 [`.agents/skills/visual-prompt-composer/SKILL.md`](./.agents/skills/visual-prompt-composer/SKILL.md)，让 AI Agent 能按需检索真实词库 ID、跑规则冲突校验，并直接根据你的自然语言想法编译出提示词与可导入工作台的 `.vps.json`。
 
 ---
 
@@ -38,11 +39,14 @@ npm run typecheck           # 严格 TypeScript 类型检查
 npm test                    # 运行自动化测试（41 项）
 npm run build               # 生产环境构建
 
-# 本地词库 CLI（纯 JSON 知识资产管理）
-npm run lexicon -- stats            # 查看词库分层与粒度统计
-npm run lexicon -- find 赛璐璐       # 跨文件快速定位词条所在 JSON 与维度
-npm run lexicon -- validate         # 校验全部 JSON 结构与引用完整性
-npm run lexicon -- export-csv       # 导出 UTF-8 CSV 供 Excel / Numbers 审校
+# 本地纯 JSON 词库与 Agent CLI
+npm run lexicon -- stats                    # 查看词库分层与粒度统计
+npm run lexicon -- list-dims form_structure # 按层浏览控制维度目录
+npm run lexicon -- show-dim lighting_scheme # 查看单维度的全部选项与概念解释
+npm run lexicon -- find 赛璐璐               # 跨文件快速定位词条所在 JSON 与维度
+npm run lexicon -- validate                 # 校验全部 JSON 结构与引用完整性
+npm run lexicon -- build-config             # 调用真实引擎校验并编译 Agent 生成的配置
+npm run lexicon -- export-csv               # 导出 UTF-8 CSV 供 Excel / Numbers 审校
 ```
 
 ---
@@ -51,6 +55,8 @@ npm run lexicon -- export-csv       # 导出 UTF-8 CSV 供 Excel / Numbers 审�
 
 ```text
 visual-prompt-studio/
+├── AGENTS.md            # 面向 AI Agent 的项目规范与词库使用纪律
+├── .agents/skills/      # 项目级 `visual-prompt-composer` 选词编排技能
 ├── data/lexicon/        # 纯 JSON 词库知识资产（9 个模块 + categories.json + JSON Schema）
 ├── scripts/             # 本地词库检索、校验与导出 CLI 工具
 ├── src/

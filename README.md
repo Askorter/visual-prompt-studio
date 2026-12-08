@@ -16,6 +16,7 @@ Unifies 2D painting, graphic art, printmaking, 3D CG, physical sculpture, photog
 - **Modular Style Presets & Inspiration Randomizer**: Apply presets globally or locally to specific scopes with live diff previews and locked-parameter protection; use the 3-level **Inspiration Randomizer** (`Coherent` / `Balanced` / `Wild`) or per-module dice to explore conflict-free combinations while preserving locked choices.
 - **Local Prompt Reverse-Parser**: Paste existing Chinese, English, or mixed prompts (with weights, scope prefixes, and negative clauses) to automatically split free-text subjects and match structured lexicon entries—100% locally.
 - **Deterministic Multi-Format Compiler & Built-in Art Glossary**: Compiles deterministically into 4 formats (`Keywords`, `Structured`, `Natural Language`, `JSON`) × 4 languages (`ZH`, `EN`, `Bilingual`, `ZH Subject + EN Terms`). All 1,565 entries include hand-authored art concept explanations and expected visual effects.
+- **Agent-Native Skill & CLI**: Ships with [AGENTS.md](./AGENTS.md) and a project-scoped skill ([`.agents/skills/visual-prompt-composer/SKILL.md`](./.agents/skills/visual-prompt-composer/SKILL.md)), allowing AI coding agents to query real lexicon IDs on demand, validate semantic conflicts, and compile importable `.vps.json` configs directly from your natural-language ideas.
 
 ---
 
@@ -38,11 +39,14 @@ npm run typecheck           # Strict TypeScript check
 npm test                    # Run automated test suite (41 tests)
 npm run build               # Production build
 
-# Local pure-JSON lexicon CLI
-npm run lexicon -- stats            # View layer & granularity statistics
-npm run lexicon -- find cel         # Search across all JSON lexicon files
-npm run lexicon -- validate         # Validate JSON schema & referential integrity
-npm run lexicon -- export-csv       # Export UTF-8 CSV for Excel / Numbers review
+# Local pure-JSON lexicon & Agent CLI
+npm run lexicon -- stats                  # View layer & granularity statistics
+npm run lexicon -- list-dims form_structure  # Browse control dimensions by layer
+npm run lexicon -- show-dim lighting_scheme  # Inspect all options & concepts in one dimension
+npm run lexicon -- find cel               # Search across all JSON lexicon files
+npm run lexicon -- validate               # Validate JSON schema & referential integrity
+npm run lexicon -- build-config           # Validate & compile JSON spec via the real engine
+npm run lexicon -- export-csv             # Export UTF-8 CSV for Excel / Numbers review
 ```
 
 ---
@@ -51,6 +55,8 @@ npm run lexicon -- export-csv       # Export UTF-8 CSV for Excel / Numbers revie
 
 ```text
 visual-prompt-studio/
+├── AGENTS.md            # Project rules & lexicon discipline for AI coding agents
+├── .agents/skills/      # Project-scoped `visual-prompt-composer` Agent Skill
 ├── data/lexicon/        # Pure JSON lexicon assets (9 modules + categories.json + JSON Schema)
 ├── scripts/             # Zero-dependency lexicon search, validation & CSV export CLI
 ├── src/
