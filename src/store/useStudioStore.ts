@@ -883,8 +883,12 @@ export function createStudioStore(
         },
       });
       commitConfig(set, get, () => res.nextConfig);
-      const lockNote = res.keptLockedCount > 0 ? `（保留 ${res.keptLockedCount} 项锁定）` : '';
-      get().notify('success', `已生成 ${res.addedCount} 项灵感组合${lockNote}`);
+      if (res.addedCount === 0 && res.keptLockedCount > 0) {
+        get().notify('info', `参与随机的槽位已由 ${res.keptLockedCount} 项锁定参数占满`);
+      } else {
+        const lockNote = res.keptLockedCount > 0 ? `（保留 ${res.keptLockedCount} 项锁定）` : '';
+        get().notify('success', `已生成 ${res.addedCount} 项灵感组合${lockNote}`);
+      }
     },
 
     randomizeModule(moduleId, scopeOverride) {

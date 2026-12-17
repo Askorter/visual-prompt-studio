@@ -388,4 +388,115 @@ describe('Progressive Interaction Architecture (Requirements 1–9)', () => {
     store.getState().undo();
     expect(store.getState().config.parameters.length).toBe(countBeforeModRoll);
   });
+
+  it('Inspiration Randomizer: avoids composite entries with overlapping occupiesDimensions in the same scope', () => {
+    const store = createStudioStore(defaultLexicon, createStudioStorage(`vps-rand-comp-${Date.now()}`));
+
+    // Lock comp-brushed-metal on 'subject' (material_texture wild budget is 2, so 1 pick remains)
+    store.getState().addEntryAtScope('comp-brushed-metal', 'subject', 'positive');
+    store.getState().toggleParameterLock(store.getState().config.parameters[0]!.uid);
+
+    const lockedMetal = defaultLexicon.getEntry('comp-brushed-metal')!;
+    const metalOcc = new Set(lockedMetal.occupiesDimensions ?? []);
+
+    let seed = 101;
+    const rng = () => {
+      seed = (seed * 1664525 + 1013904223) % 4294967296;
+      return seed / 4294967296;
+    };
+
+    // Repeated wild randomizations on material_texture (remaining budget = 1)
+    let generatedSubjectPicks = 0;
+    for (let i = 0; i < 40; i++) {
+      store.getState().randomizeInspiration({
+        divergence: 'wild',
+        slots: ['material_texture'],
+        rng,
+      });
+
+      const unlocked = store.getState().config.parameters.filter((p) => !p.locked);
+      expect(unlocked).toHaveLength(1);
+      for (const p of unlocked) {
+        const entry = defaultLexicon.getEntry(p.entryId)!;
+        const occ = entry.occupiesDimensions ?? [];
+        if (p.scopeId === 'subject') {
+          generatedSubjectPicks++;
+          expect(occ.some((dimId) => metalOcc.has(dimId))).toBe(false);
+        }
+      }
+    }
+    expect(generatedSubjectPicks).toBeGreaterThan(0);
+
+    // Repeated single-module rolls on material_texture should never add overlapping material composites on 'subject'
+    for (let i = 0; i < 20; i++) {
+      store.getState().randomizeModule('material_texture', 'subject');
+      const subjectUnlocked = store
+        .getState()
+        .config.parameters.filter((p) => !p.locked && p.scopeId === 'subject');
+      for (const p of subjectUnlocked) {
+        const entry = defaultLexicon.getEntry(p.entryId)!;
+        const occ = entry.occupiesDimensions ?? [];
+        expect(occ.some((dimId) => metalOcc.has(dimId))).toBe(false);
+      }
+    }
+  });
+
+  it('Inspiration Randomizer: counts locked positive entries toward their slot budget while ignoring negative exclusions', () => {
+    const store = createStudioStore(defaultLexicon, createStudioStorage(`vps-rand-budget-${Date.now()}`));
+
+    // Lock 1 material_texture entry (via pro category l4-surface-visual) + 1 lighting entry
+    store.getState().addEntryAtScope('gloss-ultra-matte', 'subject', 'positive');
+    store.getState().addEntryAtScope('scheme-rembrandt', 'global', 'positive');
+    for (const p of store.getState().config.parameters) {
+      store.getState().toggleParameterLock(p.uid);
+    }
+
+    let seed = 7;
+    const rng = () => {
+      seed = (seed * 1664525 + 1013904223) % 4294967296;
+      return seed / 4294967296;
+    };
+
+    // Balanced budget is 1 per slot: material_texture & lighting are full, only art_style gets 1 new pick
+    store.getState().randomizeInspiration({
+      divergence: 'balanced',
+      slots: ['art_style', 'material_texture', 'lighting'],
+      rng,
+    });
+    const afterBalanced = store.getState().config.parameters;
+    expect(afterBalanced).toHaveLength(3);
+    const derivedAfterBalanced = afterBalanced.filter((p) => !p.locked);
+    expect(derivedAfterBalanced).toHaveLength(1);
+    const addedEntry = defaultLexicon.getEntry(derivedAfterBalanced[0]!.entryId)!;
+    expect(addedEntry.layer).toBe('art_direction');
+
+    // Wild budget for material_texture is 2: 1 locked + 1 new = 2 material_texture entries total
+    store.getState().randomizeInspiration({
+      divergence: 'wild',
+      slots: ['material_texture'],
+      rng,
+    });
+    const derivedAfterWild = store.getState().config.parameters.filter((p) => !p.locked);
+    expect(derivedAfterWild).toHaveLength(1);
+
+    // All participating slots already filled by locked entries => 0 newly added
+    store.getState().randomizeInspiration({
+      divergence: 'balanced',
+      slots: ['material_texture', 'lighting'],
+      rng,
+    });
+    expect(store.getState().config.parameters.filter((p) => !p.locked)).toHaveLength(0);
+
+    // Negative locked entry must NOT consume the positive slot budget
+    const negStore = createStudioStore(defaultLexicon, createStudioStorage(`vps-rand-neg-${Date.now()}`));
+    negStore.getState().addEntryAtScope('comp-brushed-metal', 'subject', 'negative');
+    negStore.getState().toggleParameterLock(negStore.getState().config.parameters[0]!.uid);
+    negStore.getState().randomizeInspiration({
+      divergence: 'balanced',
+      slots: ['material_texture'],
+      rng,
+    });
+    expect(negStore.getState().config.parameters.filter((p) => p.polarity === 'positive')).toHaveLength(1);
+    expect(negStore.getState().config.parameters.filter((p) => p.polarity === 'negative')).toHaveLength(1);
+  });
 });

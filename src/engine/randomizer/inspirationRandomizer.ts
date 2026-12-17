@@ -37,6 +37,7 @@ const SLOT_CONFIGS: Record<
   RandomizerSlotId,
   {
     dimensions: string[];
+    categoryIds: string[];
     defaultScope: string;
     wildScopes?: string[];
   }
@@ -51,6 +52,17 @@ const SLOT_CONFIGS: Record<
       'fashion_aesthetic',
       'overall_mood',
     ],
+    categoryIds: [
+      'l2-historical-movements',
+      'l2-regional-traditions',
+      'l2-comics-animation',
+      'l2-illustration-traditions',
+      'l2-digital-game-aesthetics',
+      'l2-worldview-subculture',
+      'l2-fashion-aesthetics',
+      'l2-sculpture-product',
+      'l2-mood-atmosphere',
+    ],
     defaultScope: 'global',
   },
   form_expression: {
@@ -63,6 +75,20 @@ const SLOT_CONFIGS: Record<
       'printmaking_process',
       'photo_medium_type',
     ],
+    categoryIds: [
+      'l3-representation-level',
+      'l3-shape-language',
+      'l3-human-anatomy',
+      'l3-complexity-detail',
+      'l4-painting-materials',
+      'l4-painting-techniques',
+      'l4-line-graphic',
+      'l4-printmaking',
+      'l4-3d-modeling',
+      'l4-3d-rendering',
+      'l4-photography-process',
+      'l4-painting-render-shortcuts',
+    ],
     defaultScope: 'subject',
     wildScopes: ['subject', 'background', 'global'],
   },
@@ -74,19 +100,41 @@ const SLOT_CONFIGS: Record<
       'environment_type',
       'time_of_day',
     ],
+    categoryIds: [
+      'l1-subject-content',
+      'l1-character-base',
+      'l1-hair-design',
+      'l1-face-design',
+      'l1-garment-object',
+      'l1-action-pose',
+      'l1-gaze-expression',
+      'l1-environment-scene',
+      'l1-garment-shortcuts',
+    ],
     defaultScope: 'outfit',
   },
   material_texture: {
     dimensions: ['material_shortcut', 'base_material', 'optical_phenomena', 'wear_level'],
+    categoryIds: [
+      'l4-base-materials',
+      'l4-textile-structure',
+      'l4-processing-finish',
+      'l4-surface-visual',
+      'l4-material-mechanics',
+      'l4-ornament-patterns',
+      'l4-material-shortcuts',
+    ],
     defaultScope: 'subject',
     wildScopes: ['skin', 'outfit', 'accessories', 'props', 'subject'],
   },
   lighting: {
     dimensions: ['lighting_scheme', 'lighting_spatial_fx', 'light_azimuth', 'light_hardness'],
+    categoryIds: ['l5-light-sources', 'l5-lighting-relations'],
     defaultScope: 'global',
   },
   color: {
     dimensions: ['named_color_palette', 'palette_structure', 'palette_warm_cool_balance'],
+    categoryIds: ['l5-base-color', 'l5-palette-grading'],
     defaultScope: 'global',
   },
   composition_camera: {
@@ -99,6 +147,7 @@ const SLOT_CONFIGS: Record<
       'presentation_format',
       'aspect_ratio',
     ],
+    categoryIds: ['l5-composition', 'l5-camera-view', 'l5-post-fx', 'l5-purpose-format'],
     defaultScope: 'global',
   },
 };
@@ -150,6 +199,7 @@ function conflictsWithExisting(
       if (other.relations?.conflictsWith?.includes(candidate.id)) return true;
       if (candOccupies.has(other.controlDimension)) return true;
       if (other.occupiesDimensions?.includes(candidate.controlDimension)) return true;
+      if (other.occupiesDimensions?.some((dimId) => candOccupies.has(dimId))) return true;
     }
   }
   return false;
@@ -166,9 +216,33 @@ function isMediaAcceptable(
   return entry.applicableMedia.includes(primaryMedium);
 }
 
+function countLockedInSlot(
+  keptLocked: SelectedParameter[],
+  slotCfg: { dimensions: string[]; categoryIds: string[] },
+  lexicon: LexiconRegistry,
+): number {
+  const slotDims = new Set(slotCfg.dimensions);
+  const slotCats = new Set(slotCfg.categoryIds);
+  let count = 0;
+  for (const p of keptLocked) {
+    if (!p.locked || p.polarity !== 'positive') continue;
+    const entry = lexicon.getEntry(p.entryId);
+    if (!entry) continue;
+    if (
+      slotDims.has(entry.controlDimension) ||
+      slotCats.has(entry.categoryId) ||
+      Boolean(entry.occupiesDimensions?.some((dimId) => slotDims.has(dimId)))
+    ) {
+      count++;
+    }
+  }
+  return count;
+}
+
 /**
  * Generates a fresh, conflict-aware inspirational parameter combination.
  * - Strictly preserves ALL `locked: true` parameters & all user free-text content slots.
+ * - Counts locked positive entries toward their corresponding slot budget so already-filled slots aren't over-stuffed.
  * - Adapts candidate pool to `divergence` ('coherent' | 'balanced' | 'wild'), active workspace & medium.
  */
 export function randomizePromptInspiration(input: {
@@ -201,6 +275,16 @@ export function randomizePromptInspiration(input: {
 
   for (const slotId of activeSlots) {
     const slotCfg = SLOT_CONFIGS[slotId];
+
+    // Decide how many picks remain for this slot after counting locked positive entries in the slot
+    const slotBudget =
+      divergence === 'wild' && (slotId === 'material_texture' || slotId === 'composition_camera')
+        ? 2
+        : 1;
+    const lockedInSlot = countLockedInSlot(keptLocked, slotCfg, lexicon);
+    const pickCount = Math.max(0, slotBudget - lockedInSlot);
+    if (pickCount === 0) continue;
+
     // Gather candidate entries across slot dimensions
     let candidates: LexiconEntry[] = [];
     for (const dimId of slotCfg.dimensions) {
@@ -233,12 +317,6 @@ export function randomizePromptInspiration(input: {
         candidates = boosted;
       }
     }
-
-    // Decide how many picks for this slot (wild mode picks 2 contrasting scopes for material_texture!)
-    const pickCount =
-      divergence === 'wild' && (slotId === 'material_texture' || slotId === 'composition_camera')
-        ? 2
-        : 1;
 
     for (let k = 0; k < pickCount; k++) {
       // Shuffle-like attempts to find a non-conflicting entry
